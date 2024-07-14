@@ -1,0 +1,42 @@
+# Valkey core maintainer notes
+
+## Format and introduction
+
+Notes will take the form of:
+1. Top level topic
+    1. Discussion point 1
+        1. Comment about discussion point 1
+    1. Discussion point 2
+        1. Comment about discussion point 2
+1. Top level topic
+    ...
+
+## Core team syncs
+
+Core team syncs happen every Monday at 14:00 UTC. Given the geographic distribution of the team, we are trying to keep the attendance small and we are currently not publishing a public invite.  The meetings is open to those that have a topic to discuss though, simply add a request to discuss it in an issue and we will get you the invite.
+
+### Core team sync 2024-07-15
+
+* Valkey 8-rc1
+    * Pending items for the launch?
+    * Launch date?
+    * Owner for other items such as release notes.
+    * Supporting material like a blog post.
+
+### Core team sync 2024-07-08
+
+* RDMA: https://github.com/valkey-io/valkey/pull/477
+    * What is an experimental features
+        * It is not built into the core by default
+        * It is not subject to our APIS (we can deprecate and or change it whenever)
+        * We will decide at a later point if we want it to be a module vs as a core part of the engine.
+    * Should we remove build information from the documentation
+        * Yes. We can also remove the testing information.
+    * We should also move the TLS.md file to the README.md file.
+        * @madolson will make an issue.
+* How to handle official credentials/accounts for pypi, npm, etc. Storage for GPG private key (needed for Java). New clients: libvalkey-py, GLIDE
+    * Folks will get access when they need it. @madelyn will give access to Viktor.
+    * Merging libvalkey-py into the valkey organizations. 
+        * Followup with the requirements and validate it's needed. If it is, it should be gtg.
+* Review topics on https://github.com/orgs/valkey-io/projects/2
+    * Some issue: https://github.com/valkey-io/valkey/issues/547#issuecomment-2163406657
