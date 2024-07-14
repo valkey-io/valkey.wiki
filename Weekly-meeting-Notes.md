@@ -1,4 +1,4 @@
-# Valkey core maintainer notes
+# Valkey Meeting notes
 
 ## Format and introduction
 
@@ -11,17 +11,24 @@ Notes will take the form of:
 1. Top level topic
     ...
 
-## Core team syncs
+# Core team syncs
 
 Core team syncs happen every Monday at 14:00 UTC. Given the geographic distribution of the team, we are trying to keep the attendance small and we are currently not publishing a public invite.  The meetings is open to those that have a topic to discuss though, simply add a request to discuss it in an issue and we will get you the invite.
 
-### Core team sync 2024-07-15
+
+## Next agenda
+
+If you are an active contributor and on the invite, you can items here to be discussed in the next invite. 
+
+## Core team sync 2024-07-15
 
 * Valkey 8-rc1
     * Pending items for the launch?
     * Launch date?
     * Owner for other items such as release notes.
     * Supporting material like a blog post.
+
+## Past meetings
 
 ### Core team sync 2024-07-08
 
