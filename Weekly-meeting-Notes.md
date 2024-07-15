@@ -29,6 +29,8 @@ If you are an active contributor and on the invite, you can items here to be dis
     * Supporting material like a blog post.
 * Dual channel replication: https://github.com/valkey-io/valkey/pull/60
     * @Ping, what is pending?
+        * Close on feature name: https://github.com/valkey-io/valkey/pull/60#issuecomment-2229078417
+        * Update the PR description to use the official feature name: https://github.com/valkey-io/valkey/pull/60
 * FSYNC always PR: Close and move to a new system
 * Cross version and fork compatibility testing: https://github.com/tair-opensource/resp-compatibility
     * Alibaba has some additional testing: https://github.com/tair-opensource/resp-compatibility
