@@ -27,6 +27,9 @@ If you are an active contributor and on the invite, you can items here to be dis
     * Launch date?
     * Owner for other items such as release notes.
     * Supporting material like a blog post.
+* Dual channel replication: https://github.com/valkey-io/valkey/pull/60
+    * @Ping, what is pending?
+
 
 ## Past meetings
 
