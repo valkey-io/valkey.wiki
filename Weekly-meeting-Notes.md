@@ -18,36 +18,46 @@ Core team syncs happen every Monday at 14:00 UTC. Given the geographic distribut
 
 ## Next agenda
 
-If you are an active contributor and on the invite, you can items here to be discussed in the next invite. 
+If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
+
+### Core team sync 2024-07-22
+
+* Valkey 8-rc1
+    * Fatlog - are we cutting this from rc1?
+    * Per-slot statistics, PRs are close, just need a little bit more.
+    * Daily failure. 
+    * Launch date?
+    * Owner for other items such as release notes.
+    * Supporting material like a blog post.
+
+## Past meetings
 
 ### Core team sync 2024-07-15
 
 * Valkey 8-rc1
-    * Pending items for the launch?
     * Launch date?
+        * Sometime next week
     * Owner for other items such as release notes.
+        * Ping volunteered
     * Supporting material like a blog post.
+        * Madelyn is going to follow up with our developer advocates.
 * Dual channel replication: https://github.com/valkey-io/valkey/pull/60
     * @Ping, what is pending?
         * Close on feature name: https://github.com/valkey-io/valkey/pull/60#issuecomment-2229078417
         * Update the PR description to use the official feature name: https://github.com/valkey-io/valkey/pull/60
-* FSYNC always PR: Close and move to a new system
+* FSYNC always PR: Close and move PR to a different solution
 * Cross version and fork compatibility testing: https://github.com/tair-opensource/resp-compatibility
     * Alibaba has some additional testing: https://github.com/tair-opensource/resp-compatibility
         * Does not cover upgrade testing. We will still need specific testing for that.
-   
-
-
-## Past meetings
 
 ### Core team sync 2024-07-08
 
 * RDMA: https://github.com/valkey-io/valkey/pull/477
     * What is an experimental features
         * It is not built into the core by default
-        * It is not subject to our APIS (we can deprecate and or change it whenever)
+        * It is not subject to our API contracts (we can deprecate and or change it whenever)
         * We will decide at a later point if we want it to be a module vs as a core part of the engine.
-    * Should we remove build information from the documentation
+    * Should we remove TLS build information from the documentation
         * Yes. We can also remove the testing information.
     * We should also move the TLS.md file to the README.md file.
         * @madolson will make an issue.
