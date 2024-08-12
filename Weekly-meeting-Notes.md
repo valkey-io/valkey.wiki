@@ -20,17 +20,37 @@ Core team syncs happen every Monday at 14:00 UTC. Given the geographic distribut
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
+### Core team sync 2024-08-12
+
+* Roadmap for valkey + go
+* Review JSON RFC - https://github.com/valkey-io/valkey-rfc/pull/2
+
+## Past meetings
+
+### Core team sync 2024-08-05
+
+### Core team sync 2024-07-29
+
+* Valkey 8 - We'll launch this week.
+* Discuss the RFC process
+    * Updates here: https://github.com/valkey-io/valkey-rfc/issues/5
+
 ### Core team sync 2024-07-22
 
 * Valkey 8-rc1
     * Fatlog - are we cutting this from rc1?
+        * Yes
     * Per-slot statistics, PRs are close, just need a little bit more.
-    * Daily failure. 
+        * Discussed metrics, commented directly on PR.
+    * Daily failure.
+        * Reviewed failures and created issues for tracking. https://github.com/valkey-io/valkey/issues/858 https://github.com/valkey-io/valkey/issues/841 
+        * Main launch blocker was fixed related to slot stats underflow.
     * Launch date?
+        * Try to hit this week?
     * Owner for other items such as release notes.
+        * Ping is going to own release notes.
     * Supporting material like a blog post.
-
-## Past meetings
+        * Ping will also take the pen on the notes.
 
 ### Core team sync 2024-07-15
 
