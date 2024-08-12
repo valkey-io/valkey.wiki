@@ -22,7 +22,7 @@ If you are an active contributor and on the invite, you can add items here to be
 
 ### Core team sync 2024-08-12
 
-* Roadmap for valkey + go
+* Roadmap for valkey + go - https://docs.google.com/document/d/1Tk7h58jLM-Pq4Tf8hqtQoW1vHI_-GY1TlKv7limwON8/edit#heading=h.xwi6nwrneyln
 * Review JSON RFC - https://github.com/valkey-io/valkey-rfc/pull/2
 
 ## Past meetings
