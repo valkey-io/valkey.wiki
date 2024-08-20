@@ -26,10 +26,13 @@ If you are an active contributor and on the invite, you can add items here to be
 
 * Next Releases - 7.0.7 - Scoping fixes
 * Valkey 8.0.0-rc2
-    * Release date? (27th, GA on 16th). All bug fixes on 26th. No more features after that.
+    * Release date? (27th, GA on 16th). 
+        * All bug fixes on 26th. No more features after that.
     * Review pending items
+        * All items having owners to close those week for rc2.
 * Review Bloom RFC - https://github.com/valkey-io/valkey-rfc/pull/4
-    * Directionally approved. Wait an additional week on feedback about compatibility and migration.
+    * status
+        * Directionally approved. Wait an additional week on feedback about compatibility and migration.
 
 ### Core team sync 2024-08-12
 
