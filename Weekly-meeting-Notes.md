@@ -20,14 +20,21 @@ Core team syncs happen every Monday at 14:00 UTC. Given the geographic distribut
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
+## Past meetings
+
+### Core team sync 2024-08-19
+
+* Next Releases - 7.0.7 - Scoping fixes
+* Valkey 8.0.0-rc2
+    * Release date? (27th, GA on 16th). All bug fixes on 26th. No more features after that.
+    * Review pending items
+* Review Bloom RFC - https://github.com/valkey-io/valkey-rfc/pull/4
+    * Directionally approved. Wait an additional week on feedback about compatibility and migration.
+
 ### Core team sync 2024-08-12
 
 * Roadmap for valkey + go - https://docs.google.com/document/d/1Tk7h58jLM-Pq4Tf8hqtQoW1vHI_-GY1TlKv7limwON8/edit#heading=h.xwi6nwrneyln
 * Review JSON RFC - https://github.com/valkey-io/valkey-rfc/pull/2
-
-## Past meetings
-
-### Core team sync 2024-08-05
 
 ### Core team sync 2024-07-29
 
