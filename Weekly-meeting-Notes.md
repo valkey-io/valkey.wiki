@@ -21,6 +21,18 @@ Core team syncs happen every Monday at 14:00 UTC. Given the geographic distribut
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
 ## Past meetings
+rd.
+### Core team sync 2024-09-02
+
+* Valkey 8.0.0-rc2
+    * Release postponed due to CI failures
+        * Discussion about failing testcases
+        * Release date postponed to September 3rd
+    * Benchmark results
+        * Discussion about the importance of I/O threading and vertical vs horizontal scaling
+* Access to NPM `@valkey` namespace.
+    * Apparently, it has been claimed by someone. We'll ask if it can be transferred to us, so we can use it for official Valkey NodeJS projects
+* Upcoming conferences
 
 ### Core team sync 2024-08-19
 
