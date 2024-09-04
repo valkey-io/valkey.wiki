@@ -8,7 +8,7 @@ TBD
 3. Cut a release here: https://github.com/valkey-io/valkey/releases/new. It should be based off of the target branch, e.g. "7.2", and the tag "7.2.5". 
 4. Once the new version is released, this should trigger the workflow to build binaries ([example workflow](https://github.com/valkey-io/valkey/actions/runs/10203382567)) and upload them to the S3 bucket. (This automation has not been merged in 7.2 branch yet, so one of the Maintainers will have to trigger it manually).
 5. To update the download links on the website with the new binaries. Please publish a PR like [this](https://github.com/valkey-io/valkey-io.github.io/pull/106) to the website repository - https://github.com/valkey-io/valkey-io.github.io
-6. Update the valkey-hashes repository with the new release hash - https://github.com/valkey-io/valkey-hashes. To compute the sha256 hash, run the following commands for the respective release version and publish a PR like [this](https://github.com/valkey-io/valkey-hashes/pull/5).
+6. Update the valkey-hashes repository with the new release hash - https://github.com/valkey-io/valkey-hashes. To compute the SHA-256 hash, run the following command for the respective release version and submit a PR like [this](https://github.com/valkey-io/valkey-hashes/pull/5).
 
     ```bash
     VERSION=8.0.0-rc2;
