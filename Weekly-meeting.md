@@ -3,9 +3,12 @@ We have a weekly meeting every Monday or Tuesday to discuss topics in an online 
 
 | Date | Time | Recommend geography attendance
 | - | - | -
-| 11/18/2025 | 02:00 UTC | Asia/Americas
-| 11/25/2025 | 16:00 UTC | America/Europe
-| 12/02/2025 | 08:00 UTC | Europe/Asia
+| 2024-11-18 | 02:00 UTC | Asia/Americas
+| 2024-11-25 | 16:00 UTC | America/Europe
+| 2024-12-02 | 08:00 UTC | Europe/Asia
+| 2024-12-09 | 02:00 UTC | Asia/Americas
+| 2024-12-16 | 16:00 UTC | America/Europe
+| 2024-12-23 | 08:00 UTC | Europe/Asia
 
 Please join the slack to request access to the link. We have a very lightweight verification process to protect the members of our community.
 
