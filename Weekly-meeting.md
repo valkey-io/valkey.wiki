@@ -1,3 +1,12 @@
+# Weekly meeting schedule
+Please join the slack to request access to the link. We have a very lightweight verification process to protect the members of our community.
+
+| Date | Time | Recommend geography attendance
+| - | - | -
+| 11/18/2025 | 02:00 UTC | Asia/Americas
+| 11/25/2025 | 16:00 UTC | America/Europe
+| 12/02/2025 | 08:00 UTC | Europe/Asia
+
 # Valkey Meeting notes
 
 ## Format and introduction
