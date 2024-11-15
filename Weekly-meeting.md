@@ -1,11 +1,13 @@
 # Weekly meeting schedule
-Please join the slack to request access to the link. We have a very lightweight verification process to protect the members of our community.
+We have a weekly meeting every Monday or Tuesday to discuss topics in an online fashion. The exact time varies from week to week to accommodate our community members from all timezones. Please use the following calendar to find a time to attend.
 
 | Date | Time | Recommend geography attendance
 | - | - | -
 | 11/18/2025 | 02:00 UTC | Asia/Americas
 | 11/25/2025 | 16:00 UTC | America/Europe
 | 12/02/2025 | 08:00 UTC | Europe/Asia
+
+Please join the slack to request access to the link. We have a very lightweight verification process to protect the members of our community.
 
 # Valkey Meeting notes
 
