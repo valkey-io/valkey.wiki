@@ -41,6 +41,16 @@ If you are an active contributor and on the invite, you can add items here to be
 
 ??
 
+### Core team sync 2024-11-18
+
+### Core team sync 2024-11-11
+
+### Core team sync 2024-11-04
+
+### Core team sync 2024-09-30
+
+### Core team sync 2024-09-09
+
 ### Core team sync 2024-09-02
 
 * Valkey 8.0.0-rc2
