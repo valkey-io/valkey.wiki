@@ -36,7 +36,11 @@ Core team syncs happen every Monday at 14:00 UTC. Given the geographic distribut
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
 ## Past meetings
-rd.
+
+### Core team sync 2024-11-25
+
+??
+
 ### Core team sync 2024-09-02
 
 * Valkey 8.0.0-rc2
