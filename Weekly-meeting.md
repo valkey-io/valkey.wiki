@@ -39,7 +39,12 @@ If you are an active contributor and on the invite, you can add items here to be
 
 ### Core team sync 2024-11-25
 
-??
+* lets pre bump version.h (do it now_)
+* Do we want to backport https://github.com/valkey-io/valkey/pull/1310
+* Reply offload - https://github.com/valkey-io/valkey/issues/1353 - heads up
+* RBD channel on by default for 8.1
+
+
 
 ### Core team sync 2024-11-18
 
