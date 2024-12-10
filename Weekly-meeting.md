@@ -39,6 +39,8 @@ If you are an active contributor and on the invite, you can add items here to be
 
 ### Core team sync 2024-12-09
 
+* Quick commit on: https://github.com/valkey-io/valkey/pull/1324, just to confirm the behavior.
+
 ### Core team sync 2024-12-02
 
 ### Core team sync 2024-11-25
