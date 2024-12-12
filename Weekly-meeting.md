@@ -35,6 +35,10 @@ Core team syncs happen every Monday at 14:00 UTC. Given the geographic distribut
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
+### Core team sync 2024-12-16
+
+* Admin port
+
 ## Past meetings
 
 ### Core team sync 2024-12-09
