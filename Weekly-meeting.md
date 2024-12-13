@@ -37,7 +37,10 @@ If you are an active contributor and on the invite, you can add items here to be
 
 ### Core team sync 2024-12-16
 
-* Admin port
+* Discuss PR https://github.com/valkey-io/valkey/pull/1120 (admin-port)
+* Discuss valkeyJSON and valkey-bloom release plan
+* Discuss VSS with Redis
+* Discuss Atomic Slot Migration feature
 
 ## Past meetings
 
