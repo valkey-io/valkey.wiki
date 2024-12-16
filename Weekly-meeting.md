@@ -37,7 +37,9 @@ If you are an active contributor and on the invite, you can add items here to be
 
 ### Core team sync 2024-12-16
 
-* Discuss PR https://github.com/valkey-io/valkey/pull/1120 (admin-port)
+* Vote PR https://github.com/valkey-io/valkey/pull/1120 (admin-port)
+* Vote PR https://github.com/valkey-io/valkey/pull/1277 (Adds support for scripting engines as Valkey modules)
+* Discuss PR https://github.com/valkey-io/valkey/pull/1351 (allow READONLY&READWRITE only after CLIENT CAPA REDIRECT for standalone mode)
 * Discuss valkeyJSON and valkey-bloom release plan
 * Discuss VSS with Redis
 * Discuss Atomic Slot Migration feature
