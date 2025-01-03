@@ -40,6 +40,7 @@ If you are an active contributor and on the invite, you can add items here to be
 * Discuss PR https://github.com/valkey-io/valkey/pull/1487 (Add availability_zone to the HELLO response)
 * Discuss Atomic slot migration HLD https://github.com/valkey-io/valkey/issues/23
 * Discuss https://github.com/valkey-io/valkey/pull/1401 (Adding Missing filters to CLIENT LIST and Dedup Parsing)
+* Vote PR https://github.com/valkey-io/valkey/pull/1294 (Feature COMMANDLOG to record slow execution and large request/reply)
 
 ## Past meetings
 
