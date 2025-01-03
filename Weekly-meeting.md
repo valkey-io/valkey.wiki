@@ -37,10 +37,12 @@ If you are an active contributor and on the invite, you can add items here to be
 
 ### Core team sync 2025-01-06
 
-* Discuss PR https://github.com/valkey-io/valkey/pull/1487 (Add availability_zone to the HELLO response)
+* Discuss https://github.com/valkey-io/valkey-rfc/pull/14  (OBSERVE command for enhanced observability in Valkey)
 * Discuss Atomic slot migration HLD https://github.com/valkey-io/valkey/issues/23
+* Discuss Valkey Vector Search RFC https://github.com/valkey-io/valkey-rfc/pull/15
 * Discuss https://github.com/valkey-io/valkey/pull/1401 (Adding Missing filters to CLIENT LIST and Dedup Parsing)
 * Vote PR https://github.com/valkey-io/valkey/pull/1294 (Feature COMMANDLOG to record slow execution and large request/reply)
+* Discuss PR https://github.com/valkey-io/valkey/pull/1487 (Add availability_zone to the HELLO response) -- IF there is time
 
 ## Past meetings
 
