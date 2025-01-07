@@ -35,9 +35,8 @@ Core team syncs happen every Monday at 14:00 UTC. Given the geographic distribut
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
-### Core team sync 2025-01-06
+### Core team sync 2025-01-13 (Draft)
 
-* Discuss https://github.com/valkey-io/valkey-rfc/pull/14  (OBSERVE command for enhanced observability in Valkey)
 * Discuss Atomic slot migration HLD https://github.com/valkey-io/valkey/issues/23
 * Discuss Valkey Vector Search RFC https://github.com/valkey-io/valkey-rfc/pull/15
 * Discuss https://github.com/valkey-io/valkey/pull/1401 (Adding Missing filters to CLIENT LIST and Dedup Parsing)
@@ -45,6 +44,10 @@ If you are an active contributor and on the invite, you can add items here to be
 * Discuss PR https://github.com/valkey-io/valkey/pull/1487 (Add availability_zone to the HELLO response) -- IF there is time
 
 ## Past meetings
+
+### Core team sync 2025-01-06
+
+* Discuss https://github.com/valkey-io/valkey-rfc/pull/14  (OBSERVE command for enhanced observability in Valkey)
 
 ### Core team sync 2024-12-30   No meeting around new year
 
