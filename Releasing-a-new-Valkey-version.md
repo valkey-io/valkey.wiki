@@ -19,3 +19,18 @@ TBD
     ```
 
 7. Update the valkey-container repository - [How to build and publish new version Docker Image](https://github.com/valkey-io/valkey-container/?tab=readme-ov-file#how-to-build-and-publish-new-version-docker-image)
+
+8. The valkey-doc repository:
+   * If the version we're releasing is the latest version (i.e. not a patch release of an older version), update the version info in the top of the Makefile. Example:
+     ```
+     # Version info
+     VERSION ?= 8.0.2
+     DATE ?= 2025-01-08
+     ```
+     This version info is used in the headers and footers of man pages by default, but can be overridden. Make the change as a PR to the doc repo and merge it.
+   * Tag the version on the main branch. Example:
+     ```
+     git tag -m "Documentation for Valkey 8.0.2" 8.0.2
+     git push --tags
+     ```
+   * Note: Our docs are not versioned, but we tag it anyway whenever we release a new version to get reproducible builds. This was requested by the Fedora packagers.
