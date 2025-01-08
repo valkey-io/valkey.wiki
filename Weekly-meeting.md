@@ -8,8 +8,10 @@ We have a weekly meeting every Monday or Tuesday, depending on timezone, to disc
 | 2024-12-23 | 08:00 UTC | Europe/Asia
 | 2024-12-30 | 02:00 UTC | Asia/Americas
 | 2025-01-05 | 16:00 UTC | America/Europe
-| 2025-01-12 | 08:00 UTC | Europe/Asia
-| 2025-01-19 | 02:00 UTC | Asia/Americas
+| 2025-01-13 | 15:00 UTC 
+| 2025-01-20 | 15:00 UTC 
+| 2025-01-27 | 15:00 UTC 
+| 2025-02-03 | 15:00 UTC 
 
 Please join the slack to request access to the link. We have a very lightweight verification process to protect the members of our community.
 
