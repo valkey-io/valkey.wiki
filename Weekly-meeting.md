@@ -30,20 +30,20 @@ Notes will take the form of:
 
 # Core team syncs
 
-Core team syncs happen every Monday at 14:00 UTC. Given the geographic distribution of the team, we are trying to keep the attendance small and we are currently not publishing a public invite.  The meetings is open to those that have a topic to discuss though, simply add a request to discuss it in an issue and we will get you the invite.
+Core team syncs happen every Monday at 15:00 UTC. Given the geographic distribution of the team, we are trying to keep the attendance small and we are currently not publishing a public invite.  The meetings is open to those that have a topic to discuss though, simply add a request to discuss it in an issue and we will get you the invite.
 
 
 ## Next agenda
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
-### Core team sync 2025-01-13 (Draft)
+### Core team sync 2025-01-13  (15:00 UTC All zones)
 
+* Discuss Valkey Vector Search RFC https://github.com/valkey-io/valkey-rfc/pull/15 
 * Discuss Atomic slot migration HLD https://github.com/valkey-io/valkey/issues/23
-* Discuss Valkey Vector Search RFC https://github.com/valkey-io/valkey-rfc/pull/15
-* Discuss https://github.com/valkey-io/valkey/pull/1401 (Adding Missing filters to CLIENT LIST and Dedup Parsing)
-* Vote PR https://github.com/valkey-io/valkey/pull/1294 (Feature COMMANDLOG to record slow execution and large request/reply)
-* Discuss PR https://github.com/valkey-io/valkey/pull/1487 (Add availability_zone to the HELLO response) -- IF there is time
+* Vote for PR https://github.com/valkey-io/valkey/pull/1519 (add paused_actions for INFO stats)
+* Vote for PR https://github.com/valkey-io/valkey/pull/1401 (Adding Missing filters to CLIENT LIST and Dedup Parsing)
+
 
 ## Past meetings
 
