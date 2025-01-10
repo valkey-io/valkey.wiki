@@ -1,5 +1,5 @@
 # Weekly meeting schedule
-We have a weekly meeting every Monday or Tuesday, depending on timezone, to discuss topics in an online fashion. The exact time varies from week to week to accommodate our community members from all timezones. Please use the following calendar to find a time to attend.
+We typically have a weekly meeting every Monday at 15:00 UTC.
 
 | Date | Time | Recommend geography attendance
 | - | - | -
@@ -8,10 +8,10 @@ We have a weekly meeting every Monday or Tuesday, depending on timezone, to disc
 | 2024-12-23 | 08:00 UTC | Europe/Asia
 | 2024-12-30 | 02:00 UTC | Asia/Americas
 | 2025-01-05 | 16:00 UTC | America/Europe
-| 2025-01-13 | 15:00 UTC 
-| 2025-01-20 | 15:00 UTC 
-| 2025-01-27 | 15:00 UTC 
-| 2025-02-03 | 15:00 UTC 
+| 2025-01-13 | 15:00 UTC | All zones
+| 2025-01-20 | 15:00 UTC | All zones
+| 2025-01-27 | 15:00 UTC | All zones
+| 2025-02-03 | 15:00 UTC | All zones
 
 Please join the slack to request access to the link. We have a very lightweight verification process to protect the members of our community.
 
