@@ -39,6 +39,8 @@ If you are an active contributor and on the invite, you can add items here to be
 
 ### Core team sync 2025-01-20  (15:00 UTC All zones)
 
+* https://github.com/valkey-io/valkey/issues/68
+
 
 ## Past meetings
 
