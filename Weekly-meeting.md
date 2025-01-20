@@ -37,6 +37,11 @@ Core team syncs happen every Monday at 15:00 UTC. Given the geographic distribut
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
+### Core team sync 2025-01-27  (15:00 UTC All zones)
+
+
+## Past meetings
+
 ### Core team sync 2025-01-20  (15:00 UTC All zones)
 
 * 8.1 Release
@@ -45,12 +50,6 @@ If you are an active contributor and on the invite, you can add items here to be
   * Discussion deferred, Ping will discuss with BinBin offline
 * Support Empty Set - https://github.com/valkey-io/valkey/issues/68
   * Implementation is waiting for hash field expiration first. See https://github.com/valkey-io/valkey/issues/640. 
-* Extended Valkey client introspection functionality - https://github.com/valkey-io/valkey/issues/668
-* Log format of per component log - https://github.com/valkey-io/valkey/issues/1509
-* New configure-endpoint parameter  - https://github.com/valkey-io/valkey-rfc/pull/16
-* Add paused_purpose to INFO CLIENTS - https://github.com/valkey-io/valkey/pull/1564
-
-## Past meetings
 
 ### Core team sync 2025-01-13  (15:00 UTC All zones)
 
