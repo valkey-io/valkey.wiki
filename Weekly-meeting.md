@@ -39,6 +39,7 @@ If you are an active contributor and on the invite, you can add items here to be
 
 ### Core team sync 2025-01-20  (15:00 UTC All zones)
 
+* Discuss Atomic slot migration HLD - https://github.com/valkey-io/valkey/issues/23
 * Support Empty Set - https://github.com/valkey-io/valkey/issues/68
 * Extended Valkey client introspection functionality - https://github.com/valkey-io/valkey/issues/668
 * Log format of per component log - https://github.com/valkey-io/valkey/issues/1509
