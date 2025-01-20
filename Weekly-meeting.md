@@ -39,8 +39,12 @@ If you are an active contributor and on the invite, you can add items here to be
 
 ### Core team sync 2025-01-20  (15:00 UTC All zones)
 
+* 8.1 Release
+  * RC1 on February 11th.
 * Discuss Atomic slot migration HLD - https://github.com/valkey-io/valkey/issues/23
+  * Discussion deferred, Ping will discuss with BinBin offline
 * Support Empty Set - https://github.com/valkey-io/valkey/issues/68
+  * Implementation is waiting for hash field expiration first. See https://github.com/valkey-io/valkey/issues/640. 
 * Extended Valkey client introspection functionality - https://github.com/valkey-io/valkey/issues/668
 * Log format of per component log - https://github.com/valkey-io/valkey/issues/1509
 * New configure-endpoint parameter  - https://github.com/valkey-io/valkey-rfc/pull/16
