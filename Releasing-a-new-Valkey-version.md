@@ -1,5 +1,10 @@
 ### Major/minor release
-TBD
+
+Same as patch release below, and additionally
+
+1. Run the ruby script to extract module API docs (extracted from comments in src/module.c) and commit it in the doc repo
+
+       ./utils/generate-module-api-doc.rb > $DOC_REPO/topics/topics/modules-api-ref.md
 
 ### New patch release
 
