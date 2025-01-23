@@ -39,6 +39,13 @@ If you are an active contributor and on the invite, you can add items here to be
 
 ### Core team sync 2025-01-27  (15:00 UTC All zones)
 
+1. Scripting engine modulization (Ricardo)
+   1. Allows users to replace builtin Lua with LuaJit, Lua 5.3, etc.
+   1. Convert builtin Lua to module? (how and why)
+   1. How to disable the builtin Lua: Just unload the module? (issue [#1204](https://github.com/valkey-io/valkey/issues/1204))
+   1. Current state: Module API for defining scripting engines already merged, but needs more API changes for EVAL and for being able to completely provide a Lua engine using module API.
+   1. Multiple Lua can co-exist in modules if we just change the call to `dlopen()` in module.c to use the `RTLD_DEEPBIND` flag. Safe to change?
+1. Decisions we have to make before RC1. What to prioritize?
 
 ## Past meetings
 
