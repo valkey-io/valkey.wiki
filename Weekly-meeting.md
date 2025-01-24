@@ -45,7 +45,7 @@ If you are an active contributor and on the invite, you can add items here to be
    1. How to disable the builtin Lua: Just unload the module? (issue [#1204](https://github.com/valkey-io/valkey/issues/1204))
    1. Current state: Module API for defining scripting engines already merged (PR [#1277](https://github.com/valkey-io/valkey/pull/1277)), but needs some more API changes for EVAL and for being able to completely provide a Lua engine using module API.
    1. Multiple Lua can co-exist in modules if we just change the call to `dlopen()` in module.c to use the `RTLD_DEEPBIND` flag. Safe to change?
-1. Decisions we have to make before RC1. What to prioritize?
+2. Decisions we have to make before RC1. What to prioritize?
 
 ## Past meetings
 
