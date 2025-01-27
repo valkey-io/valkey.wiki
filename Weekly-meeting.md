@@ -51,6 +51,7 @@ If you are an active contributor and on the invite, you can add items here to be
    1. Add paused_reason to INFO CLIENTS  https://github.com/valkey-io/valkey/pull/1564
    1. Extend LATENCY LATEST to add min / sum / cnt stats   https://github.com/valkey-io/valkey/pull/1570
    1. Add new SCRIPT STATS subcommand    https://github.com/valkey-io/valkey/pull/1418  
+   1. Reply Offload yes/no https://github.com/valkey-io/valkey/pull/1457
 1. discuss generally our stance regarding minor code improvements / refactoring / syntactic sugar changes.
 
 ## Past meetings
