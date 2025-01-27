@@ -55,7 +55,7 @@ If you are an active contributor and on the invite, you can add items here to be
       1. We decided that we want a separate pull request for this change.
 1. Decisions we have to make before RC1. What to prioritize?
    1. Rolling downgrade, forward compatibility  https://github.com/valkey-io/valkey/issues/1108  (Vote)
-      1. Approved
+      1. Approved the PR "Relaxed RDB version check" https://github.com/valkey-io/valkey/pull/1604
    1. Add key-eviction-memory parameter for evicting key earlier to avoid OOM  https://github.com/valkey-io/valkey/pull/831
       1. No consensus about config name and semantics. Discussion continues on the PR.
    1. Add paused_reason to INFO CLIENTS  https://github.com/valkey-io/valkey/pull/1564
