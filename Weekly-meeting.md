@@ -37,24 +37,38 @@ Core team syncs happen every Monday at 15:00 UTC. Given the geographic distribut
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
+### Core team sync 2025-02-03  (15:00 UTC All zones)
+
+
+
+## Past meetings
+
 ### Core team sync 2025-01-27  (15:00 UTC All zones)
 
 1. Scripting engine modulization (Ricardo)
    1. Allows users to replace builtin Lua with LuaJit, Lua 5.3, etc.
    1. Convert builtin Lua to module? (how and why) (issue [#1627](https://github.com/valkey-io/valkey/issues/1627))
+      1. We decided to postpone this to after 8.1.
    1. How to disable the builtin Lua: Just unload the module? (issue [#1204](https://github.com/valkey-io/valkey/issues/1204))
    1. Current state: Module API for defining scripting engines already merged (PR [#1277](https://github.com/valkey-io/valkey/pull/1277)), but needs some more API changes for EVAL and for being able to completely provide a Lua engine using module API.
    1. Multiple Lua can co-exist in modules if we just change the call to `dlopen()` in module.c to use the `RTLD_DEEPBIND` flag. Safe to change?
+      1. We decided that we want a separate pull request for this change.
 1. Decisions we have to make before RC1. What to prioritize?
    1. Rolling downgrade, forward compatibility  https://github.com/valkey-io/valkey/issues/1108  (Vote)
+      1. Approved
    1. Add key-eviction-memory parameter for evicting key earlier to avoid OOM  https://github.com/valkey-io/valkey/pull/831
+      1. No consensus about config name and semantics. Discussion continues on the PR.
    1. Add paused_reason to INFO CLIENTS  https://github.com/valkey-io/valkey/pull/1564
+      1. Please approve or comment on the PR.
    1. Extend LATENCY LATEST to add min / sum / cnt stats   https://github.com/valkey-io/valkey/pull/1570
-   1. Add new SCRIPT STATS subcommand    https://github.com/valkey-io/valkey/pull/1418  
+      1. The usefulness of the `min` field is questioned. Maybe we can skip that one and keep the other fields. Comment on the PR.
+   1. Add new SCRIPT STATS subcommand    https://github.com/valkey-io/valkey/pull/1418
+      1. The usefulness of this command is questioned, and whether stats for scripts and functions should be covered by the same commands. Ricardo will think about the usefulness of this command while working on scripting engine modularization.
    1. Reply Offload yes/no https://github.com/valkey-io/valkey/pull/1457
+      1. Concerns about the complexity of the optimization and whether the performance improvement is large enough to justify the complexity.
+      1. Suggestion to open separate PR with a simpler approach, which would only avoid copying large strings (e.g. more than one page size) to the reply buffer, and would not be limited to IO threads. It is likely less performant, but can be achieved with a smaller change and less complexity. Ideas to be posted on the PR.
 1. discuss generally our stance regarding minor code improvements / refactoring / syntactic sugar changes.
-
-## Past meetings
+  * We discussed. No consensus about general stance. Changes that are objectively to the better (correcting typos) are more often accepted than changes that are more about personal preferences. Git blame is used extensively by some of us, so there's benefit in avoiding changes.
 
 ### Core team sync 2025-01-20  (15:00 UTC All zones)
 
