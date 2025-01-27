@@ -68,7 +68,8 @@ If you are an active contributor and on the invite, you can add items here to be
       1. Concerns about the complexity of the optimization and whether the performance improvement is large enough to justify the complexity.
       1. Suggestion to open separate PR with a simpler approach, which would only avoid copying large strings (e.g. more than one page size) to the reply buffer, and would not be limited to IO threads. It is likely less performant, but can be achieved with a smaller change and less complexity. Ideas to be posted on the PR.
 1. discuss generally our stance regarding minor code improvements / refactoring / syntactic sugar changes.
-  * We discussed. No consensus about general stance. Changes that are objectively to the better (correcting typos) are more often accepted than changes that are more about personal preferences. Git blame is used extensively by some of us, so there's benefit in avoiding changes.
+   1. -
+      1. We discussed. No consensus about general stance. Changes that are objectively to the better (correcting typos) are more often accepted than changes that are more about personal preferences. Git blame is used extensively by some of us, so there's benefit in avoiding changes.
 
 ### Core team sync 2025-01-20  (15:00 UTC All zones)
 
