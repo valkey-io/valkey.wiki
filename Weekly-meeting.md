@@ -41,7 +41,7 @@ If you are an active contributor and on the invite, you can add items here to be
 
 1. Scripting engine modulization (Ricardo)
    1. Allows users to replace builtin Lua with LuaJit, Lua 5.3, etc.
-   1. Convert builtin Lua to module? (how and why) (issue [#1627]()https://github.com/valkey-io/valkey/issues/1627))
+   1. Convert builtin Lua to module? (how and why) (issue [#1627](https://github.com/valkey-io/valkey/issues/1627))
    1. How to disable the builtin Lua: Just unload the module? (issue [#1204](https://github.com/valkey-io/valkey/issues/1204))
    1. Current state: Module API for defining scripting engines already merged (PR [#1277](https://github.com/valkey-io/valkey/pull/1277)), but needs some more API changes for EVAL and for being able to completely provide a Lua engine using module API.
    1. Multiple Lua can co-exist in modules if we just change the call to `dlopen()` in module.c to use the `RTLD_DEEPBIND` flag. Safe to change?
