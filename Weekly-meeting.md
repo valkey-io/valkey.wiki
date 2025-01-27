@@ -45,12 +45,13 @@ If you are an active contributor and on the invite, you can add items here to be
    1. How to disable the builtin Lua: Just unload the module? (issue [#1204](https://github.com/valkey-io/valkey/issues/1204))
    1. Current state: Module API for defining scripting engines already merged (PR [#1277](https://github.com/valkey-io/valkey/pull/1277)), but needs some more API changes for EVAL and for being able to completely provide a Lua engine using module API.
    1. Multiple Lua can co-exist in modules if we just change the call to `dlopen()` in module.c to use the `RTLD_DEEPBIND` flag. Safe to change?
-2. Decisions we have to make before RC1. What to prioritize?
+1. Decisions we have to make before RC1. What to prioritize?
    1. Rolling downgrade, forward compatibility  https://github.com/valkey-io/valkey/issues/1108  (Vote)
    1. Add key-eviction-memory parameter for evicting key earlier to avoid OOM  https://github.com/valkey-io/valkey/pull/831
    1. Add paused_reason to INFO CLIENTS  https://github.com/valkey-io/valkey/pull/1564
    1. Extend LATENCY LATEST to add min / sum / cnt stats   https://github.com/valkey-io/valkey/pull/1570
    1. Add new SCRIPT STATS subcommand    https://github.com/valkey-io/valkey/pull/1418  
+1. discuss generally our stance regarding minor code improvements / refactoring / syntactic sugar changes.
 
 ## Past meetings
 
