@@ -6,7 +6,7 @@ Same as patch release below, and additionally
 
    1. Run the ruby script to extract module API docs (extracted from comments in src/module.c)
 
-       ./utils/generate-module-api-doc.rb > $DOC_REPO/topics/topics/modules-api-ref.md
+          ./utils/generate-module-api-doc.rb > $DOC_REPO/topics/topics/modules-api-ref.md
 
    2. Update the *List of supported versions* in the doc repo on [topics/releases.md](https://github.com/valkey-io/valkey-doc/blob/main/topics/releases.md#list-of-supported-versions)
 
