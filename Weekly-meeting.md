@@ -3,15 +3,9 @@ We typically have a weekly meeting every Monday at 15:00 UTC.
 
 | Date | Time | Recommend geography attendance
 | - | - | -
-| 2024-12-09 | 02:00 UTC | Asia/Americas
-| 2024-12-16 | 16:00 UTC | America/Europe
-| 2024-12-23 | 08:00 UTC | Europe/Asia
-| 2024-12-30 | 02:00 UTC | Asia/Americas
-| 2025-01-05 | 16:00 UTC | America/Europe
-| 2025-01-13 | 15:00 UTC | All zones
-| 2025-01-20 | 15:00 UTC | All zones
-| 2025-01-27 | 15:00 UTC | All zones
-| 2025-02-03 | 15:00 UTC | All zones
+| 2025-02-10 | 15:00 UTC | All zones
+| 2025-02-17 | 15:00 UTC | All zones
+| 2025-02-24 | 15:00 UTC | All zones
 
 Please join the slack to request access to the link. We have a very lightweight verification process to protect the members of our community.
 
@@ -36,10 +30,13 @@ Core team syncs happen every Monday at 15:00 UTC. Given the geographic distribut
 ## Next agenda
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
+### Core team sync 2025-02-17  (15:00 UTC All zones)
+
+* Discuss future of kubernete operator.
+
+### Core team sync 2025-02-10  (15:00 UTC All zones)
 
 ### Core team sync 2025-02-03  (15:00 UTC All zones)
-
-
 
 ## Past meetings
 
