@@ -37,7 +37,8 @@ If you are an active contributor and on the invite, you can add items here to be
 ### Core team sync 2025-02-10  (15:00 UTC All zones)
 
 1. Discuss the naming issue for PR https://github.com/valkey-io/valkey/pull/831
-2. RC1 release content:
+2. New item for RC1? https://github.com/valkey-io/valkey/pull/1698 Show capa in client list
+3. RC1 release content:
    - https://github.com/valkey-io/valkey/pull/1701 - Debugger support for scripting engines.
    - https://github.com/valkey-io/valkey/pull/1091 - need to align everyone that we are taking this to rc1.
    - https://github.com/valkey-io/valkey/pull/978 - is this ready to be merged?
