@@ -38,6 +38,7 @@ If you are an active contributor and on the invite, you can add items here to be
 
 1. Discuss the naming issue for PR https://github.com/valkey-io/valkey/pull/831
 2. RC1 release content:
+   - https://github.com/valkey-io/valkey/pull/1701 - Debugger support for scripting engines.
    - https://github.com/valkey-io/valkey/pull/1091 - need to align everyone that we are taking this to rc1.
    - https://github.com/valkey-io/valkey/pull/978 - is this ready to be merged?
    - 
