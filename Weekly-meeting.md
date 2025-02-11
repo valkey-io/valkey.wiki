@@ -33,6 +33,7 @@ If you are an active contributor and on the invite, you can add items here to be
 ### Core team sync 2025-02-17  (15:00 UTC All zones)
 
 * Discuss future of kubernete operator.
+* Discuss PR https://github.com/valkey-io/valkey/pull/1357 -- Add new replicate module API to bypass command validation
 
 ### Core team sync 2025-02-10  (15:00 UTC All zones)
 
