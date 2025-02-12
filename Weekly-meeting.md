@@ -35,19 +35,28 @@ If you are an active contributor and on the invite, you can add items here to be
 * Discuss future of kubernete operator.
 * Discuss PR https://github.com/valkey-io/valkey/pull/1357 -- Add new replicate module API to bypass command validation
 
+## Past meetings
+
 ### Core team sync 2025-02-10  (15:00 UTC All zones)
 
 1. Discuss the naming issue for PR https://github.com/valkey-io/valkey/pull/831
 2. New item for RC1? https://github.com/valkey-io/valkey/pull/1698 Show capa in client list
 3. RC1 release content:
    - https://github.com/valkey-io/valkey/pull/1701 - Debugger support for scripting engines.
+     - Decided to postpone to 9.0. Conversation about whether we should drop support for script debugging.
    - https://github.com/valkey-io/valkey/pull/1091 - need to align everyone that we are taking this to rc1.
+     - We skip it for RC1. We can include it in RC2 if it's approved until then.
    - https://github.com/valkey-io/valkey/pull/978 - is this ready to be merged?
-   - 
+     - ?
+4. Release candidate version numbering.
+   - Whether to revise the decision to use 8.1 rather than 8.2, https://github.com/valkey-io/valkey/issues/1650
+     - Decision to stick to 8.1
+   - Which version to use for release candidates e.g. in the INFO and HELLO fields. Options: `8.0.240`, `8.1.0` (same as GA), `8.1.0-rc1`.
+     - Discussion of pros and cons of each option.
+     - Decision(?) to use the GA version `8.1.0` for all release candidates.
+
 
 ### Core team sync 2025-02-03  (15:00 UTC All zones)
-
-## Past meetings
 
 ### Core team sync 2025-01-27  (15:00 UTC All zones)
 
