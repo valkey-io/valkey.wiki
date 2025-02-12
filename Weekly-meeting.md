@@ -48,15 +48,18 @@ If you are an active contributor and on the invite, you can add items here to be
      - We skip it for RC1. We can include it in RC2 if it's approved until then.
    - https://github.com/valkey-io/valkey/pull/978 - is this ready to be merged?
      - ?
-4. Release candidate version numbering.
+
+### Core team sync 2025-02-03  (15:00 UTC All zones)
+
+1. Which features can make it to the 8.1.0-rc1.
+   - Various discussion about the release.
+2. Release candidate version numbering.
    - Whether to revise the decision to use 8.1 rather than 8.2, https://github.com/valkey-io/valkey/issues/1650
      - Decision to stick to 8.1
    - Which version to use for release candidates e.g. in the INFO and HELLO fields. Options: `8.0.240`, `8.1.0` (same as GA), `8.1.0-rc1`.
      - Discussion of pros and cons of each option.
      - Decision(?) to use the GA version `8.1.0` for all release candidates.
 
-
-### Core team sync 2025-02-03  (15:00 UTC All zones)
 
 ### Core team sync 2025-01-27  (15:00 UTC All zones)
 
