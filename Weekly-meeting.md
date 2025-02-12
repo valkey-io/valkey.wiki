@@ -58,7 +58,8 @@ If you are an active contributor and on the invite, you can add items here to be
      - Decision to stick to 8.1
    - Which version to use for release candidates e.g. in the INFO and HELLO fields. Options: `8.0.240`, `8.1.0` (same as GA), `8.1.0-rc1`.
      - Discussion of pros and cons of each option.
-     - Decision(?) to use the GA version `8.1.0` for all release candidates.
+     - Decision(?) to use the GA version `8.1.0` identical for all release candidates and for the GA release.
+     - Idea raised about introducing an INFO field to identify that the server is running a release candidate.
 
 
 ### Core team sync 2025-01-27  (15:00 UTC All zones)
