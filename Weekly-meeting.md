@@ -30,12 +30,18 @@ Core team syncs happen every Monday at 15:00 UTC. Given the geographic distribut
 ## Next agenda
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
+
+* Quick approval items: 
+  1. https://github.com/valkey-io/valkey/pull/1690 - New cluster config
+
+## Past meetings
+
 ### Core team sync 2025-02-17  (15:00 UTC All zones)
 
 * Discuss future of kubernete operator.
+  * Good progress. Will try to get everyone together to collect the requirements.
 * Discuss PR https://github.com/valkey-io/valkey/pull/1357 -- Add new replicate module API to bypass command validation
-
-## Past meetings
+  * Updated proposal about the the implementation.
 
 ### Core team sync 2025-02-10  (15:00 UTC All zones)
 
