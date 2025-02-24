@@ -34,6 +34,7 @@ If you are an active contributor and on the invite, you can add items here to be
 * Quick approval items: 
   1. https://github.com/valkey-io/valkey/pull/1690 - New cluster config
   2. https://github.com/valkey-io/valkey/pull/1559 - control lulwat version
+  3. Discuss RC2?
 
 ## Past meetings
 
