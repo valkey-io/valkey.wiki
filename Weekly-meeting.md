@@ -31,10 +31,8 @@ Core team syncs happen every Monday at 15:00 UTC. Given the geographic distribut
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
-* Quick approval items: 
-  1. https://github.com/valkey-io/valkey/pull/1690 - New cluster config
-  2. https://github.com/valkey-io/valkey/pull/1559 - control lulwat version
-  3. Discuss RC2?
+1. Module versioning and bundling strategy - https://github.com/valkey-io/valkey/issues/408
+
 
 ## Past meetings
 
