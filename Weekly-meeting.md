@@ -38,9 +38,16 @@ If you are an active contributor and on the invite, you can add items here to be
 
 ## Past meetings
 
+### Core team sync 2025-02-24  (15:00 UTC All zones)
+
+* Finalize server config `cluster-manual-failover-timeout` min/max value https://github.com/valkey-io/valkey/pull/1690.
+  * Very high failover timeout could cause write unavailability, so might be beneficial to add a cancel command. However, it's premature to build it without anyone needing it. Hence, decided against it.
+* Possibly a breaking change for some clients depending on the output so it shouldn't be included in 8.1 https://github.com/valkey-io/valkey/pull/1559
+* Discussed RC2 - Stabilization of test failures in progress. No new major features are getting built in. 3 weeks cadence of RC release can be followed.
+
 ### Core team sync 2025-02-17  (15:00 UTC All zones)
 
-* Discuss future of kubernete operator.
+* Discuss future of kubernetes operator.
   * Good progress. Will try to get everyone together to collect the requirements.
 * Discuss PR https://github.com/valkey-io/valkey/pull/1357 -- Add new replicate module API to bypass command validation
   * Updated proposal about the the implementation.
