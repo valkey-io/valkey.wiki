@@ -3,9 +3,9 @@ We typically have a weekly meeting every Monday at 15:00 UTC.
 
 | Date | Time | Recommend geography attendance
 | - | - | -
-| 2025-02-10 | 15:00 UTC | All zones
-| 2025-02-17 | 15:00 UTC | All zones
-| 2025-02-24 | 15:00 UTC | All zones
+| 2025-03-03 | 15:00 UTC | All zones
+| 2025-03-10 | 15:00 UTC | All zones
+| 2025-03-17 | 15:00 UTC | All zones
 
 Please join the slack to request access to the link. We have a very lightweight verification process to protect the members of our community.
 
