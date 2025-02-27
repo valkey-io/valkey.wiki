@@ -1,13 +1,5 @@
 # Weekly meeting schedule
-We typically have a weekly meeting every Monday at 15:00 UTC.
-
-| Date | Time | Recommend geography attendance
-| - | - | -
-| 2025-03-03 | 15:00 UTC | All zones
-| 2025-03-10 | 15:00 UTC | All zones
-| 2025-03-17 | 15:00 UTC | All zones
-
-Please join the slack to request access to the link. We have a very lightweight verification process to protect the members of our community.
+We typically have a weekly meeting every Monday at 15:00 UTC. You can find the link and the exact details of the upcoming meetings here: https://zoom-lfx.platform.linuxfoundation.org/meetings/valkey?view=week.
 
 # Valkey Meeting notes
 
