@@ -34,8 +34,9 @@ If you are an active contributor and on the invite, you can add items here to be
 
 1. Module versioning and bundling strategy - https://github.com/valkey-io/valkey/issues/408
 2. More refined memory management system   - https://github.com/valkey-io/valkey/issues/1792
-3. Add last_fork_start_time to INFO STATS  - https://github.com/valkey-io/valkey/pull/978
-4. Introduce cluster-ignore-disk-write-errors to prevent the process from existing when saving fails  https://github.com/valkey-io/valkey/pull/1032
+3. Add cluster-manual-failover-timeout to configure the timeout for manual failover  - https://github.com/valkey-io/valkey/pull/1690
+4. Add last_fork_start_time to INFO STATS  - https://github.com/valkey-io/valkey/pull/978
+5. Introduce cluster-ignore-disk-write-errors to prevent the process from existing when saving fails  https://github.com/valkey-io/valkey/pull/1032
 
 
 ## Past meetings
