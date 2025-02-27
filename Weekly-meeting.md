@@ -28,10 +28,12 @@ Core team syncs happen every Monday at 15:00 UTC. Given the geographic distribut
 
 
 ## Next agenda
+### Core team sync 2025-03-03  (15:00 UTC All zones)
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
 1. Module versioning and bundling strategy - https://github.com/valkey-io/valkey/issues/408
+2. More refined memory management system   - https://github.com/valkey-io/valkey/issues/1792
 
 
 ## Past meetings
