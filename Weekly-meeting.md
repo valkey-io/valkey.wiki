@@ -30,6 +30,8 @@ If you are an active contributor and on the invite, you can add items here to be
 4. Introduce cluster-ignore-disk-write-errors to prevent the process from existing when saving fails  https://github.com/valkey-io/valkey/pull/1032
 5. Introduce a new API for shared memory for VSS - https://github.com/valkey-io/valkey/pull/1804/files
 6. Cluster with multiple databases - [issue #1671](https://github.com/valkey-io/valkey/pull/1671), [PR #1319](https://github.com/valkey-io/valkey/issues/1319)
+7. Valkey 8.1 launch time frame (do we want to launch during kubecon?)
+  1. CNCF is part of the Linux foundation, which hosts kubecon.
 
 
 ## Past meetings
