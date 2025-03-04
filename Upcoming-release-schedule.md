@@ -9,7 +9,7 @@ The GA version of Valkey 9.0 has a tentative release day of September 15th, 2025
 ### Valkey 8.1
 The next minor release is currently in the release candidate: https://github.com/valkey-io/valkey/releases/tag/8.1.0-rc1
 
-The target GA date for Valkey 8.1.0 is April 15th.
+The target GA date for Valkey 8.1.0 is April 2nd.
 
 ## Upcoming patches
 Valkey patches are released as needed. Typically expect about one patch a quarter as long as there are pending bug to backport.
