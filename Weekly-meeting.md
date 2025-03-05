@@ -31,6 +31,9 @@ If you are an active contributor and on the invite, you can add items here to be
 4. Cluster with multiple databases - [issue #1671](https://github.com/valkey-io/valkey/pull/1671), [PR #1319](https://github.com/valkey-io/valkey/issues/1319)
 5. Decide on `CLUSTER REPLICATE NO-ONE` vs `CLUSTER REPLICATE NO ONE`: https://github.com/valkey-io/valkey/pull/1674
 
+
+## Past meetings
+
 ### Core team sync 2025-03-03  (15:00 UTC All zones)
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
@@ -40,9 +43,6 @@ If you are an active contributor and on the invite, you can add items here to be
 2. Introduce a new API for shared memory for VSS - https://github.com/valkey-io/valkey/pull/1804/files
 3. Valkey 8.1 launch time frame (do we want to launch during kubecon?)
    1. CNCF is part of the Linux foundation, which hosts kubecon.
-
-
-## Past meetings
 
 ### Core team sync 2025-02-24  (15:00 UTC All zones)
 
