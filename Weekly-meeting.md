@@ -30,6 +30,7 @@ If you are an active contributor and on the invite, you can add items here to be
 3. Introduce cluster-ignore-disk-write-errors to prevent the process from existing when saving fails  https://github.com/valkey-io/valkey/pull/1032
 4. Cluster with multiple databases - [issue #1671](https://github.com/valkey-io/valkey/pull/1671), [PR #1319](https://github.com/valkey-io/valkey/issues/1319)
 5. Decide on `CLUSTER REPLICATE NO-ONE` vs `CLUSTER REPLICATE NO ONE`: https://github.com/valkey-io/valkey/pull/1674
+6. Multi DB https://github.com/valkey-io/valkey/issues/1319#issuecomment-2701745816
 
 
 ## Past meetings
