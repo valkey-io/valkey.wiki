@@ -26,7 +26,7 @@ Core team syncs happen every Monday at 15:00 UTC. Given the geographic distribut
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
 1. Ask for Valkey 8.1 - https://github.com/valkey-io/valkey/pull/1819
-  1. Is it too late?
+    1. Is it too late?
 1. More refined memory management system   - https://github.com/valkey-io/valkey/issues/1792
 2. Add last_fork_start_time to INFO STATS  - https://github.com/valkey-io/valkey/pull/978
 3. Introduce cluster-ignore-disk-write-errors to prevent the process from existing when saving fails  https://github.com/valkey-io/valkey/pull/1032
