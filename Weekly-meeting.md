@@ -21,23 +21,29 @@ Core team syncs happen every Monday at 15:00 UTC. Given the geographic distribut
 
 ## Next agenda
 
-### Core team sync 2025-03-10  (15:00 UTC All zones)
-
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
-1. Ask for Valkey 8.1 - https://github.com/valkey-io/valkey/pull/1819
-    1. Is it too late?
-1. More refined memory management system   - https://github.com/valkey-io/valkey/issues/1792
-2. Add last_fork_start_time to INFO STATS  - https://github.com/valkey-io/valkey/pull/978
-3. Introduce cluster-ignore-disk-write-errors to prevent the process from existing when saving fails  https://github.com/valkey-io/valkey/pull/1032
-4. Cluster with multiple databases - [issue #1671](https://github.com/valkey-io/valkey/pull/1671), [PR #1319](https://github.com/valkey-io/valkey/issues/1319)
-5. Decide on `CLUSTER REPLICATE NO-ONE` vs `CLUSTER REPLICATE NO ONE`: https://github.com/valkey-io/valkey/pull/1674
+
+### Core team sync 2025-03-17  (15:00 UTC All zones)
+
+1. Cluster with multiple databases - [issue #1671](https://github.com/valkey-io/valkey/pull/1671), [PR #1319](https://github.com/valkey-io/valkey/issues/1319)
 
 ## Past meetings
 
-### Core team sync 2025-03-03  (15:00 UTC All zones)
+### Core team sync 2025-03-10  (15:00 UTC All zones)
 
-If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
+1. Ask for Valkey 8.1 - https://github.com/valkey-io/valkey/pull/1819
+    1. Not sure if this API is correct, Jacob will follow up.
+1. More refined memory management system  - https://github.com/valkey-io/valkey/issues/1792
+    1. Directionally aligned on extending the existing functionality. 
+2. Add last_fork_start_time to INFO STATS  - https://github.com/valkey-io/valkey/pull/978
+    1. Punting to Valkey 9.0
+3. Introduce cluster-ignore-disk-write-errors to prevent the process from existing when saving fails  https://github.com/valkey-io/valkey/pull/1032
+    1. Punting to Valkey 9.0
+5. Decide on `CLUSTER REPLICATE NO-ONE` vs `CLUSTER REPLICATE NO ONE`: https://github.com/valkey-io/valkey/pull/1674
+    1. Decided on `CLUSTER REPLICATE NO ONE`.
+
+### Core team sync 2025-03-03  (15:00 UTC All zones)
 
 1. Module versioning and bundling strategy - https://github.com/valkey-io/valkey/issues/408
     1. Discussed an update here: https://github.com/valkey-io/valkey/issues/408#issuecomment-2694855407
