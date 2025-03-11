@@ -27,6 +27,7 @@ If you are an active contributor and on the invite, you can add items here to be
 ### Core team sync 2025-03-17  (15:00 UTC All zones)
 
 1. Cluster with multiple databases - [issue #1671](https://github.com/valkey-io/valkey/pull/1671), [PR #1319](https://github.com/valkey-io/valkey/issues/1319)
+2. Lazy memory initialization for databases https://github.com/valkey-io/valkey/pull/1609
 
 ## Past meetings
 
