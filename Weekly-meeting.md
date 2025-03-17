@@ -28,6 +28,8 @@ If you are an active contributor and on the invite, you can add items here to be
 
 1. Cluster with multiple databases - [issue #1671](https://github.com/valkey-io/valkey/pull/1671), [PR #1319](https://github.com/valkey-io/valkey/issues/1319)
 2. Lazy memory initialization for databases https://github.com/valkey-io/valkey/pull/1609
+3. Cluster topology HASH https://github.com/valkey-io/valkey/issues/1814
+
 
 ## Past meetings
 
