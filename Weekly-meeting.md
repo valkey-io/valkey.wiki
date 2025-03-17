@@ -23,15 +23,16 @@ Core team syncs happen every Monday at 15:00 UTC. Given the geographic distribut
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
+### Core team sync 2025-03-24  (14:00 UTC All zones)
 
-### Core team sync 2025-03-17  (15:00 UTC All zones)
+## Past meetings
+
+### Core team sync 2025-03-17  (14:00 UTC All zones)
 
 1. Cluster with multiple databases - [issue #1671](https://github.com/valkey-io/valkey/pull/1671), [PR #1319](https://github.com/valkey-io/valkey/issues/1319)
 2. Lazy memory initialization for databases https://github.com/valkey-io/valkey/pull/1609
 3. Cluster topology HASH https://github.com/valkey-io/valkey/issues/1814
-
-
-## Past meetings
+    1.  We should come up with a more comprehensive plan: https://github.com/valkey-io/valkey/issues/1814#issuecomment-2729968634
 
 ### Core team sync 2025-03-10  (15:00 UTC All zones)
 
