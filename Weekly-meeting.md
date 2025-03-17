@@ -1,5 +1,5 @@
 # Weekly meeting schedule
-We typically have a weekly meeting every Monday at 15:00 UTC. You can find the link and the exact details of the upcoming meetings here: https://zoom-lfx.platform.linuxfoundation.org/meetings/valkey?view=week.
+We typically have a weekly meeting every Monday at 7:00 Pacific time. (15:00 or 14:00 UTC). You can find the link and the exact details of the upcoming meetings here: https://zoom-lfx.platform.linuxfoundation.org/meetings/valkey?view=week.
 
 # Valkey Meeting notes
 
