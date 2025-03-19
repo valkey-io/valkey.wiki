@@ -30,6 +30,8 @@ If you are an active contributor and on the invite, you can add items here to be
 ### Core team sync 2025-03-17  (14:00 UTC All zones)
 
 1. Cluster with multiple databases - [issue #1671](https://github.com/valkey-io/valkey/pull/1671), [PR #1319](https://github.com/valkey-io/valkey/issues/1319)
+   1. Decided to use a new config `cluster-databases` for the number of databases in cluster mode. Default 1. The existing `databases` config is not used in cluster mode.
+   2. We stop rewriting `databases` to 1 on CONFIG REWRITE when cluster is enabled.
 2. Lazy memory initialization for databases https://github.com/valkey-io/valkey/pull/1609
 3. Cluster topology HASH https://github.com/valkey-io/valkey/issues/1814
     1.  We should come up with a more comprehensive plan: https://github.com/valkey-io/valkey/issues/1814#issuecomment-2729968634
