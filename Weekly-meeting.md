@@ -29,6 +29,20 @@ If you are an active contributor and on the invite, you can add items here to be
 
 ## Past meetings
 
+### Core team sync 2025-03-24  (14:00 UTC All zones)
+
+1. 8.1 GA build to be released on 3/31. [@ranshid]
+    * Tag the documentation repository at the same time.
+    * Author the release blog post.
+1. Feature blogs:
+    * New hashtable. [@zuiderkwast]
+1. Pre-release of a bundled container image with the official modules in early April. [@hpatro]
+1. Fully automated container image release process for all modules by June. [@hpatro]
+1. Man pages for all modules to be completed by June. [module maintainers]
+    * https://github.com/valkey-io/valkey-doc/pull/233
+1. Fix for the engine crash on module client blocking during keyspace events to be released as part of 8.1.1.
+    * https://github.com/valkey-io/valkey/pull/1819
+
 ### Core team sync 2025-03-17  (14:00 UTC All zones)
 
 1. Cluster with multiple databases - [issue #1671](https://github.com/valkey-io/valkey/pull/1671), [PR #1319](https://github.com/valkey-io/valkey/issues/1319)
