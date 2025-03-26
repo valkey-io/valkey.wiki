@@ -23,9 +23,10 @@ Core team syncs happen every Monday at 15:00 UTC. Given the geographic distribut
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
-### Core team sync 2025-03-24  (14:00 UTC All zones)
+### Core team sync 2025-03-31  (14:00 UTC All zones)
 
 * Backporting changes to older version/branch - https://github.com/valkey-io/valkey/issues/1558#issuecomment-2597422253
+* [Enhance valkey-benchmark with Multi-Language Support and Advanced Testing Capabilities](https://github.com/valkey-io/valkey/issues/1884)
 
 ## Past meetings
 
