@@ -25,8 +25,15 @@ If you are an active contributor and on the invite, you can add items here to be
 
 ### Core team sync 2025-03-31  (14:00 UTC All zones)
 
-* Backporting changes to older version/branch - https://github.com/valkey-io/valkey/issues/1558#issuecomment-2597422253
-* [Enhance valkey-benchmark with Multi-Language Support and Advanced Testing Capabilities](https://github.com/valkey-io/valkey/issues/1884)
+1. Way of working
+   1. Backporting changes to older version/branch - [Create development guide #1558, comment](https://github.com/valkey-io/valkey/issues/1558#issuecomment-2597422253)
+   1. How to prioritize better?
+      * Concern that e.g. Atomic slot migration is delayed due to less important changes that take our time (discussions, decisions, reviews).
+1. Prioritize among the 17 PRs and 24 issues that need a decision, without discussing each one in detail.
+   1. [PRs: major-decision-pending](https://github.com/valkey-io/valkey/pulls?q=is%3Aopen+is%3Apr+label%3Amajor-decision-pending)
+   1. [Issues: major-decision-pending](https://github.com/valkey-io/valkey/issues?q=is%3Aissue%20state%3Aopen%20label%3Amajor-decision-pending)
+1. Make decisions about individual PRs and issues:
+   1. [Enhance valkey-benchmark with Multi-Language Support and Advanced Testing Capabilities](https://github.com/valkey-io/valkey/issues/1884) (not a major decision?)
 
 ## Past meetings
 
