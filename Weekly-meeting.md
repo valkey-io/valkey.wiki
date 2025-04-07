@@ -30,6 +30,8 @@ If you are an active contributor and on the invite, you can add items here to be
    1. Anything else? Check [project 8.1 "To be backported"](https://github.com/orgs/valkey-io/projects/14/views/2)
 1. 8.0.3?
    1. [Project 8.0 "To be backported"](https://github.com/orgs/valkey-io/projects/2)
+1. 7.2.x?
+   1. [Project 7.2 "To be backported"](https://github.com/orgs/valkey-io/projects/1)
 1. Major decisions for 9.0:
    1. [#1091 Trigger manual failover on SIGTERM / shutdown to cluster primary](https://github.com/valkey-io/valkey/pull/1091) (Viktor's suggestion)
    1. [#1811 Introduce MPTCP](https://github.com/valkey-io/valkey/pull/1811) (Viktor's suggestion)
