@@ -23,24 +23,39 @@ Core team syncs happen every Monday at 15:00 UTC. Given the geographic distribut
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
+### Core team sync 2025-04-21  (14:00 UTC)
+
+(Easter holiday in some countries?)
+
+1. Topic
+
+## Past meetings
+
 ### Core team sync 2025-04-07  (14:00 UTC)
 
 1. Bugs and plan for 8.1.1
    1. https://github.com/valkey-io/valkey/pull/1819
+      * Yes, it will be included
    1. Anything else? Check [project 8.1 "To be backported"](https://github.com/orgs/valkey-io/projects/14/views/2)
+      * Any patches that have already been merged or are soon ready to merge will be included.
 1. 8.0.3?
    1. [Project 8.0 "To be backported"](https://github.com/orgs/valkey-io/projects/2)
 1. 7.2.x?
    1. [Project 7.2 "To be backported"](https://github.com/orgs/valkey-io/projects/1)
 1. Major decisions for 9.0:
    1. [#1091 Trigger manual failover on SIGTERM / shutdown to cluster primary](https://github.com/valkey-io/valkey/pull/1091) (Viktor's suggestion)
+      * Approved
    1. [#1811 Introduce MPTCP](https://github.com/valkey-io/valkey/pull/1811) (Viktor's suggestion)
+      * Conceptually approved. Only minor things like config naming were raised and we should comment about it in the PR.
    1. [#23 [NEW] Atomic slot migration HLD](https://github.com/valkey-io/valkey/issues/23) (Wen's suggestion)
+      * We will create a feature branch under the valkey repo.
    1. [#653 Revise config defaults for Valkey 8](https://github.com/valkey-io/valkey/issues/653) (Wen's suggestion)
+      * We changed some defaults in 8.0. We should close this issue and create new issues for 9.0 for the defaults that are still suggested to change.
+      * For the listpack sizes, we deferred the decision to wait for the new hashtable to be introduced. Now, we can do some benchmarking and come up with new defaults.
    1. [#707 Allow multi-slot MGET in Cluster Mode](https://github.com/valkey-io/valkey/pull/707) (Wen's suggestion)
+      * Last week's decision is that Ping will open a PR with an alternative approach.
    1. [#1840 Enable client eviction by default, set maxmemory-clients too 100% by default](https://github.com/valkey-io/valkey/pull/1840) (Wen's suggestion)
-
-## Past meetings
+      * The majority seems to prefer to keep it disabled by default. No formal decision.
 
 ### Core team sync 2025-03-31  (14:00 UTC All zones)
 
