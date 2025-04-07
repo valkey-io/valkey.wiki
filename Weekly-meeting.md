@@ -23,6 +23,24 @@ Core team syncs happen every Monday at 15:00 UTC. Given the geographic distribut
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
+### Core team sync 2025-04-07  (14:00 UTC)
+
+1. Bugs and plan for 8.1.1
+   1. https://github.com/valkey-io/valkey/pull/1819
+   1. Anything else? Check [project 8.1 "To be backported"](https://github.com/orgs/valkey-io/projects/14/views/2)
+1. 8.0.3?
+   1. [Project 8.0 "To be backported"](https://github.com/orgs/valkey-io/projects/2)
+1. Major decisions for 9.0:
+   1. [#1091 Trigger manual failover on SIGTERM / shutdown to cluster primary](https://github.com/valkey-io/valkey/pull/1091) (Viktor's suggestion)
+   1. [#1811 Introduce MPTCP](https://github.com/valkey-io/valkey/pull/1811) (Viktor's suggestion)
+   1. [#23 [NEW] Atomic slot migration HLD](https://github.com/valkey-io/valkey/issues/23) (Wen's suggestion)
+   1. [#653 Revise config defaults for Valkey 8](https://github.com/valkey-io/valkey/issues/653) (Wen's suggestion)
+   1. [#707 Allow multi-slot MGET in Cluster Mode](https://github.com/valkey-io/valkey/pull/707) (Wen's suggestion)
+   1. [#1559 Rename to Valkey for lolwut command](https://github.com/valkey-io/valkey/pull/1559) (Wen's suggestion)
+   1. [#1840 Enable client eviction by default, set maxmemory-clients too 100% by default](https://github.com/valkey-io/valkey/pull/1840) (Wen's suggestion)
+
+## Past meetings
+
 ### Core team sync 2025-03-31  (14:00 UTC All zones)
 
 1. Way of working
@@ -34,8 +52,6 @@ If you are an active contributor and on the invite, you can add items here to be
    1. [Issues: major-decision-pending](https://github.com/valkey-io/valkey/issues?q=is%3Aissue%20state%3Aopen%20label%3Amajor-decision-pending)
 1. Make decisions about individual PRs and issues:
    1. [Enhance valkey-benchmark with Multi-Language Support and Advanced Testing Capabilities](https://github.com/valkey-io/valkey/issues/1884) (not a major decision?)
-
-## Past meetings
 
 ### Core team sync 2025-03-24  (14:00 UTC All zones)
 
