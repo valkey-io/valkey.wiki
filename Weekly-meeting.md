@@ -23,13 +23,16 @@ Core team syncs happen every Monday at 15:00 UTC. Given the geographic distribut
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
-### Core team sync 2025-04-21  (14:00 UTC)
-
-(Easter holiday in some countries?)
+### Core team sync 2025-04-14 (14:00 UTC)
 
 1. Topic
 
 ## Past meetings
+
+1. Atomic slot migration followup](https://github.com/valkey-io/valkey/issues/23) (Wen's suggestion)
+  1. Follow up from last week if Jacob has more information
+1. Major decision discussion
+  1. Discussion around [Python test framework](https://github.com/valkey-io/valkey-rfc/pull/17). Should we adopt it more widely.
 
 ### Core team sync 2025-04-07  (14:00 UTC)
 
