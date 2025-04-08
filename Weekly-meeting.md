@@ -25,7 +25,7 @@ If you are an active contributor and on the invite, you can add items here to be
 
 ### Core team sync 2025-04-14 (14:00 UTC)
 
-1. Topic
+1. Introducing an independent admin thread (https://github.com/valkey-io/valkey/issues/1893)
 
 ## Past meetings
 
