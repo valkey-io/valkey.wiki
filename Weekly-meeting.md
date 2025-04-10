@@ -27,6 +27,7 @@ If you are an active contributor and on the invite, you can add items here to be
 
 1. Introducing an independent admin thread (https://github.com/valkey-io/valkey/issues/1893)
 2. Add sentinel_total_tilt to sentinel INFO sentinel (https://github.com/valkey-io/valkey/pull/1904)
+3. Add node pfail and fail count to cluster info metrics (https://github.com/valkey-io/valkey/pull/1910)
 
 ## Past meetings
 
