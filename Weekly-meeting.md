@@ -26,8 +26,9 @@ If you are an active contributor and on the invite, you can add items here to be
 ### Core team sync 2025-04-14 (14:00 UTC)
 
 1. Introducing an independent admin thread (https://github.com/valkey-io/valkey/issues/1893)
-2. Add sentinel_total_tilt to sentinel INFO sentinel (https://github.com/valkey-io/valkey/pull/1904)
-3. Add node pfail and fail count to cluster info metrics (https://github.com/valkey-io/valkey/pull/1910)
+2. [Client Introspection] Client Commands Extended Filtering  (https://github.com/valkey-io/valkey/pull/1466)
+3. Add sentinel_total_tilt to sentinel INFO sentinel (https://github.com/valkey-io/valkey/pull/1904)
+4. Add node pfail and fail count to cluster info metrics (https://github.com/valkey-io/valkey/pull/1910)
 
 ## Past meetings
 
