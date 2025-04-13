@@ -32,11 +32,6 @@ If you are an active contributor and on the invite, you can add items here to be
 
 ## Past meetings
 
-1. Atomic slot migration followup](https://github.com/valkey-io/valkey/issues/23) (Wen's suggestion)
-  1. Follow up from last week if Jacob has more information
-1. Major decision discussion
-  1. Discussion around [Python test framework](https://github.com/valkey-io/valkey-rfc/pull/17). Should we adopt it more widely.
-
 ### Core team sync 2025-04-07  (14:00 UTC)
 
 1. Bugs and plan for 8.1.1
@@ -53,8 +48,6 @@ If you are an active contributor and on the invite, you can add items here to be
       * Approved
    1. [#1811 Introduce MPTCP](https://github.com/valkey-io/valkey/pull/1811) (Viktor's suggestion)
       * Conceptually approved. Only minor things like config naming were raised and we should comment about it in the PR.
-   1. [#23 [NEW] Atomic slot migration HLD](https://github.com/valkey-io/valkey/issues/23) (Wen's suggestion)
-      * We will create a feature branch under the valkey repo.
    1. [#653 Revise config defaults for Valkey 8](https://github.com/valkey-io/valkey/issues/653) (Wen's suggestion)
       * We changed some defaults in 8.0. We should close this issue and create new issues for 9.0 for the defaults that are still suggested to change.
       * For the listpack sizes, we deferred the decision to wait for the new hashtable to be introduced. Now, we can do some benchmarking and come up with new defaults.
@@ -62,6 +55,11 @@ If you are an active contributor and on the invite, you can add items here to be
       * Last week's decision is that Ping will open a PR with an alternative approach.
    1. [#1840 Enable client eviction by default, set maxmemory-clients too 100% by default](https://github.com/valkey-io/valkey/pull/1840) (Wen's suggestion)
       * The majority seems to prefer to keep it disabled by default. No formal decision.
+1. Other
+   1. Follow up on [#23 [NEW] Atomic slot migration HLD](https://github.com/valkey-io/valkey/issues/23) (Wen's suggestion)
+      * Follow up from last week if Jacob has more information
+      * We will create a feature branch under the valkey repo.
+   1. Discussion around [Python test framework](https://github.com/valkey-io/valkey-rfc/pull/17). Should we adopt it more widely.
 
 ### Core team sync 2025-03-31  (14:00 UTC All zones)
 
