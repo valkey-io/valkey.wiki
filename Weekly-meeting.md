@@ -29,6 +29,9 @@ If you are an active contributor and on the invite, you can add items here to be
 2. [Client Introspection] Client Commands Extended Filtering  (https://github.com/valkey-io/valkey/pull/1466)
 3. Add sentinel_total_tilt to sentinel INFO sentinel (https://github.com/valkey-io/valkey/pull/1904)
 4. Add node pfail and fail count to cluster info metrics (https://github.com/valkey-io/valkey/pull/1910)
+5. [Fixed CROSSSLOT ERROR in Cluster Mode for PUBSUB SHARDNUMSUB #1369](https://github.com/valkey-io/valkey/pull/1369)
+6. [Introduce MPTCP #1811](https://github.com/valkey-io/valkey/pull/1811)
+7. [Support BYPOLYGON option for GEOSEARCH #1755](https://github.com/valkey-io/valkey/issues/1755)
 
 ## Past meetings
 
