@@ -23,19 +23,27 @@ Core team syncs happen every Monday at 15:00 UTC. Given the geographic distribut
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
+### Core team sync 2025-04-21 (14:00 UTC)
+
+1. [Support BYPOLYGON option for GEOSEARCH #1755](https://github.com/valkey-io/valkey/issues/1755)
+2. [Valkey Test Framework](https://github.com/valkey-io/valkey-rfc/pull/17)
+
+## Past meetings
+
 ### Core team sync 2025-04-14 (14:00 UTC)
 
 1. Introducing an independent admin thread (https://github.com/valkey-io/valkey/issues/1893)
+    1. Wen will followup to collect more information
 2. [Client Introspection] Client Commands Extended Filtering (https://github.com/valkey-io/valkey/pull/1466)
     1. This seems already approved, so will skip it unless there is something else we want to discuss
 3. Add sentinel_total_tilt to sentinel INFO sentinel (https://github.com/valkey-io/valkey/pull/1904)
+    1. Approved
 4. Add node pfail and fail count to cluster info metrics (https://github.com/valkey-io/valkey/pull/1910)
+    1. Approved
 5. [Fixed CROSSSLOT ERROR in Cluster Mode for PUBSUB SHARDNUMSUB #1369](https://github.com/valkey-io/valkey/pull/1369)
+    1. Will have a vote for whether or not breaking change is worth it.
 6. [Introduce MPTCP #1811](https://github.com/valkey-io/valkey/pull/1811)
-7. [Support BYPOLYGON option for GEOSEARCH #1755](https://github.com/valkey-io/valkey/issues/1755)
-8. [Valkey Test Framework](https://github.com/valkey-io/valkey-rfc/pull/17)
-
-## Past meetings
+    1. Approved
 
 ### Core team sync 2025-04-07  (14:00 UTC)
 
