@@ -28,6 +28,7 @@ If you are an active contributor and on the invite, you can add items here to be
 1. [Support BYPOLYGON option for GEOSEARCH #1755](https://github.com/valkey-io/valkey/issues/1755)
 2. [Valkey Test Framework](https://github.com/valkey-io/valkey-rfc/pull/17)
 3. [Mark primary node as alive immediately if reachable and failover is not possible](https://github.com/valkey-io/valkey/pull/1927)
+4. [Info Keysizes section](https://github.com/valkey-io/valkey/issues/1969)
 
 ## Past meetings
 
