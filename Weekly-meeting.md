@@ -23,14 +23,27 @@ Core team syncs happen every Monday at 15:00 UTC. Given the geographic distribut
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
-### Core team sync 2025-04-21 (14:00 UTC)
+### Core team sync 2025-04-28 (14:00 UTC)
 
-1. [Support BYPOLYGON option for GEOSEARCH #1755](https://github.com/valkey-io/valkey/issues/1755)
-2. [Valkey Test Framework](https://github.com/valkey-io/valkey-rfc/pull/17)
 3. [Mark primary node as alive immediately if reachable and failover is not possible](https://github.com/valkey-io/valkey/pull/1927)
 4. [Info Keysizes section](https://github.com/valkey-io/valkey/issues/1969)
 
+
 ## Past meetings
+
+### Core team sync 2025-04-21 (14:00 UTC)
+
+1. [Support BYPOLYGON option for GEOSEARCH #1755](https://github.com/valkey-io/valkey/issues/1755)
+    1. Any concerns with this feature or can it move forward to implementation?
+        1. The API looks correct, seems better than the approach of having an index.
+    1. Are there any concerns related to polygon validation such as overlap?
+        1. Add tests for overlapping polygons, validating a polygon around the equator, spanning hemispheres, make sure it's not looping anywhere.
+    1. Should we support points on the edge?
+        1. Check the implementation of by box and by radius. 
+    
+2. [Valkey Test Framework](https://github.com/valkey-io/valkey-rfc/pull/17)
+    1. See notes here: https://github.com/valkey-io/valkey-rfc/pull/17#issuecomment-2818791136.
+    1. Moving forward with modules fo rnow.
 
 ### Core team sync 2025-04-14 (14:00 UTC)
 
