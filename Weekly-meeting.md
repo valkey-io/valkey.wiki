@@ -24,9 +24,9 @@ Core team syncs happen every Monday at 15:00 UTC. Given the geographic distribut
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
 ### Core team sync 2025-04-28 (14:00 UTC)
-
-3. [Mark primary node as alive immediately if reachable and failover is not possible](https://github.com/valkey-io/valkey/pull/1927)
-4. [Info Keysizes section](https://github.com/valkey-io/valkey/issues/1969)
+1. [Add framework for cross-slot commands, enable for MGET] (https://github.com/valkey-io/valkey/pull/1986)
+2. [Mark primary node as alive immediately if reachable and failover is not possible](https://github.com/valkey-io/valkey/pull/1927)
+3. [Info Keysizes section](https://github.com/valkey-io/valkey/issues/1969)
 
 
 ## Past meetings
