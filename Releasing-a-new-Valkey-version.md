@@ -8,21 +8,10 @@ Start by coping this checklist into a new issue with the title of the release yo
 - [ ] 2. Submit a new PR that updates the [version.h](https://github.com/valkey-io/valkey/blob/unstable/src/version.h) file along with updating the [release notes](https://github.com/valkey-io/valkey/blob/7.2/00-RELEASENOTES).
     1. For generating release notes, one way to get all of the commits is to use the release tool (see the next step). You can specify two separate tags, and it will automatically print the name of the commits for each of the PRs that had a "release-notes" tag.
 - [ ] 3. Cut a release here: https://github.com/valkey-io/valkey/releases/new. It should be based off of the target branch, e.g. "7.2", and the tag "7.2.5". When cutting the release, a new tag will automatically be created.
-- [ ] 4. Once the new version is released, this should trigger the workflow to build binaries ([example workflow](https://github.com/valkey-io/valkey/actions/runs/10203382567)) and upload them to the S3 bucket. 
-- [ ] 5. Update the download links on the website with the new binaries. Please publish a PR like [this](https://github.com/valkey-io/valkey-io.github.io/pull/106) to the website repository - https://github.com/valkey-io/valkey-io.github.io
-- [ ] 6. Update the valkey-hashes repository with the new release hash - https://github.com/valkey-io/valkey-hashes. To compute the SHA-256 hash, run the following command for the respective release version and submit a PR like [this](https://github.com/valkey-io/valkey-hashes/pull/5).
-
-    ```bash
-    VERSION=8.0.0-rc2;
-    ```
-
-    ```bash
-    curl -LO https://github.com/valkey-io/valkey/archive/refs/tags/$VERSION.tar.gz && echo "\nhash" "valkey-$VERSION.tar.gz" "sha256" "$(shasum -a 256 $VERSION.tar.gz | cut -d " " -f 1)" "https://github.com/valkey-io/valkey/archive/refs/tags/$VERSION.tar.gz"
-    ```
-
-- [ ] 7. Update the valkey-container repository - [How to build and publish new version Docker Image](https://github.com/valkey-io/valkey-container/?tab=readme-ov-file#how-to-build-and-publish-new-version-docker-image)
-
-- [ ] 8. The valkey-doc repository:
+- [ ] 4. Once the new version is released, this should trigger the automation workflow on the [valkey-release-automation](https://github.com/valkey-io/valkey-release-automation) repository. The automation workflow will update the [valkey-hashes](https://github.com/valkey-io/valkey-hashes) with the new release. It will also open the PRs for the [valkey-container](https://github.com/valkey-io/valkey-container) repository and also on [valkey-io.github.io](https://github.com/valkey-io/valkey-io.github.io) 
+- [ ] 5. Review and merge the PR created by the automation on [valkey-container](https://github.com/valkey-io/valkey-container) to update with the new version docker images.
+- [ ] 6. Review and merge the PR created by the automation on [valkey-io.github.io](https://github.com/valkey-io/valkey-io.github.io) to update website with the new version downloads page.
+- [ ] 7. The valkey-doc repository:
    * If the version we're releasing is the latest version (i.e. not a patch release of an older version), update the version info in the top of the Makefile. Example:
      ```
      # Version info
