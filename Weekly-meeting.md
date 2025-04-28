@@ -28,6 +28,8 @@ If you are an active contributor and on the invite, you can add items here to be
 2. [Mark primary node as alive immediately if reachable and failover is not possible](https://github.com/valkey-io/valkey/pull/1927)
 3. [Info Keysizes section](https://github.com/valkey-io/valkey/issues/1969)
 4. [Add GETPXT, MGETPXT (Get with millisecond expiration) commands](https://github.com/valkey-io/valkey/pull/1455)  Candidate
+5. `DELIFEQ` https://github.com/valkey-io/valkey/pull/1975
+6. `INCR` arguments EX, PX, NX, XX https://github.com/valkey-io/valkey/issues/1818
 
 
 ## Past meetings
