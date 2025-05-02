@@ -23,6 +23,8 @@ Core team syncs happen every Monday at 15:00 UTC. Given the geographic distribut
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
+### Core team sync 2025-05-05 (14:00 UTC)
+
 1. Replication Flow Control – Prioritizing replication traffic in the replica [#1838](https://github.com/valkey-io/valkey/pull/1838)
 2. [Adding KEYINFO command to find out keys that have large number of elements](https://github.com/valkey-io/valkey/pull/1151)
 3. RDB Compression through LZ4, Batching and Dictionary [#1962](https://github.com/valkey-io/valkey/issues/1962)
@@ -34,8 +36,11 @@ If you are an active contributor and on the invite, you can add items here to be
 2. [Mark primary node as alive immediately if reachable and failover is not possible](https://github.com/valkey-io/valkey/pull/1927)
 3. [Info Keysizes section](https://github.com/valkey-io/valkey/issues/1969)
 4. [Add GETPXT, MGETPXT (Get with millisecond expiration) commands](https://github.com/valkey-io/valkey/pull/1455)  Candidate
+   * No decision.
 5. `DELIFEQ` https://github.com/valkey-io/valkey/pull/1975
+   * No time to discuss. Postponed.
 6. `INCR` arguments EX, PX, NX, XX https://github.com/valkey-io/valkey/issues/1818
+   * No time to discuss. Postponed.
 
 ### Core team sync 2025-04-21 (14:00 UTC)
 
