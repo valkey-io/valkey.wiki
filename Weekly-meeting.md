@@ -25,6 +25,7 @@ If you are an active contributor and on the invite, you can add items here to be
 
 1. Replication Flow Control – Prioritizing replication traffic in the replica [#1838](https://github.com/valkey-io/valkey/pull/1838)
 2. [Adding KEYINFO command to find out keys that have large number of elements](https://github.com/valkey-io/valkey/pull/1151)
+3. RDB Compression through LZ4, Batching and Dictionary [#1962](https://github.com/valkey-io/valkey/issues/1962)
 
 ## Past meetings
 
