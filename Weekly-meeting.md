@@ -23,6 +23,10 @@ Core team syncs happen every Monday at 15:00 UTC. Given the geographic distribut
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
+1. Replication Flow Control – Prioritizing replication traffic in the replica [#1838](https://github.com/valkey-io/valkey/pull/1838)
+
+## Past meetings
+
 ### Core team sync 2025-04-28 (14:00 UTC)
 1. [Add framework for cross-slot commands, enable for MGET](https://github.com/valkey-io/valkey/pull/1986)
 2. [Mark primary node as alive immediately if reachable and failover is not possible](https://github.com/valkey-io/valkey/pull/1927)
@@ -30,9 +34,6 @@ If you are an active contributor and on the invite, you can add items here to be
 4. [Add GETPXT, MGETPXT (Get with millisecond expiration) commands](https://github.com/valkey-io/valkey/pull/1455)  Candidate
 5. `DELIFEQ` https://github.com/valkey-io/valkey/pull/1975
 6. `INCR` arguments EX, PX, NX, XX https://github.com/valkey-io/valkey/issues/1818
-
-
-## Past meetings
 
 ### Core team sync 2025-04-21 (14:00 UTC)
 
