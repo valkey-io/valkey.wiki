@@ -36,6 +36,9 @@ If you are an active contributor and on the invite, you can add items here to be
    * Config idea: `tls-auth-clients-user yes/no`
    * PR: https://github.com/valkey-io/valkey/pull/1920
    * Issue: https://github.com/valkey-io/valkey/issues/1866
+7. Save to Disk in Bio Thread [#1784](https://github.com/valkey-io/valkey/pull/1784)
+   PR: https://github.com/valkey-io/valkey/pull/1784
+8. Consider change default of dual-channel-replication-enabled to "yes"
 
 ## Past meetings
 
