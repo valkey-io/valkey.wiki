@@ -26,8 +26,16 @@ If you are an active contributor and on the invite, you can add items here to be
 ### Core team sync 2025-05-05 (14:00 UTC)
 
 1. Replication Flow Control – Prioritizing replication traffic in the replica [#1838](https://github.com/valkey-io/valkey/pull/1838)
-2. [Adding KEYINFO command to find out keys that have large number of elements](https://github.com/valkey-io/valkey/pull/1151)
+2. [Adding KEYINFO command to find out keys that have large number of elements #1151](https://github.com/valkey-io/valkey/pull/1151)
 3. RDB Compression through LZ4, Batching and Dictionary [#1962](https://github.com/valkey-io/valkey/issues/1962)
+4. `DELIFEQ` https://github.com/valkey-io/valkey/pull/1975
+   * Postponed from last week
+5. `INCR` arguments EX, PX, NX, XX https://github.com/valkey-io/valkey/issues/1818
+   * Postponed from last week
+6. Auth client using TLS client certificate's common name
+   * Config idea: `tls-auth-clients-user yes/no`
+   * PR: https://github.com/valkey-io/valkey/pull/1920
+   * Issue: https://github.com/valkey-io/valkey/issues/1866
 
 ## Past meetings
 
