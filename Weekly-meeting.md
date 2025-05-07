@@ -30,6 +30,7 @@ If you are an active contributor and on the invite, you can add items here to be
 3. Save to Disk in Bio Thread [#1784](https://github.com/valkey-io/valkey/pull/1784)
    PR: https://github.com/valkey-io/valkey/pull/1784
 4. Consider change default of dual-channel-replication-enabled to "yes"
+5. [NEW] Introducing an independent admin thread [#1893](https://github.com/valkey-io/valkey/issues/1893)
 
 ## Past meetings
 
