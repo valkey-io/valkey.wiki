@@ -31,6 +31,7 @@ If you are an active contributor and on the invite, you can add items here to be
    PR: https://github.com/valkey-io/valkey/pull/1784
 4. Consider change default of dual-channel-replication-enabled to "yes"
 5. [NEW] Introducing an independent admin thread [#1893](https://github.com/valkey-io/valkey/issues/1893)
+6. Think again: CLUSTER FLUSHSLOT ([#1133](https://github.com/valkey-io/valkey/issues/1133), [#1384](https://github.com/valkey-io/valkey/pull/1384)) name is too similar to existing command [CLUSTER FLUSHSLOTS](https://valkey.io/commands/cluster-flushslots/)
 
 ## Past meetings
 
