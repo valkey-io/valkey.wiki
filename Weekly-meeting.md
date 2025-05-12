@@ -32,6 +32,8 @@ If you are an active contributor and on the invite, you can add items here to be
 4. Automated performance benchmarking [#2073](https://github.com/valkey-io/valkey/issues/2073)
 5. ValkeyLDAP module https://github.com/rjd15372/valkey-ldap - discuss the repository move under valkey-io org.
 
+## Past meetings
+
 ### Core team sync 2025-05-12 (14:00 UTC)
 
 1. Replication Flow Control – Prioritizing replication traffic in the replica [#1838](https://github.com/valkey-io/valkey/pull/1838)
@@ -40,8 +42,6 @@ If you are an active contributor and on the invite, you can add items here to be
     1. Decision was to move forward with implementation. Some thoughts left on the issue.
 3. Think again: CLUSTER FLUSHSLOT ([#1133](https://github.com/valkey-io/valkey/issues/1133), [#1384](https://github.com/valkey-io/valkey/pull/1384)) name is too similar to existing command [CLUSTER FLUSHSLOTS](https://valkey.io/commands/cluster-flushslots/)
     1. Leave the name as is.
-
-## Past meetings
 
 ### Core team sync 2025-05-05 (14:00 UTC)
 
