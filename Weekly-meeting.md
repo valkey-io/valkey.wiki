@@ -23,19 +23,25 @@ Core team syncs happen every Monday at 15:00 UTC. Given the geographic distribut
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
+### Core team sync 2025-05-19 (14:00 UTC)
+
+1. Save to Disk in Bio Thread [#1784](https://github.com/valkey-io/valkey/pull/1784)
+   PR: https://github.com/valkey-io/valkey/pull/1784
+2. Consider change default of dual-channel-replication-enabled to "yes"
+3. [NEW] Introducing an independent admin thread [#1893](https://github.com/valkey-io/valkey/issues/1893)
+4. Automated performance benchmarking [#2073](https://github.com/valkey-io/valkey/issues/2073)
+5. ValkeyLDAP module https://github.com/rjd15372/valkey-ldap - discuss the repository move under valkey-io org.
+
 ### Core team sync 2025-05-12 (14:00 UTC)
 
 1. Replication Flow Control – Prioritizing replication traffic in the replica [#1838](https://github.com/valkey-io/valkey/pull/1838)
+    1. Decision was not to use a config
 2. RDB Compression through LZ4, Batching and Dictionary [#1962](https://github.com/valkey-io/valkey/issues/1962)
-3. Save to Disk in Bio Thread [#1784](https://github.com/valkey-io/valkey/pull/1784)
-   PR: https://github.com/valkey-io/valkey/pull/1784
-4. Consider change default of dual-channel-replication-enabled to "yes"
-5. [NEW] Introducing an independent admin thread [#1893](https://github.com/valkey-io/valkey/issues/1893)
-6. Think again: CLUSTER FLUSHSLOT ([#1133](https://github.com/valkey-io/valkey/issues/1133), [#1384](https://github.com/valkey-io/valkey/pull/1384)) name is too similar to existing command [CLUSTER FLUSHSLOTS](https://valkey.io/commands/cluster-flushslots/)
-7. ValkeyLDAP module https://github.com/rjd15372/valkey-ldap - discuss the repository move under valkey-io org.
+    1. Decision was to move forward with implementation. Some thoughts left on the issue.
+3. Think again: CLUSTER FLUSHSLOT ([#1133](https://github.com/valkey-io/valkey/issues/1133), [#1384](https://github.com/valkey-io/valkey/pull/1384)) name is too similar to existing command [CLUSTER FLUSHSLOTS](https://valkey.io/commands/cluster-flushslots/)
+    1. Leave the name as is.
 
 ## Past meetings
-
 
 ### Core team sync 2025-05-05 (14:00 UTC)
 
