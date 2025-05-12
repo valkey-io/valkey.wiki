@@ -32,6 +32,7 @@ If you are an active contributor and on the invite, you can add items here to be
 4. Consider change default of dual-channel-replication-enabled to "yes"
 5. [NEW] Introducing an independent admin thread [#1893](https://github.com/valkey-io/valkey/issues/1893)
 6. Think again: CLUSTER FLUSHSLOT ([#1133](https://github.com/valkey-io/valkey/issues/1133), [#1384](https://github.com/valkey-io/valkey/pull/1384)) name is too similar to existing command [CLUSTER FLUSHSLOTS](https://valkey.io/commands/cluster-flushslots/)
+7. ValkeyLDAP module https://github.com/rjd15372/valkey-ldap - discuss the repository move under valkey-io org.
 
 ## Past meetings
 
