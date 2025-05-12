@@ -25,12 +25,12 @@ If you are an active contributor and on the invite, you can add items here to be
 
 ### Core team sync 2025-05-19 (14:00 UTC)
 
-1. Save to Disk in Bio Thread [#1784](https://github.com/valkey-io/valkey/pull/1784)
+1. ValkeyLDAP module https://github.com/rjd15372/valkey-ldap - discuss the repository move under valkey-io org.
+2. Save to Disk in Bio Thread [#1784](https://github.com/valkey-io/valkey/pull/1784)
    PR: https://github.com/valkey-io/valkey/pull/1784
-2. Consider change default of dual-channel-replication-enabled to "yes"
-3. [NEW] Introducing an independent admin thread [#1893](https://github.com/valkey-io/valkey/issues/1893)
-4. Automated performance benchmarking [#2073](https://github.com/valkey-io/valkey/issues/2073)
-5. ValkeyLDAP module https://github.com/rjd15372/valkey-ldap - discuss the repository move under valkey-io org.
+3. Consider change default of dual-channel-replication-enabled to "yes"
+4. [NEW] Introducing an independent admin thread [#1893](https://github.com/valkey-io/valkey/issues/1893)
+5. Automated performance benchmarking [#2073](https://github.com/valkey-io/valkey/issues/2073)
 
 ## Past meetings
 
