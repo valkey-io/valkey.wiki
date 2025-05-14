@@ -28,7 +28,7 @@ If you are an active contributor and on the invite, you can add items here to be
 1. ValkeyLDAP module https://github.com/rjd15372/valkey-ldap - discuss the repository move under valkey-io org.
 2. Save to Disk in Bio Thread [#1784](https://github.com/valkey-io/valkey/pull/1784)
    PR: https://github.com/valkey-io/valkey/pull/1784
-3. Consider change default of dual-channel-replication-enabled to "yes"
+3. Consider change default of dual-channel-replication-enabled to "yes"[#2083](https://github.com/valkey-io/valkey/issues/2083)
 4. [NEW] Introducing an independent admin thread [#1893](https://github.com/valkey-io/valkey/issues/1893)
 5. Automated performance benchmarking [#2073](https://github.com/valkey-io/valkey/issues/2073)
 
