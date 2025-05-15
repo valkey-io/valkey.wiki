@@ -31,6 +31,7 @@ If you are an active contributor and on the invite, you can add items here to be
 3. Consider change default of dual-channel-replication-enabled to "yes"[#2083](https://github.com/valkey-io/valkey/issues/2083)
 4. [NEW] Introducing an independent admin thread [#1893](https://github.com/valkey-io/valkey/issues/1893)
 5. Automated performance benchmarking [#2073](https://github.com/valkey-io/valkey/issues/2073)
+6. Adding KEYINFO command to find out keys that have large number of elements[#1151](Adding KEYINFO command to find out keys that have large number of elements)
 
 ## Past meetings
 
