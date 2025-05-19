@@ -26,6 +26,10 @@ If you are an active contributor and on the invite, you can add items here to be
 ### Core team sync 2025-05-19 (14:00 UTC)
 
 1. ValkeyLDAP module https://github.com/rjd15372/valkey-ldap - discuss the repository move under valkey-io org.
+    1. Should probably use a thread pool instead of creating a new thread per request.
+    1. Should maintain persistent connections for the LDAP work.
+    1. Module distribution story?
+    1. Ricardo will move the repository. Decision is that we will leave the module as valkey-ldap.
 2. Save to Disk in Bio Thread [#1784](https://github.com/valkey-io/valkey/pull/1784)
    PR: https://github.com/valkey-io/valkey/pull/1784
 3. Consider change default of dual-channel-replication-enabled to "yes"[#2083](https://github.com/valkey-io/valkey/issues/2083)
