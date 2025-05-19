@@ -23,6 +23,15 @@ Core team syncs happen every Monday at 15:00 UTC. Given the geographic distribut
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
+### Core team sync 2025-05-26 (14:00 UTC)
+
+1. Automated performance benchmarking [#2073](https://github.com/valkey-io/valkey/issues/2073)
+2. Adding KEYINFO command to find out keys that have large number of elements[#1151](https://github.com/valkey-io/valkey/pull/1151)
+
+
+
+## Past meetings
+
 ### Core team sync 2025-05-19 (14:00 UTC)
 
 1. ValkeyLDAP module https://github.com/rjd15372/valkey-ldap - discuss the repository move under valkey-io org.
@@ -37,10 +46,6 @@ If you are an active contributor and on the invite, you can add items here to be
     1. We will review this again right before the 9.0 merge. Added the 9.0 project tag.
 4. [NEW] Introducing an independent admin thread [#1893](https://github.com/valkey-io/valkey/issues/1893)
     1. Reviewed the high level architecture. Next step is to implement the interrupt code.
-5. Automated performance benchmarking [#2073](https://github.com/valkey-io/valkey/issues/2073)
-6. Adding KEYINFO command to find out keys that have large number of elements[#1151](https://github.com/valkey-io/valkey/pull/1151)
-
-## Past meetings
 
 ### Core team sync 2025-05-12 (14:00 UTC)
 
