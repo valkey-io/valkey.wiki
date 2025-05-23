@@ -27,6 +27,7 @@ If you are an active contributor and on the invite, you can add items here to be
 
 1. Automated performance benchmarking [#2073](https://github.com/valkey-io/valkey/issues/2073)
 2. Adding KEYINFO command to find out keys that have large number of elements[#1151](https://github.com/valkey-io/valkey/pull/1151)
+3. Slot-level memory metrics POC [#2128](https://github.com/valkey-io/valkey/issues/2128)
 
 
 
