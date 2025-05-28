@@ -18,6 +18,11 @@ Notes will take the form of:
 
 Core team syncs happen every Monday at 15:00 UTC. Given the geographic distribution of the team, we are trying to keep the attendance small and we are currently not publishing a public invite.  The meetings is open to those that have a topic to discuss though, simply add a request to discuss it in an issue and we will get you the invite.
 
+### Core team sync 2025-06-02 (14:00 UTC)
+
+1. Add CLUSTER FLUSHSLOT command revisit [#1384](https://github.com/valkey-io/valkey/pull/1384)
+2. Hash field expirations (If we are really up to it) [#2089](https://github.com/valkey-io/valkey/pull/2089)
+
 
 ## Next agenda
 
@@ -29,7 +34,6 @@ If you are an active contributor and on the invite, you can add items here to be
 2. Adding KEYINFO command to find out keys that have large number of elements[#1151](https://github.com/valkey-io/valkey/pull/1151)
 3. Slot-level memory metrics POC [#2128](https://github.com/valkey-io/valkey/issues/2128)
 4. Prevent multiple LUA debug sessions [#2112](https://github.com/valkey-io/valkey/issues/2112)
-5. Hash field expirations (If we are really up to it) [#2089](https://github.com/valkey-io/valkey/pull/2089)
 
 
 
