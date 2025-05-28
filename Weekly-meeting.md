@@ -22,6 +22,7 @@ Core team syncs happen every Monday at 15:00 UTC. Given the geographic distribut
 
 1. Add CLUSTER FLUSHSLOT command revisit [#1384](https://github.com/valkey-io/valkey/pull/1384)
 2. Hash field expirations (If we are really up to it) [#2089](https://github.com/valkey-io/valkey/pull/2089)
+3. Add support for automatic client authentication via TLS certificate fields [#1920](https://github.com/valkey-io/valkey/pull/1920)
 
 
 ## Next agenda
