@@ -25,9 +25,12 @@ If you are an active contributor and on the invite, you can add items here to be
 ### Core team sync 2025-06-02 (14:00 UTC)
 
 1. Add CLUSTER FLUSHSLOT command revisit [#1384](https://github.com/valkey-io/valkey/pull/1384)
+    1. We will merge this as is, we can amend to it later without making any breaking change.
+    2. Kyle will create an issue on the docs to make it clearer about how databases are kind of a node level construct.
 2. Hash field expirations (If we are really up to it) [#2089](https://github.com/valkey-io/valkey/pull/2089)
+    1. Ran will continue with his work.
 3. Add support for automatic client authentication via TLS certificate fields [#1920](https://github.com/valkey-io/valkey/pull/1920)
-
+    1. We will go with an enum.
 
 ## Past meetings
 
