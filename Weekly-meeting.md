@@ -22,6 +22,12 @@ Core team syncs happen every Monday at 15:00 UTC. Given the geographic distribut
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
+### Core team sync 2025-06-09 (14:00 UTC)
+
+Nothing??!?!
+
+## Past meetings
+
 ### Core team sync 2025-06-02 (14:00 UTC)
 
 1. Add CLUSTER FLUSHSLOT command revisit [#1384](https://github.com/valkey-io/valkey/pull/1384)
@@ -31,12 +37,6 @@ If you are an active contributor and on the invite, you can add items here to be
     1. Ran will continue with his work.
 3. Add support for automatic client authentication via TLS certificate fields [#1920](https://github.com/valkey-io/valkey/pull/1920)
     1. We will go with an enum.
-
-## Past meetings
-
-### Core team sync 2025-06-09 (14:00 UTC)
-
-Nothing??!?!
 
 ### Core team sync 2025-05-26 (14:00 UTC)
 
