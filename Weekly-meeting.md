@@ -34,6 +34,10 @@ If you are an active contributor and on the invite, you can add items here to be
 
 ## Past meetings
 
+### Core team sync 2025-06-09 (14:00 UTC)
+
+Nothing??!?!
+
 ### Core team sync 2025-05-26 (14:00 UTC)
 
 1. Automated performance benchmarking [#2073](https://github.com/valkey-io/valkey/issues/2073)
