@@ -22,11 +22,14 @@ Core team syncs happen every Monday at 15:00 UTC. Given the geographic distribut
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
-### Core team sync 2025-06-09 (14:00 UTC)
+### Core team sync 2025-06-16 (14:00 UTC)
 
-Nothing??!?!
+1. Valkey + modules named as valkey-extensions or better descriptive name
+2. Slot-level memory metrics performance test result discussion [#2128](https://github.com/valkey-io/valkey/issues/2128)
 
 ## Past meetings
+
+### Core team sync 2025-06-09 (14:00 UTC)
 
 ### Core team sync 2025-06-02 (14:00 UTC)
 
