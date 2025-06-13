@@ -27,6 +27,7 @@ If you are an active contributor and on the invite, you can add items here to be
 1. Valkey + modules named as valkey-extensions or better descriptive name
 2. Slot-level memory metrics performance test result discussion [#2128](https://github.com/valkey-io/valkey/issues/2128)
 3. Add SAFE option to SHUTDOWN to reject shutdown in unsafe situations [#2195](https://github.com/valkey-io/valkey/pull/2195)
+4. Remove the 500ms fixed delay for automatic failover for faster failover [#2209](https://github.com/valkey-io/valkey/pull/2209)
 
 ## Past meetings
 
