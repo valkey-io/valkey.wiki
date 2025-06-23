@@ -22,6 +22,8 @@ Core team syncs happen every Monday at 15:00 UTC. Given the geographic distribut
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
+1. Improve CLUSTER FLUSHSLOT routing and propagation https://github.com/valkey-io/valkey/pull/2167
+
 ### Core team sync 2025-06-16 (14:00 UTC)
 
 1. Valkey + modules named as valkey-extensions or better descriptive name. Valkey-bundle vs valkey-extended.
