@@ -22,6 +22,10 @@ Core team syncs happen every Monday at 15:00 UTC. Given the geographic distribut
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
+1. Improve CLUSTER FLUSHSLOT routing and propagation https://github.com/valkey-io/valkey/pull/2167
+
+## Past meetings
+
 ### Core team sync 2025-06-16 (14:00 UTC)
 
 1. Valkey + modules named as valkey-extensions or better descriptive name. Valkey-bundle vs valkey-extended.
@@ -29,9 +33,7 @@ If you are an active contributor and on the invite, you can add items here to be
 2. Slot-level memory metrics performance test result discussion [#2128](https://github.com/valkey-io/valkey/issues/2128)
 3. Add SAFE option to SHUTDOWN to reject shutdown in unsafe situations [#2195](https://github.com/valkey-io/valkey/pull/2195)
 4. Remove the 500ms fixed delay for automatic failover for faster failover [#2209](https://github.com/valkey-io/valkey/pull/2209)
-5. Improve CLUSTER FLUSHSLOT routing and propagation https://github.com/valkey-io/valkey/pull/2167
 
-## Past meetings
 
 ### Core team sync 2025-06-09 (14:00 UTC)
 
