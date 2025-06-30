@@ -22,13 +22,36 @@ Core team syncs happen every Monday at 15:00 UTC. Given the geographic distribut
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
+### Core team sync 2025-07-07 (14:00 UTC)
+
+1. Discuss Read offloading
+    1. Offloading for pipelining. There is some amount of technical debt that is getting introduced. Let's talk about it.
+
 ### Core team sync 2025-06-30 (14:00 UTC)
 
 1. Review Valkey 9 board decide code freeze.
-2. Moving more towards lazy consensus https://www.apache.org/foundation/voting.html#LazyConsensus as opposed to the full consensus we get today. https://github.com/valkey-io/valkey/blob/unstable/GOVERNANCE.md#voting
-3. HFE status:
-   - Module API support - should we add it and which API should we support?
-   - Current PRs status: 1. [basic logic](https://github.com/valkey-io/valkey/pull/2089/) 2. [vset](https://github.com/ranshid/valkey/pull/3/) 3. [active expiration]() 
+    1. Code freeze at end of July? (Target July 29th)
+    1. Required features for the launch
+         1. Atomic slot migration (changes needed to make it source driven)
+              1. Simplify to 1 shot for code freeze. (One week, will re-request review)
+              1. Doesn't need help, will do other work after code freeze. 
+         1. Hash field expiration (We have a later discussion for this)
+              1. (See below) We see another person on reviewing this.
+    1. Like to have features
+         1. Memory sharing for VSS (Check with Yair about https://github.com/valkey-io/valkey/pull/1804)
+         1. Read offloading: We should schedule a major discussion about it (Next week?)
+         1. Prefetching and pipelining optimizations: Viktor is a bit busy, maybe we can free him up?
+    1. Potential gaps we should be testing
+         1. Testing multi-database clients.
+         1. Does by-polygon have client support.
+1. HFE status:
+    - Module API support - should we add it and which API should we support?
+    - Current PRs status:
+        1. [basic logic](https://github.com/valkey-io/valkey/pull/2089/)
+        2. [vset](https://github.com/ranshid/valkey/pull/3/)
+        3. [active expiration]() 
+1. Moving more towards lazy consensus https://www.apache.org/foundation/voting.html#LazyConsensus as opposed to the full consensus we get today. https://github.com/valkey-io/valkey/blob/unstable/GOVERNANCE.md#voting
+     1. Maybe make a proposal on the governance, then leave it and commit it for after 9.0.
 
 ## Past meetings
 
