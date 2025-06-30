@@ -49,7 +49,7 @@ If you are an active contributor and on the invite, you can add items here to be
     - Current PRs status:
         1. [basic logic](https://github.com/valkey-io/valkey/pull/2089/)
         2. [vset](https://github.com/ranshid/valkey/pull/3/)
-        3. [active expiration]() 
+        3. [active expiration](https://github.com/ranshid/valkey/pull/4) 
 1. Moving more towards lazy consensus https://www.apache.org/foundation/voting.html#LazyConsensus as opposed to the full consensus we get today. https://github.com/valkey-io/valkey/blob/unstable/GOVERNANCE.md#voting
      1. Maybe make a proposal on the governance, then leave it and commit it for after 9.0.
 1. For 7.2 and 8.0, we will release them with the new CVEs as is. We'll follow up and try to figure out how to reduce the test flakiness.
