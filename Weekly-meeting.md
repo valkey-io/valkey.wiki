@@ -22,9 +22,17 @@ Core team syncs happen every Monday at 15:00 UTC. Given the geographic distribut
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
-1. Improve CLUSTER FLUSHSLOT routing and propagation https://github.com/valkey-io/valkey/pull/2167
+### Core team sync 2025-06-30 (14:00 UTC)
+
+1. Review Valkey 9 board decide code freeze.
+2. Moving more towards lazy consensus https://www.apache.org/foundation/voting.html#LazyConsensus as opposed to the full consensus we get today. https://github.com/valkey-io/valkey/blob/unstable/GOVERNANCE.md#voting
 
 ## Past meetings
+
+### Core team sync 2025-06-23 (14:00 UTC)
+
+1. Improve CLUSTER FLUSHSLOT routing and propagation https://github.com/valkey-io/valkey/pull/2167
+   1. Didn't have quorum, need a separate vote. 
 
 ### Core team sync 2025-06-16 (14:00 UTC)
 
