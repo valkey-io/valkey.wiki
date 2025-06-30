@@ -52,6 +52,7 @@ If you are an active contributor and on the invite, you can add items here to be
         3. [active expiration]() 
 1. Moving more towards lazy consensus https://www.apache.org/foundation/voting.html#LazyConsensus as opposed to the full consensus we get today. https://github.com/valkey-io/valkey/blob/unstable/GOVERNANCE.md#voting
      1. Maybe make a proposal on the governance, then leave it and commit it for after 9.0.
+1. For 7.2 and 8.0, we will release them with the new CVEs as is. We'll follow up and try to figure out how to reduce the test flakiness.
 
 ## Past meetings
 
