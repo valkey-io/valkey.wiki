@@ -36,7 +36,7 @@ If you are an active contributor and on the invite, you can add items here to be
               1. Simplify to 1 shot for code freeze. (One week, will re-request review)
               1. Doesn't need help, will do other work after code freeze. 
          1. Hash field expiration (We have a later discussion for this)
-              1. (See below) We see another person on reviewing this.
+              1. (See below) We need another person on reviewing this. (Ricardo will take a look)
     1. Like to have features
          1. Memory sharing for VSS (Check with Yair about https://github.com/valkey-io/valkey/pull/1804)
          1. Read offloading: We should schedule a major discussion about it (Next week?)
