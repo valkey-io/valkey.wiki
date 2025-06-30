@@ -26,6 +26,9 @@ If you are an active contributor and on the invite, you can add items here to be
 
 1. Review Valkey 9 board decide code freeze.
 2. Moving more towards lazy consensus https://www.apache.org/foundation/voting.html#LazyConsensus as opposed to the full consensus we get today. https://github.com/valkey-io/valkey/blob/unstable/GOVERNANCE.md#voting
+3. HFE status:
+   - Module API support - should we add it and which API should we support?
+   - Current PRs status: 1. [basic logic](https://github.com/valkey-io/valkey/pull/2089/) 2. [vset](https://github.com/ranshid/valkey/pull/3/) 3. [active expiration]() 
 
 ## Past meetings
 
