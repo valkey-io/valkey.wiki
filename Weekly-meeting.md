@@ -26,6 +26,7 @@ If you are an active contributor and on the invite, you can add items here to be
 
 1. Discuss Read offloading
     1. Offloading for pipelining. There is some amount of technical debt that is getting introduced. Let's talk about it.
+2. Introduce HASH items expiration [#2089](https://github.com/valkey-io/valkey/pull/2089) to discuss HEXPIRE etc writable command flag "DENYOOM"
 
 ### Core team sync 2025-06-30 (14:00 UTC)
 
