@@ -29,6 +29,7 @@ If you are an active contributor and on the invite, you can add items here to be
 2. Introduce HASH items expiration [#2089](https://github.com/valkey-io/valkey/pull/2089) to discuss HEXPIRE etc writable command flag "DENYOOM"
 3. Discuss client support for Swift language with authors.
 4. Discuss demos/samples repo as proposed on the issue [2272](https://github.com/valkey-io/valkey/issues/2272)
+5. Discuss Database-level access control [2309](https://github.com/valkey-io/valkey/pull/2309)
 
 ### Core team sync 2025-06-30 (14:00 UTC)
 
