@@ -26,6 +26,7 @@ If you are an active contributor and on the invite, you can add items here to be
 
 1. Discuss Read offloading
     1. Offloading for pipelining. There is some amount of technical debt that is getting introduced. Let's talk about it.
+    1. Related to https://github.com/valkey-io/valkey/pull/2208
 2. Introduce HASH items expiration [#2089](https://github.com/valkey-io/valkey/pull/2089) to discuss HEXPIRE etc writable command flag "DENYOOM"
 3. Discuss client support for Swift language with authors.
 4. Discuss demos/samples repo as proposed on the issue [2272](https://github.com/valkey-io/valkey/issues/2272)
