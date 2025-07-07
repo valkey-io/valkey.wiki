@@ -22,6 +22,14 @@ Core team syncs happen every Monday at 15:00 UTC. Given the geographic distribut
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
+### Core team sync 2025-07-14 (14:00 UTC)
+
+1. Discuss demos/samples repo as proposed on the issue [2272](https://github.com/valkey-io/valkey/issues/2272)
+1. Discuss Database-level access control [2309](https://github.com/valkey-io/valkey/pull/2309)
+1. Change configs for "Auto-failover on shutdown" (not yet released) to match other shutdown options [#2292](https://github.com/valkey-io/valkey/pull/2292)
+
+## Past meetings
+
 ### Core team sync 2025-07-07 (14:00 UTC)
 
 1. Discuss Read offloading
@@ -29,11 +37,10 @@ If you are an active contributor and on the invite, you can add items here to be
     1. Related to https://github.com/valkey-io/valkey/pull/2208
     1. See notes here: https://github.com/valkey-io/valkey/issues/2022#issuecomment-3045492704
 2. Introduce HASH items expiration [#2089](https://github.com/valkey-io/valkey/pull/2089) to discuss HEXPIRE etc writable command flag "DENYOOM"
+    1. @Madelyn will back channel and ask Oran if we can change the `hexpire` event.
+    1. Only HSETEX will be marked as a write command.
 3. Discuss client support for Swift language with authors.
     1. @Madelyn will add http://github.com/adam-fowler and http://github.com/fabianfett to the org.
-4. Discuss demos/samples repo as proposed on the issue [2272](https://github.com/valkey-io/valkey/issues/2272)
-5. Discuss Database-level access control [2309](https://github.com/valkey-io/valkey/pull/2309)
-6. Change configs for "Auto-failover on shutdown" (not yet released) to match other shutdown options [#2292](https://github.com/valkey-io/valkey/pull/2292)
 
 ### Core team sync 2025-06-30 (14:00 UTC)
 
@@ -61,8 +68,6 @@ If you are an active contributor and on the invite, you can add items here to be
 1. Moving more towards lazy consensus https://www.apache.org/foundation/voting.html#LazyConsensus as opposed to the full consensus we get today. https://github.com/valkey-io/valkey/blob/unstable/GOVERNANCE.md#voting
      1. Maybe make a proposal on the governance, then leave it and commit it for after 9.0.
 1. For 7.2 and 8.0, we will release them with the new CVEs as is. We'll follow up and try to figure out how to reduce the test flakiness.
-
-## Past meetings
 
 ### Core team sync 2025-06-23 (14:00 UTC)
 
