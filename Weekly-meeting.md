@@ -40,7 +40,7 @@ If you are an active contributor and on the invite, you can add items here to be
     1. @Madelyn will back channel and ask Oran if we can change the `hexpire` event.
     1. Only HSETEX will be marked as a write command.
 3. Discuss client support for Swift language with authors.
-    1. @Madelyn will add http://github.com/adam-fowler and http://github.com/fabianfett to the org.
+    1. @Madelyn will add http://github.com/adam-fowler and http://github.com/fabianfett to the org. (DONE)
 
 ### Core team sync 2025-06-30 (14:00 UTC)
 
