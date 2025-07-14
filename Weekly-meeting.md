@@ -25,8 +25,11 @@ If you are an active contributor and on the invite, you can add items here to be
 ### Core team sync 2025-07-14 (14:00 UTC)
 
 1. Discuss demos/samples repo as proposed on the issue [2272](https://github.com/valkey-io/valkey/issues/2272)
+    1. Core team meeting. Directionally aligned, @PingXie will take a look at the proposal offline.
 1. Discuss Database-level access control [2309](https://github.com/valkey-io/valkey/pull/2309)
+    1. https://github.com/valkey-io/valkey/pull/2309#issuecomment-3069915410
 1. Change configs for "Auto-failover on shutdown" (not yet released) to match other shutdown options [#2292](https://github.com/valkey-io/valkey/pull/2292)
+    1. I think we discussed this last week, might have forgotten to copy it.
 
 ## Past meetings
 
