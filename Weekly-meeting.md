@@ -23,6 +23,8 @@ Core team syncs happen every Monday at 15:00 UTC. Given the geographic distribut
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
 1. Discuss the negative filtering format for client command filters, issue [1936](https://github.com/valkey-io/valkey/issues/1936)
+1. Analytics on valkey.io via LF standard format
+
 
 ### Core team sync 2025-07-14 (14:00 UTC)
 
