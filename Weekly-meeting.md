@@ -25,6 +25,7 @@ If you are an active contributor and on the invite, you can add items here to be
 1. Valkey 9.0 Project status: https://github.com/orgs/valkey-io/projects/18
 1. Discuss the negative filtering format for client command filters, issue [1936](https://github.com/valkey-io/valkey/issues/1936)
 1. Analytics on valkey.io via LF standard format
+1. Cluster Bus Network In/Out: https://github.com/valkey-io/valkey/issues/1929
 
 
 ### Core team sync 2025-07-21 (14:00 UTC)
