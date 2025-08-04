@@ -24,11 +24,10 @@ Core team syncs happen every Monday at 15:00 UTC. Given the geographic distribut
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
-1. Valkey 9.0 Project status: https://github.com/orgs/valkey-io/projects/18
-    1. HFE and atomic slot migration making progress.
-1. Cluster Bus Network In/Out: https://github.com/valkey-io/valkey/issues/1929
-1. Discuss Valkey Search RFC
-    1. https://github.com/valkey-io/valkey-rfc/pull/24
+1. Valkey 9.0 Project status: (https://github.com/orgs/valkey-io/projects/18)
+    1. Atomic slot migration. We're close, but there are still some open comments: https://github.com/valkey-io/valkey/pull/1949
+1. Cluster Bus Network In/Out: (https://github.com/valkey-io/valkey/issues/1929)
+1. Discuss Valkey Search RFC (https://github.com/valkey-io/valkey-rfc/pull/24)
 
 ### Core team sync 2025-07-28 (14:00 UTC)
 
