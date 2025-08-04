@@ -29,6 +29,10 @@ If you are an active contributor and on the invite, you can add items here to be
 1. Cluster Bus Network In/Out: (https://github.com/valkey-io/valkey/issues/1929)
 1. Discuss Valkey Search RFC (https://github.com/valkey-io/valkey-rfc/pull/24)
 
+
+## Past meetings
+
+
 ### Core team sync 2025-07-28 (14:00 UTC)
 
 1. Valkey 9.0 Project status: https://github.com/orgs/valkey-io/projects/18
@@ -42,8 +46,6 @@ If you are an active contributor and on the invite, you can add items here to be
 ### Core team sync 2025-07-21 (14:00 UTC)
 
 Nothing?
-
-## Past meetings
 
 ### Core team sync 2025-07-21 (14:00 UTC)
 
