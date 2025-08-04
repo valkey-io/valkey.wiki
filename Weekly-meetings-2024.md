@@ -1,0 +1,1 @@
+This is the historic log for weekly meeting notes to keep the main page clean.
