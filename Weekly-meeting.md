@@ -20,12 +20,24 @@ Core team syncs happen every Monday at 15:00 UTC. Given the geographic distribut
 
 ## Next agenda
 
+### Core team sync 2025-08-04 (14:00 UTC)
+
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
 1. Valkey 9.0 Project status: https://github.com/orgs/valkey-io/projects/18
-1. Discuss the negative filtering format for client command filters, issue [1936](https://github.com/valkey-io/valkey/issues/1936)
-1. Analytics on valkey.io via LF standard format
+    1. HFE and atomic slot migration making progress.
 1. Cluster Bus Network In/Out: https://github.com/valkey-io/valkey/issues/1929
+1. Discuss Valkey Search RFC
+    1. https://github.com/valkey-io/valkey-rfc/pull/24
+
+### Core team sync 2025-07-28 (14:00 UTC)
+
+1. Valkey 9.0 Project status: https://github.com/orgs/valkey-io/projects/18
+    1. HFE and atomic slot migration making progress.
+1. Discuss the negative filtering format for client command filters, issue [1936](https://github.com/valkey-io/valkey/issues/1936)
+    1. Use `NOT-*` syntax. Conditionally approved from meeting
+1. Analytics on valkey.io via LF standard format
+    1. Notified
 
 
 ### Core team sync 2025-07-21 (14:00 UTC)
