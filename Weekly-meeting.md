@@ -25,7 +25,7 @@ Core team syncs happen every Monday at 15:00 UTC. Given the geographic distribut
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
 1. Allow dynamic modification of databases num if the db is not been used [2385](https://github.com/valkey-io/valkey/pull/2385)
-
+1. Full text search functionality (https://github.com/valkey-io/valkey-rfc/pull/24)
 
 ## Past meetings
 
