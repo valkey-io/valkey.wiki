@@ -34,7 +34,7 @@ If you are an active contributor and on the invite, you can add items here to be
    * [CRASH] Unexpected crash after the FULL SYNC [#2114](https://github.com/valkey-io/valkey/issues/2114#issuecomment-3025125967)
    * [BUG] Unsuccessful (extremely high number) of attempts to perform Partial resynchronization causing CPU/Memory spikes [#2119](https://github.com/valkey-io/valkey/issues/2119#issuecomment-2959725118)
 1. Backporting of fixes to 8.0 postponed indefinitely due to flaky tests?
-   * 8.0.4 was released with only some CVE fix, but without [#2210](https://github.com/valkey-io/valkey/pull/2210) which backports 15 PRs.
+   * 8.0.4 was released with only some CVE fix, but without **15 PRs** backported in [#2210](https://github.com/valkey-io/valkey/pull/2210).
 
 ## Past meetings
 
