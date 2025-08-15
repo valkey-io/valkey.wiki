@@ -25,8 +25,8 @@ If you are an active contributor and on the invite, you can add items here to be
 ### Core team sync 2025-08-18 (14:00 UTC)
 
 1. Optimize pipelining by parsing and prefetching multiple commands [#2092](https://github.com/valkey-io/valkey/pull/2092)
-   * Roughly doubles the RPS for pipelined commands.
-   * Fixes performance regression for pipelining observed in 8.0 (0.63MRPS), 8.1 (0.65MRPS) and unstable (0.75MRSP) compared to 7.2 (0.949MRPS). Benchmarked by @JoBeR007 [here](https://github.com/valkey-io/valkey/pull/2092#issuecomment-3178736646).
+   * Performance regression for pipelining observed in 8.0 (0.63MRPS), 8.1 (0.65MRPS) and unstable (0.75MRSP) compared to 7.2 (0.949MRPS). Benchmarked by @JoBeR007 [here](https://github.com/valkey-io/valkey/pull/2092#issuecomment-3178736646).
+   * This PR roughly doubles the RPS for pipelined commands, with and without I/O threads.
    * Compensation for not accepting [cross-slot MGET](https://github.com/valkey-io/valkey/pull/1986).
 1. Stability issues (crashes) in 8.1 still not solved: 
    * [CRASH] Crash during downgrade from Valkey 8.1.0 to Valkey 8.0.3 [#2341](https://github.com/valkey-io/valkey/issues/2341)
