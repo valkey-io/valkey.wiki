@@ -35,6 +35,7 @@ If you are an active contributor and on the invite, you can add items here to be
    * ~~[BUG] Unsuccessful (extremely high number) of attempts to perform Partial resynchronization causing CPU/Memory spikes [#2119](https://github.com/valkey-io/valkey/issues/2119#issuecomment-2959725118)~~ Fixed in [#2490](https://github.com/valkey-io/valkey/pull/2490)
 1. Backporting of fixes to 8.0 postponed indefinitely due to flaky tests?
    * 8.0.4 was released with only some CVE fix, but without **15 PRs** backported in [#2210](https://github.com/valkey-io/valkey/pull/2210).
+1. Unit testing framework [#2492](https://github.com/valkey-io/valkey/issues/2492)
 
 ## Past meetings
 
