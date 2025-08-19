@@ -1,6 +1,6 @@
 ### Procedure for new releases
 
-Start by coping this checklist into a new issue with the title of the release you are performing. 
+Start by coping this checklist into a new issue with the title of the release you are performing. Before you begin, validate that you have proper permissions to create a new branch and tag.
 
 ### Checklist
 
