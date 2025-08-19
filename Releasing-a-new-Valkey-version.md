@@ -38,3 +38,5 @@ Follow all of the steps of the patch release process above, but in addition.
    ./utils/generate-module-api-doc.rb > $DOC_REPO/topics/topics/modules-api-ref.md
    ```
    2. Update the *List of supported versions* in the doc repo on [topics/releases.md](https://github.com/valkey-io/valkey-doc/blob/main/topics/releases.md#list-of-supported-versions)
+
+(This checklist was sourced from the Valkey Wiki: https://github.com/valkey-io/valkey/wiki/Releasing-a-new-Valkey-version)
