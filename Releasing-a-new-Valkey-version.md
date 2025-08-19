@@ -1,12 +1,12 @@
 ### Procedure for new releases
 
-Start by coping this checklist into a new issue with the title of the release you are performing. If you are releasing a new patch (or release candidate), follow just the "New patch release section". If you are also starting a new major/minor release, also include that section.
+Start by coping this checklist into a new issue with the title of the release you are performing. 
 
-### New patch release
+### Checklist
 
 - [ ] 1. Make sure all pull requests from the corresponding project are merged. 
     1. Example [9.0](https://github.com/orgs/valkey-io/projects/18/views/1). Use the filters to determine if everything is merged for the versions and release stage. For example, if you're launching `rc1` then you'll need to confirm that there are no remaining `Todo` or `In Progress` statues remaining on the board with the "Need by" set to `rc1`. Using the filter text would look like: `status:"In Progress",Todo need-by:rc1`
-- [ ] 2. **Major/Minor Only** Create a new release branch. We create branches for each major/minor, so `7.2.0` will have the branch name `7.2`.
+- [ ] 2. **Major/Minor Only** Create a new release branch. We create branches for each major/minor, so `7.2.0` will have the branch name `7.2`. 
 - [ ] 3. Submit a new PR that updates the [version.h](https://github.com/valkey-io/valkey/blob/unstable/src/version.h) file along with updating the [release notes](https://github.com/valkey-io/valkey/blob/7.2/00-RELEASENOTES).
     1. For generating release notes, one way to get all of the commits is to use the release tool (see the next step). You can specify two separate tags, and it will automatically print the name of the commits for each of the PRs that had a "release-notes" tag.
 - [ ] 4. Cut a release here: https://github.com/valkey-io/valkey/releases/new. It should be based off of the target branch, e.g. "7.2", and the tag "7.2.5". When cutting the release, a new tag will automatically be created.
