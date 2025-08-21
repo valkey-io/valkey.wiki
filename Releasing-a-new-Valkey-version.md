@@ -31,7 +31,7 @@ Start by coping this checklist into a new issue with the title of the release yo
 9. [ ] **Major/Minor Only** Additional doc repo updates:
    1. Run the ruby script to extract module API docs (extracted from comments in src/module.c)
    ```   
-   ./utils/generate-module-api-doc.rb > $DOC_REPO/topics/topics/modules-api-ref.md
+   ./utils/generate-module-api-doc.rb > $DOC_REPO/topics/modules-api-ref.md
    ```
    2. Update the *List of supported versions* in the doc repo on [topics/releases.md](https://github.com/valkey-io/valkey-doc/blob/main/topics/releases.md#list-of-supported-versions)
 
