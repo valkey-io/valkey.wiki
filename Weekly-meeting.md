@@ -24,7 +24,7 @@ If you are an active contributor and on the invite, you can add items here to be
 
 ### Core team sync 2025-08-25 (14:00 UTC)
 
-1. Add cluster-announce-client-(port|tls-port) configs [#2429](https://github.com/valkey-io/valkey/pull/2543)
+1. Add cluster-announce-client-(port|tls-port) configs [#2429](https://github.com/valkey-io/valkey/pull/2429)
 1. Relaxed RDB check for foreign RDB formats (such as the ones from Redis 7.4 and Redis 8) [#2543](https://github.com/valkey-io/valkey/pull/2543)
 1. Separate RDB snapshotting from atomic slot migration [#2533](https://github.com/valkey-io/valkey/pull/2533)
    * A few new INFO fields to approve
