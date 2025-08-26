@@ -55,7 +55,7 @@ If you are an active contributor and on the invite, you can add items here to be
 1. Backporting of fixes to 8.0 postponed indefinitely due to flaky tests?
    * 8.0.4 was released with only some CVE fix, but without **15 PRs** backported in [#2210](https://github.com/valkey-io/valkey/pull/2210).
 1. Unit testing framework [#2492](https://github.com/valkey-io/valkey/issues/2492)
-1. Delete SCAN command [#2501](https://github.com/valkey-io/valkey/pull/2501)
+1. Command to SCAN + Delete keys [#2501](https://github.com/valkey-io/valkey/pull/2501)
 1. IO/Threading [#2022](https://github.com/valkey-io/valkey/issues/2022)
 
 ### Core team sync 2025-08-11 (14:00 UTC)
