@@ -14,6 +14,8 @@ Notes will take the form of:
 1. Top level topic
     ...
 
+Meeting notes are sometimes posted as bullets under each discussion point, but they're often posted only as comments on the linked issues and pull requests.
+
 # Core team syncs
 
 Core team syncs happen every Monday at 15:00 UTC. Given the geographic distribution of the team, we are trying to keep the attendance small and we are currently not publishing a public invite.  The meetings is open to those that have a topic to discuss though, simply add a request to discuss it in an issue and we will get you the invite.
@@ -45,18 +47,32 @@ If you are an active contributor and on the invite, you can add items here to be
 
 1. Optimize pipelining by parsing and prefetching multiple commands [#2092](https://github.com/valkey-io/valkey/pull/2092)
    * Performance regression for pipelining observed in 8.0 (0.63MRPS), 8.1 (0.65MRPS) and unstable (0.75MRSP) compared to 7.2 (0.949MRPS). Benchmarked by @JoBeR007 [here](https://github.com/valkey-io/valkey/pull/2092#issuecomment-3178736646).
+     - Benchmark result possibly not accurate, due to how CPU cores were pinned.
    * This PR roughly doubles the RPS for pipelined commands, with and without I/O threads.
    * Compensation for not accepting [cross-slot MGET](https://github.com/valkey-io/valkey/pull/1986).
+     - Blocker for this PR is just a code review. To be reviewed and merged ASAP.
 1. Stability issues (crashes) in 8.1 still not solved: 
    * [CRASH] Crash during downgrade from Valkey 8.1.0 to Valkey 8.0.3 [#2341](https://github.com/valkey-io/valkey/issues/2341)
    * [CRASH] Crash during upgrade from Valkey 8.1.0-ga to Valkey 8.1.0-ga [#2093](https://github.com/valkey-io/valkey/issues/2093)
    * [CRASH] Unexpected crash after the FULL SYNC [#2114](https://github.com/valkey-io/valkey/issues/2114#issuecomment-3025125967)
    * ~~[BUG] Unsuccessful (extremely high number) of attempts to perform Partial resynchronization causing CPU/Memory spikes [#2119](https://github.com/valkey-io/valkey/issues/2119#issuecomment-2959725118)~~ Fixed in [#2490](https://github.com/valkey-io/valkey/pull/2490)
+     - Crashes observed only once or a few times and can't be reproduced are very hard to debug and fix.
+     - If it's a replica crashing, it's less severed than if it's a primary crashing.
 1. Backporting of fixes to 8.0 postponed indefinitely due to flaky tests?
    * 8.0.4 was released with only some CVE fix, but without **15 PRs** backported in [#2210](https://github.com/valkey-io/valkey/pull/2210).
+     - From now on, we will backport not only bug fixes but also fixes to flaky tests and and similar testing related fixes to be sure that the tests are passing for the patch releases.
+     - Viktor will finish the 8.0.5 release within the following days.
+     - Test failures on the 8.0 branch resolved by backporting additional commits to the 8.0 branch.
 1. Unit testing framework [#2492](https://github.com/valkey-io/valkey/issues/2492)
+   - Discussion about whether mocking is good or bad. No conclusion.
 1. Command to SCAN + Delete keys [#2501](https://github.com/valkey-io/valkey/pull/2501)
-1. IO/Threading [#2022](https://github.com/valkey-io/valkey/issues/2022)
+   - Discussion. No conclusion.
+1. Allow Read requests on IO/Threading [#2022](https://github.com/valkey-io/valkey/issues/2022)
+   - Presentation of the high level design ideas by Dan.
+     - In general positive response.
+     - Discussion and clarification about how the amount of write commands affects the speed of read commands.
+     - Some concern about added complexity. Doesn't appear to be a blocker.
+     - Request for ideas about how to expand this to standalone (non-cluster) mode.
 
 ### Core team sync 2025-08-11 (14:00 UTC)
 
