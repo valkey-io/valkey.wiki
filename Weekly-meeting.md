@@ -29,6 +29,8 @@ If you are an active contributor and on the invite, you can add items here to be
 1. RC2 release review
   1. https://github.com/orgs/valkey-io/projects/18/views/1
 2. Review the helm chart issue with bitnami. https://github.com/valkey-io/valkey/issues/2371
+3. [blocking clients should return -MOVED and -REDIRECT correctly](https://github.com/valkey-io/valkey/pull/2329/files#top)
+#2329
 
 ## Past meetings
 
