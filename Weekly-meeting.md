@@ -27,6 +27,7 @@ If you are an active contributor and on the invite, you can add items here to be
 ### Core team sync 2025-09-08 (14:00 UTC)
 
 1. RC2 release review
+  1. https://github.com/orgs/valkey-io/projects/18/views/1
 2. Review the helm chart issue with bitnami. https://github.com/valkey-io/valkey/issues/2371
 
 ## Past meetings
