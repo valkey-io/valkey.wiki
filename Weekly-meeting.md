@@ -24,6 +24,10 @@ Core team syncs happen every Monday at 15:00 UTC. Given the geographic distribut
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
+### Core team sync 2025-09-15 (14:00 UTC)
+
+1. Discussion about helm charts! https://github.com/valkey-io/valkey/issues/2371
+
 ### Core team sync 2025-09-08 (14:00 UTC)
 
 1. RC2 release review
