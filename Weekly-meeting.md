@@ -26,6 +26,13 @@ If you are an active contributor and on the invite, you can add items here to be
 
 ### Core team sync 2025-09-15 (14:00 UTC)
 
+1. Discussion about SCANDEL = SCAN + delete https://github.com/valkey-io/valkey/issues/2623
+
+
+## Past meetings
+
+### Core team sync 2025-09-15 (14:00 UTC)
+
 1. Discussion about helm charts! https://github.com/valkey-io/valkey/issues/2371
 
 ### Core team sync 2025-09-08 (14:00 UTC)
@@ -34,9 +41,6 @@ If you are an active contributor and on the invite, you can add items here to be
     1. https://github.com/orgs/valkey-io/projects/18/views/1
 2. Review the helm chart issue with bitnami. https://github.com/valkey-io/valkey/issues/2371
 3. blocking clients should return -MOVED and -REDIRECT correctly [#2329](https://github.com/valkey-io/valkey/pull/2329)
-
-
-## Past meetings
 
 ### Core team sync 2025-09-01 (14:00 UTC)
 
