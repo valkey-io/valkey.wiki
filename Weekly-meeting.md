@@ -24,7 +24,7 @@ Core team syncs happen every Monday at 15:00 UTC. Given the geographic distribut
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
-### Core team sync 2025-09-15 (14:00 UTC)
+### Core team sync 2025-09-22 (14:00 UTC)
 
 1. Discussion about SCANDEL = SCAN + delete https://github.com/valkey-io/valkey/issues/2623
 
