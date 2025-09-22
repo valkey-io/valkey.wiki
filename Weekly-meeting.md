@@ -26,8 +26,8 @@ If you are an active contributor and on the invite, you can add items here to be
 
 ### Core team sync 2025-09-22 (14:00 UTC)
 
+1. Fixed blocking behavior (https://github.com/valkey-io/valkey/pull/2329)
 1. Discussion about SCANDEL = SCAN + delete https://github.com/valkey-io/valkey/issues/2623
-
 
 ## Past meetings
 
