@@ -27,7 +27,7 @@ If you are an active contributor and on the invite, you can add items here to be
 ### Core team sync 2025-09-29 (14:00 UTC)
 
 1. The [list of PRs with 'major-decision-pending'](https://github.com/valkey-io/valkey/pulls?q=is%3Apr+is%3Aopen+label%3Amajor-decision-pending) starts to get very long. We need to remove the label or replace it with a new one 'major-decision-postponed' or something, when we haven't made a decision but we don't want to talk about it.
-1. Change to a soft major decision model using +2, where no reply doesn't block a decision.
+1. Change to a soft major decision model using +2.
 
 ## Past meetings
 
