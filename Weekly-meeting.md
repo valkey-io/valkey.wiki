@@ -37,6 +37,9 @@ If you are an active contributor and on the invite, you can add items here to be
 
 1. Follow up on - Fixed blocking behavior (https://github.com/valkey-io/valkey/pull/2329)
 1. Discussion about SCANDEL = SCAN + delete https://github.com/valkey-io/valkey/issues/2623
+1. Discussion about the 9.0 release.
+   * Decision to release RC2 ASAP
+   * We will make an RC3 with the required ASM follow-ups such as hiding ongoing ASM on replicas.
 
 ### Core team sync 2025-09-15 (14:00 UTC)
 
