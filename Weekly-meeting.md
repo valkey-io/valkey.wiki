@@ -29,6 +29,7 @@ If you are an active contributor and on the invite, you can add items here to be
 1. Check the [PRs with 'major-decision-pending'](https://github.com/valkey-io/valkey/pulls?q=is%3Apr+is%3Aopen+label%3Amajor-decision-pending).
 (Should we use a label like 'major-decision-postponed' on PRs we already discussed and don't want to discuss again right now?)
 1. Change to a softer major decision model, to avoid decisions being blocked by TSC members passively not giving their votes/approvals.
+3. https://github.com/valkey-io/valkey/pull/2329 - final decision making point before we merge it for 9.0
 
 ## Past meetings
 
