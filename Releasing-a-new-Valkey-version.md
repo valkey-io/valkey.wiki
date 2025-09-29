@@ -34,7 +34,7 @@ Start by coping this checklist into a new issue with the title of the release yo
    ./utils/generate-module-api-doc.rb > $DOC_REPO/topics/modules-api-ref.md
    ```
    2. Update the *List of supported versions* in the doc repo on [topics/releases.md](https://github.com/valkey-io/valkey-doc/blob/main/topics/releases.md#list-of-supported-versions)
-10. [ ] **Patch only** Move PRs from *to be backported* to *Done* in the project board.
+10. [ ] **Patch only** Move the released PRs from *To be backported* to *Done* in the project board.
 11. [ ] **RC2 only** Adjust project board workflow. If there is a rule to automatically move merged PRs to *Done*, change it so a merged PR is moved to *To be backported* instead. Create the *To be backported* column if needed.
 
 (This checklist was sourced from the Valkey Wiki: https://github.com/valkey-io/valkey/wiki/Releasing-a-new-Valkey-version)
