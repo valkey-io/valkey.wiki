@@ -33,6 +33,12 @@ If you are an active contributor and on the invite, you can add items here to be
 (Should we use a label like 'major-decision-postponed' on PRs we already discussed and don't want to discuss again right now?)
 1. Change to a softer major decision model, to avoid decisions being blocked by TSC members passively not giving their votes/approvals.
 
+meeting extracts:
+1. Jacob will drive RC3. We target early as possible (by 2nd oct)
+1. Start back porting fixes to older versions.
+   @ranshid - will focus on 8.1
+
+
 ## Past meetings
 
 ### Core team sync 2025-09-22 (14:00 UTC)
