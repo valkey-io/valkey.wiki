@@ -1,0 +1,232 @@
+# Durability HLD
+
+This document is a working draft of the high level architecture of durability and will transfer to RFC once all the co-authors are inline with the design.
+
+## Problem Statement
+
+Valkey is an in-memory data store designed for high performance. However, this creates challenges for durability. By default, all the data resides in memory which means it can be lost during crashes or process restarts. Although Valkey provides mechanisms such as periodic snapshots (RDB) and append-only logs (AOF) to persist data to disk, these approaches involve trade-offs between performance and reliability. Snapshots may lose recent writes and AOF is only applicable to node level durability with it’s own quirks. Also, with a failover operation in cluster mode, data can be lost by promoting a replica which might be out-of-sync which also leads to data loss. There is a client side mechanism of `WAIT` operation to block other operations until the data gets synced across replica(s) which requires client side orchestration and isn’t intuitive.
+
+In order to tackle all these problem around durability, it needs to be thought from ground up and build the system to be tolerant against node failure, topology changes, etc and the durability guarantee to be completely managed by the engine.
+
+## Requirements
+
+Please refer [https://github.com/valkey-io/valkey-rfc/pull/29/](https://github.com/valkey-io/valkey-rfc/pull/29/files) for detailed requirements
+
+* Server level durability configuration
+* Configurable isolation level 
+    * Read committed 
+* Maintain same deployment architecture
+* Support standalone 
+* Support 1 Primary and 2 Replica 
+
+Not targeting P0 but planned for future deliverable:
+
+* Dirty reads
+* Cluster-enabled support for scalability
+* Support 1 primary and 1 replica in a shard
+
+## High Level Approach
+
+There are a few major parts to Valkey in terms of adding durability support.
+
+1. Durability logging
+2. Command execution
+3. Topology changes
+
+### Write-ahead logging
+
+Writes out the command to be executed durably across the system and then executes the operation on primary and further instructs the replica to execute the operation.
+
+#### Pro(s)
+
+1. Opt to blocking of read operation on modified key(s).
+2. If the durable operation fails, there is no dirty data to cleanup on the primary and the operation can be retried.
+
+Con(s)
+
+1. Commands with random operation like `SPOP` and Lua scripts without predefined keys can’t be handled.
+2. Commands with blocking operation needs special handling.
+
+### Write-behind logging (Recommended)
+
+Modifies the data on in-memory view of primary first and then does the durable operation across the system.
+
+#### Pro(s)
+
+1. Handles all operation (regular commands, random commands, blocking commands) in straight forward approach.
+2. Piggyback on blocking code infrastructure to handle writes.
+
+#### Con(s)
+
+1. Blocks the key for both read/write operation until the operation has been durably stored across the shard.
+2. Failover on failure write operation going through.
+
+
+Command Execution 
+* * *
+
+## How to structure the durably logging component in Valkey?
+
+### Durable engine embedded within Valkey (Recommended)
+
+![Single Shard View](https://github.com/user-attachments/assets/c01bc808-9811-450c-a143-ee9eedf0b0a3)
+
+#### Pro(s):
+
+1. Repurpose existing pieces for snapshotting, durable log (AOF)
+2. Single unified deployment 
+
+#### Cons(s):
+
+1. Requires building synchronous replication or quorum based replication system.
+2. More overlap of asynchronous replication and synchronous replication system.
+
+## Workflows
+
+### Lifecycle of membership changes
+
+#### Node addition
+
+####  Primary removal
+
+#### Replica removal
+
+#### Primary failure
+
+#### Replica failure
+
+* * *
+
+### Lifecycle of a write command 
+
+![Lifecycle of a write command](https://github.com/user-attachments/assets/f163e15e-9d5d-4b01-b24c-1b45a50c2dc4)
+
+
+```
+@startuml
+actor Client
+participant "Primary" as P
+participant "Replica 1" as R1
+participant "Replica 2" as R2
+database "Primary Log" as PL
+database "Replica 1 Log" as R1L
+database "Replica 2 Log" as R2L
+
+autonumber
+Client -> P: Write operation on key K
+P -> P: Execute operation
+note right of P: Block key K
+P -> PL: Durably log operation
+P -> P: Add to durable stream
+note right of P: After certain period/operations
+P -> R1: Replicate operations
+P -> R2: Replicate operations
+R1 -> R1L: Durably log operation
+R2 -> R2L: Durably log operation
+R1 -> P: Acknowledge up to offset
+note right of P: Have quorum upto offset X
+P -> Client: Write response
+P -> R2 : Acknowledge up to X offset
+P -> R1: Update offset committed to X
+R1 -> R1: Execute operation
+note over P, R1: Same view across Primary and Replica 1
+P -> R2: Update offset committed to X
+R2 -> R2: Execute operation
+note over P, R2: All have the same view for key K
+@enduml
+```
+
+### Lifecycle of a read command 
+
+<img width="643" height="566" alt="image" src="https://github.com/user-attachments/assets/2d1f4344-791c-440f-9426-fa08f96d0997" />
+
+```
+@startuml
+actor Client
+participant "Primary" as P
+participant "Replica 1" as R1
+participant "Replica 2" as R2
+
+autonumber
+Client -> P: Read operation on key K
+P -> P: Verify if the key is blocked for operation
+alt Blocked
+  P -> P: Block the client
+  ... wait until unblocked ...
+  P -> P: Unblock client
+  P -> P: Execute the operation
+  P -> Client: Write response
+else Not Blocked
+  P -> P: Execute the operation
+  P -> Client: Write response
+end
+@enduml
+```
+
+### Write outage
+
+Write failure in a shard can be observed when quorum isn’t possible to reach for a write operation.
+
+![Write Outage](https://github.com/user-attachments/assets/58c032f1-36e0-4552-9d51-388a85b3ca45)
+
+
+```
+@startuml
+actor Client
+participant "Primary" as P
+participant "Replica 1" as R1
+participant "Replica 2" as R2
+database "Primary Log" as PL
+database "Replica 1 Log" as R1L
+database "Replica 2 Log" as R2L
+
+autonumber
+Client -> P: Write operation on key K
+P -> P: Execute operation
+note right of P: Block key K
+P -> PL: Durably log operation
+P -> P: Add to durable stream
+note right of P: After certain period/operations
+P -> R1: Replicate operations
+P -> R2: Replicate operations
+note over R1: Replica 1 down
+note over R2: Replica 2 down
+P -> P: Timeout waiting for replica acknowledgments
+P -> P: Detect both replicas are down
+P -> P: Keep key K blocked
+note right of P: Key K remains blocked until replicas recover
+Client-x P: Timeout
+Client-> P: Write operation on key K
+P -> P: Key K is blocked
+note over P: Operator involvement required for failover/recover
+@enduml
+```
+
+### Cluster
+
+Clustering is composed of three intertwined mechanisms:
+
+1. **Topology Gossip**
+2. **Health/Failure Detection**
+3. **Failover Operation**
+
+With RAFT introduced at the shard level, consensus is built in for durable data transfer within each shard. RAFT also manages leader election through regular heartbeats: when a leader fails, a new candidate from within the shard is promoted.
+This RAFT-based leader failure detection overlaps heavily with the existing clusterbus health detection and best-effort failover systems. To avoid duplication, both of those must be disabled.
+The **clusterbus** can still be repurposed for topology gossip across shards. This introduces only minimal overhead and does not affect shard ownership. It remains useful for client redirection of datapath commands (read/write operations).
+
+### Asychronous Replication
+
+Asynchronous replication system will co-exist with the synchronous replication system to allow users to use Valkey with high availability but not high durable system. 
+
+LUA Scripts
+
+To be filled
+
+ACL
+
+No impact on ACL
+
+
+
+## Appendix
+
