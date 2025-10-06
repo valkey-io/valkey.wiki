@@ -24,6 +24,15 @@ Core team syncs happen every Monday at 15:00 UTC. Given the geographic distribut
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
+### Core team sync 2025-10-06 (14:00 UTC)
+
+1. For 9.0:
+   - Distro modules packaging problem: https://github.com/valkey-io/valkey/pull/2689
+   - Atomic slot migration stuff
+   - Add parsing of future HFE listpack encoding?
+
+## Past meetings
+
 ### Core team sync 2025-09-29 (14:00 UTC)
 
 1. Add slot migration client flags and module context flags [#2639](https://github.com/valkey-io/valkey/pull/2639) (Needed for 9.0.0-rc3)
@@ -32,14 +41,13 @@ If you are an active contributor and on the invite, you can add items here to be
 1. Check the [PRs with 'major-decision-pending'](https://github.com/valkey-io/valkey/pulls?q=is%3Apr+is%3Aopen+label%3Amajor-decision-pending).
 (Should we use a label like 'major-decision-postponed' on PRs we already discussed and don't want to discuss again right now?)
 1. Change to a softer major decision model, to avoid decisions being blocked by TSC members passively not giving their votes/approvals.
+   - No quorum during meeting, but async decision after the meeting to use +2
 
 meeting extracts:
 1. Jacob will drive RC3. We target early as possible (by 2nd oct)
 1. Start back porting fixes to older versions.
    @ranshid - will focus on 8.1
 
-
-## Past meetings
 
 ### Core team sync 2025-09-22 (14:00 UTC)
 
