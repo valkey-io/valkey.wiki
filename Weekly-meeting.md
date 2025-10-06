@@ -24,14 +24,23 @@ Core team syncs happen every Monday at 15:00 UTC. Given the geographic distribut
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
+### Core team sync 2025-10-13 (14:00 UTC)
+
+## Past meetings
+
 ### Core team sync 2025-10-06 (14:00 UTC)
 
 1. For 9.0:
    - Distro modules packaging problem: https://github.com/valkey-io/valkey/issues/2678, fix https://github.com/valkey-io/valkey/pull/2689. Bugfix or breaking change?
+     - Meeting notes posted in the the PR: https://github.com/valkey-io/valkey/pull/2689#issuecomment-3372053164
    - Atomic slot migration stuff
+     - Details around replica key containment and syncslots capa settled.
    - Add parsing of future HFE listpack encoding?
-
-## Past meetings
+     - Meeting notes posted in the issue: https://github.com/valkey-io/valkey/issues/2618#issuecomment-3372110792
+2. Decision to use the +2 model for all major decision
+   - Vote
+     - Approved by majority of TSC (including votes given outside of the meeting)
+   - Need to update the governance doc (who?)
 
 ### Core team sync 2025-09-29 (14:00 UTC)
 
