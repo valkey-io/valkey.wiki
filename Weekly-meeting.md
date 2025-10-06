@@ -27,7 +27,7 @@ If you are an active contributor and on the invite, you can add items here to be
 ### Core team sync 2025-10-06 (14:00 UTC)
 
 1. For 9.0:
-   - Distro modules packaging problem: https://github.com/valkey-io/valkey/issues/2678, fix https://github.com/valkey-io/valkey/pull/2689
+   - Distro modules packaging problem: https://github.com/valkey-io/valkey/issues/2678, fix https://github.com/valkey-io/valkey/pull/2689. Bugfix or breaking change?
    - Atomic slot migration stuff
    - Add parsing of future HFE listpack encoding?
 
