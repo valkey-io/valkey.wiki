@@ -26,6 +26,13 @@ If you are an active contributor and on the invite, you can add items here to be
 
 ### Core team sync 2025-10-13 (14:00 UTC)
 
+1. House Keeping items
+   - Any concern with delaying 9.0 until 10/16 or 10/20? The LF would like to do some marketing.
+1. Valkey 9.1 decision making process.
+   - Review Ran's high level proposal: https://github.com/valkey-io/valkey/issues/2564
+1. Forkless replication - https://github.com/valkey-io/valkey/issues/1754#issuecomment-3392487797
+   - Review high level design and highlight and potential concerns
+
 ## Past meetings
 
 ### Core team sync 2025-10-06 (14:00 UTC)
