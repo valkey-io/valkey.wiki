@@ -28,6 +28,7 @@ If you are an active contributor and on the invite, you can add items here to be
 
 1. House Keeping items
    - Any concern with delaying 9.0 until 10/16 or 10/20? The LF would like to do some marketing.
+1. Bug fix for 9.0 that includes breaking changes to the module API: https://github.com/valkey-io/valkey/pull/1826
 1. Valkey 9.1 decision making process.
    - Review Ran's high level proposal: https://github.com/valkey-io/valkey/issues/2564
 1. Forkless replication - https://github.com/valkey-io/valkey/issues/1754#issuecomment-3392487797
