@@ -33,6 +33,8 @@ If you are an active contributor and on the invite, you can add items here to be
    - Review Ran's high level proposal: https://github.com/valkey-io/valkey/issues/2564
 1. Forkless replication - https://github.com/valkey-io/valkey/issues/1754#issuecomment-3392487797
    - Review high level design and highlight and potential concerns
+1. Enable dual channel replication - https://github.com/valkey-io/valkey/issues/2083
+   - We punting this to 10.0
 
 ## Past meetings
 
@@ -49,6 +51,7 @@ If you are an active contributor and on the invite, you can add items here to be
    - Vote
      - Approved by majority of TSC (including votes given outside of the meeting)
    - Need to update the governance doc (who?)
+
 
 ### Core team sync 2025-09-29 (14:00 UTC)
 
