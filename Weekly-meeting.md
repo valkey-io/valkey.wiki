@@ -27,7 +27,8 @@ If you are an active contributor and on the invite, you can add items here to be
 ### Core team sync 2025-10-13 (14:00 UTC)
 
 1. House Keeping items
-   - Any concern with delaying 9.0 until 10/16 or 10/20? The LF would like to do some marketing.
+   - Any concern with delaying 9.0 until 10/16 or 10/21? The LF would like to do some marketing.
+   - Decision is 10/21.
 1. Bug fix for 9.0 that includes breaking changes to the module API: https://github.com/valkey-io/valkey/pull/1826
    - Discussion - https://github.com/valkey-io/valkey/pull/1826#issuecomment-3397749326
 1. Bug fix for 9.0, https://github.com/valkey-io/valkey/pull/685/files
