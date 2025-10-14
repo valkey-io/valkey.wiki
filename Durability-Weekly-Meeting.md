@@ -17,6 +17,11 @@ Meeting notes are sometimes posted as bullets under each discussion point, but t
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
+### Sync 2025-10-07 (15:00 UTC)
+* Harkrishn to continue updating the high-level workflows in the wiki.
+* Reviewers (volunteers any?) to look at the requirements for the high-level design.
+* Madelyn to compile and share research on write-ahead vs write-behind logging approaches from MemoryDB.
+
 ### Sync 2025-09-30 (15:00 UTC)
 
 * Harkrishn to update the wiki with the high-level design document based on discussions with Madelyn and Viktor.
