@@ -17,6 +17,11 @@ Meeting notes are sometimes posted as bullets under each discussion point, but t
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
+### Sync 2025-10-14 (15:00 UTC)
+
+* Alignment on the P0 requirements with @PingXie
+* Draft review date - 2025-10-21
+
 ### Sync 2025-10-07 (15:00 UTC)
 * Harkrishn to continue updating the high-level workflows in the wiki.
 * Reviewers (volunteers any?) to look at the requirements for the high-level design.
