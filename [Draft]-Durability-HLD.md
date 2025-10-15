@@ -85,6 +85,49 @@ Command Execution
 
 ### Lifecycle of membership changes
 
+#### Bootstrap
+
+![3 node bootstrap](https://github.com/user-attachments/assets/8d2a20df-bb81-42a8-b10c-e6fc937f1d51)
+```
+@startuml
+participant "NodeA" as A
+participant "NodeB" as B
+participant "NodeC" as C
+database "NodeA Log" as AL
+database "NodeB Log" as BL
+database "NodeC Log" as CL
+
+note over A,C: All nodes start as followers
+A -> A: Start as Follower (term=0)
+B -> B: Start as Follower (term=0)
+C -> C: Start as Follower (term=0)
+
+note over A: Election Timeout
+A -> A: Election timeout
+A -> A: Become Candidate (term=1)\nVote for self
+
+note over A: Request Votes
+A -> B: RequestVote(term=1)
+B --> A: VoteGranted
+A -> C: RequestVote(term=1)
+C --> A: VoteGranted
+
+
+A -> A: Become Leader
+
+note over A,C
+Leader = NodeA
+Followers = NodeB, NodeC
+end note
+
+A -> A: Now acts as Primary (P)
+B -> B: Now acts as Replica 1 (R1)
+C -> C: Now acts as Replica 2 (R2)
+
+@enduml
+```
+
+
 #### Node addition
 
 ####  Primary removal
