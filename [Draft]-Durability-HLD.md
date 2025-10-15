@@ -97,6 +97,10 @@ Command Execution
 
 * * *
 
+### Leader liveness
+![Lifecycle of heartbeat](https://github.com/user-attachments/assets/0a9af0de-10b7-4947-b0e1-1b6d57a0e1f9)
+
+
 ### Lifecycle of a write command 
 
 ![Lifecycle of a write command](https://github.com/user-attachments/assets/f163e15e-9d5d-4b01-b24c-1b45a50c2dc4)
