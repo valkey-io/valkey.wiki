@@ -87,9 +87,18 @@ Command Execution
 
 #### Bootstrap
 
-New nodes establish connection between each other via the `shard-nodes` config.
-
 ![Bootstrap](https://github.com/user-attachments/assets/8d2a20df-bb81-42a8-b10c-e6fc937f1d51)
+
+##### Points to consider:
+
+> How to discover peer nodes?
+
+New nodes establish connection between each other via the `shard-nodes` config which is a list of ip:port address.
+
+> When to start the initialization phase?
+
+When the node is connected to majority of the nodes.
+
 
 <details>
 
@@ -103,6 +112,20 @@ participant "NodeC" as C
 database "NodeA Log" as AL
 database "NodeB Log" as BL
 database "NodeC Log" as CL
+
+note over A,C: All nodes load shard-nodes from config
+A -> A: shard-nodes = {A,B,C}
+B -> B: shard-nodes = {A,B,C}
+C -> C: shard-nodes = {A,B,C}
+
+A -> B: Connect
+B --> A: ACK
+A -> C: Connect
+C --> A: ACK
+B -> C: Connect
+C --> B: ACK
+
+note over A,C: All nodes know each other
 
 note over A,C: All nodes start as followers
 A -> A: Start as Follower (term=0)
