@@ -100,6 +100,28 @@ Command Execution
 ### Leader liveness
 ![Lifecycle of heartbeat](https://github.com/user-attachments/assets/0a9af0de-10b7-4947-b0e1-1b6d57a0e1f9)
 
+```
+@startuml
+actor Client
+participant "Primary" as P
+participant "Replica 1" as R1
+participant "Replica 2" as R2
+database "Primary Log" as PL
+database "Replica 1 Log" as R1L
+database "Replica 2 Log" as R2L
+
+autonumber
+note over P: No new writes from client
+
+loop Heartbeat interval (e.g. 150–300 ms)
+  P -> R1: Heartbeat (empty AppendEntries)
+  P -> R2: Heartbeat (empty AppendEntries)
+  R1 -> P: Heartbeat ACK
+  R2 -> P: Heartbeat ACK
+  note over R1, R2: Followers reset election timeout
+end
+@enduml
+```
 
 ### Lifecycle of a write command 
 
