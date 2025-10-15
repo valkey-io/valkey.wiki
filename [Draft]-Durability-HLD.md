@@ -87,7 +87,12 @@ Command Execution
 
 #### Bootstrap
 
-![3 node bootstrap](https://github.com/user-attachments/assets/8d2a20df-bb81-42a8-b10c-e6fc937f1d51)
+![Bootstrap](https://github.com/user-attachments/assets/8d2a20df-bb81-42a8-b10c-e6fc937f1d51)
+
+<details>
+
+<summary>UML code for bootstrap</summary>
+
 ```
 @startuml
 participant "NodeA" as A
@@ -127,6 +132,8 @@ C -> C: Now acts as Replica 2 (R2)
 @enduml
 ```
 
+</details>
+
 
 #### Node addition
 
@@ -142,6 +149,10 @@ C -> C: Now acts as Replica 2 (R2)
 
 ### Leader liveness
 ![Lifecycle of heartbeat](https://github.com/user-attachments/assets/0a9af0de-10b7-4947-b0e1-1b6d57a0e1f9)
+
+<details>
+
+<summary>UML code for heartbeat</summary>
 
 ```
 @startuml
@@ -166,10 +177,15 @@ end
 @enduml
 ```
 
+</details>
+
 ### Lifecycle of a write command 
 
 ![Lifecycle of a write command](https://github.com/user-attachments/assets/f163e15e-9d5d-4b01-b24c-1b45a50c2dc4)
 
+<details>
+
+<summary>UML code for lifecycle of a write command</summary>
 
 ```
 @startuml
@@ -205,9 +221,15 @@ note over P, R2: All have the same view for key K
 @enduml
 ```
 
+</details>
+
 ### Lifecycle of a read command 
 
 <img width="643" height="566" alt="image" src="https://github.com/user-attachments/assets/2d1f4344-791c-440f-9426-fa08f96d0997" />
+
+<details>
+
+<summary>UML code for lifecycle of a read command</summary>
 
 ```
 @startuml
@@ -231,6 +253,7 @@ else Not Blocked
 end
 @enduml
 ```
+</details>
 
 ### Write outage
 
@@ -238,6 +261,9 @@ Write failure in a shard can be observed when quorum isn’t possible to reach f
 
 ![Write Outage](https://github.com/user-attachments/assets/58c032f1-36e0-4552-9d51-388a85b3ca45)
 
+<details>
+
+<summary>UML code for write outage scenario</summary>
 
 ```
 @startuml
@@ -270,6 +296,8 @@ P -> P: Key K is blocked
 note over P: Operator involvement required for failover/recover
 @enduml
 ```
+
+</details>
 
 ### Cluster
 
