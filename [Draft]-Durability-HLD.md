@@ -87,6 +87,8 @@ Command Execution
 
 #### Bootstrap
 
+New nodes establish connection between each other via the `shard-nodes` config.
+
 ![Bootstrap](https://github.com/user-attachments/assets/8d2a20df-bb81-42a8-b10c-e6fc937f1d51)
 
 <details>
@@ -315,14 +317,17 @@ The **clusterbus** can still be repurposed for topology gossip across shards. Th
 
 Asynchronous replication system will co-exist with the synchronous replication system to allow users to use Valkey with high availability but not high durable system. 
 
-LUA Scripts
+### LUA Scripts
 
 To be filled
 
-ACL
+### ACL
 
 No impact on ACL
 
+### Additional Configs
+
+* Name: `shard-nodes` Value: Multiple ip address and port (comma separated)
 
 
 ## Appendix
