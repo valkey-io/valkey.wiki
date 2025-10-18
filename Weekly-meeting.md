@@ -24,6 +24,11 @@ Core team syncs happen every Monday at 15:00 UTC. Given the geographic distribut
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
+### Core team sync 2025-10-20 (14:00 UTC)
+1. Adding merge queue to unstable branch
+   - This would be helpful to catch test failures that happen in daily tests
+   - https://github.com/valkey-io/valkey/issues/2086
+
 ### Core team sync 2025-10-13 (14:00 UTC)
 
 1. House Keeping items
