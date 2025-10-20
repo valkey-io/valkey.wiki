@@ -28,6 +28,7 @@ If you are an active contributor and on the invite, you can add items here to be
 1. Adding merge queue to unstable branch
    - This would be helpful to catch test failures that happen in daily tests
    - https://github.com/valkey-io/valkey/issues/2086
+   - We'll try it, if it works well we can keep it. Otherwise we'll revert it.
 
 
 ## Past meetings
