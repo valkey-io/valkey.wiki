@@ -29,6 +29,9 @@ If you are an active contributor and on the invite, you can add items here to be
    - This would be helpful to catch test failures that happen in daily tests
    - https://github.com/valkey-io/valkey/issues/2086
 
+
+## Past meetings
+
 ### Core team sync 2025-10-13 (14:00 UTC)
 
 1. House Keeping items
@@ -44,8 +47,6 @@ If you are an active contributor and on the invite, you can add items here to be
    - Review high level design and highlight and potential concerns
 1. Enable dual channel replication - https://github.com/valkey-io/valkey/issues/2083
    - We punting this to 10.0
-
-## Past meetings
 
 ### Core team sync 2025-10-06 (14:00 UTC)
 
