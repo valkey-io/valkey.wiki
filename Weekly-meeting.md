@@ -24,14 +24,18 @@ Core team syncs happen every Monday at 15:00 UTC. Given the geographic distribut
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
+### Core team sync 2025-10-26 (14:00 UTC)
+
+1. Make commandlog-request-larger-than and commandlog-reply-larger-than become memory config https://github.com/valkey-io/valkey/pull/2648
+
+## Past meetings
+
 ### Core team sync 2025-10-20 (14:00 UTC)
+
 1. Adding merge queue to unstable branch
    - This would be helpful to catch test failures that happen in daily tests
    - https://github.com/valkey-io/valkey/issues/2086
    - We'll try it, if it works well we can keep it. Otherwise we'll revert it.
-
-
-## Past meetings
 
 ### Core team sync 2025-10-13 (14:00 UTC)
 
