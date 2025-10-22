@@ -232,6 +232,8 @@ end note
 @enduml
 ```
 
+</details>
+
 ####  Primary removal
 
 #### Replica removal
