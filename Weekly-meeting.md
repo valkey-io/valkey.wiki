@@ -30,11 +30,20 @@ If you are an active contributor and on the invite, you can add items here to be
 
 ## Past meetings
 
-### Core team sync 2025-10-26 (14:00 UTC)
+### Core team sync 2025-10-27 (14:00 UTC)
 
-1. https://github.com/valkey-io/valkey/pull/2472 - can we have major decision?
-2. Make commandlog-request-larger-than and commandlog-reply-larger-than become memory config https://github.com/valkey-io/valkey/pull/2648
-3. Add ValkeyModule_ACLCheckCommandPermissionsForCurrentUser API  https://github.com/valkey-io/valkey/pull/2690
+1. Adding support for shared memory - https://github.com/valkey-io/valkey/pull/2472
+    1. (Major decision) Review the API - Approved
+    1. Concerns about code intrusiveness - Have @JimB123 given a second review of the code.
+1. Make commandlog-request-larger-than and commandlog-reply-larger-than become memory config https://github.com/valkey-io/valkey/pull/2648
+    1. (Major decision) Allow Memory configs to support negative values, this was previously not used. - Approved
+1. Add ValkeyModule_ACLCheckCommandPermissionsForCurrentUser API  https://github.com/valkey-io/valkey/pull/2690
+    1. (Major decision) Add new APIs - Decision was to switch to a draft, as this was not needed.
+1. Review database level ACLs - https://github.com/valkey-io/valkey/pull/2309
+    1. (Major decision) Decide on the new syntax `db=1,2,3` vs `db+=123` etc
+        1. No concrete decision about the syntax, we provide some guidance for continuing investigation. @hpatro will follow up.
+1. Initial discussion about various full sync replication improvement.
+    1. Initial discussion, will progress further next week.
 
 ### Core team sync 2025-10-20 (14:00 UTC)
 
