@@ -24,14 +24,17 @@ Core team syncs happen every Monday at 15:00 UTC. Given the geographic distribut
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
+### Core team sync 2025-11-02 (15:00 UTC)
+
+1. Discuss the various open-replication improvements - https://github.com/valkey-io/valkey/issues/2767, https://github.com/valkey-io/valkey/pull/2470 (Was an intern, maybe we takeover the PR), TBD Forkless improvement.
+
+## Past meetings
+
 ### Core team sync 2025-10-26 (14:00 UTC)
 
 1. https://github.com/valkey-io/valkey/pull/2472 - can we have major decision?
 2. Make commandlog-request-larger-than and commandlog-reply-larger-than become memory config https://github.com/valkey-io/valkey/pull/2648
 3. Add ValkeyModule_ACLCheckCommandPermissionsForCurrentUser API  https://github.com/valkey-io/valkey/pull/2690
-
-
-## Past meetings
 
 ### Core team sync 2025-10-20 (14:00 UTC)
 
