@@ -28,6 +28,7 @@ If you are an active contributor and on the invite, you can add items here to be
 
 1. Make commandlog-request-larger-than and commandlog-reply-larger-than become memory config https://github.com/valkey-io/valkey/pull/2648
 2. Add ValkeyModule_ACLCheckCommandPermissionsForCurrentUser API  https://github.com/valkey-io/valkey/pull/2690
+3. https://github.com/valkey-io/valkey/pull/2472 - can we have major decision?
 
 ## Past meetings
 
