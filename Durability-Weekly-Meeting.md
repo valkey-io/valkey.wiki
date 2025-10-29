@@ -17,6 +17,16 @@ Meeting notes are sometimes posted as bullets under each discussion point, but t
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
+### Sync 2025-10-30 (15:00 UTC)
+
+* Discuss WBL vs WAL. Yair (Google) will present his perspective on WAL/WBL.
+* Jules (AWS) will share insights into Amazon’s challenges with WAL implementation.
+* Looking for early feedback on https://github.com/valkey-io/valkey-rfc/pull/33/
+
+### Sync 2025-10-21 (15:00 UTC)
+
+* Chit chat
+
 ### Sync 2025-10-14 (15:00 UTC)
 
 * Alignment on the P0 requirements with @PingXie
