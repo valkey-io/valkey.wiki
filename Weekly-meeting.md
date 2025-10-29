@@ -23,6 +23,7 @@ If you are an active contributor and on the invite, you can add items here to be
 
 1. Discuss the various open-replication improvements - https://github.com/valkey-io/valkey/issues/2767, https://github.com/valkey-io/valkey/pull/2470 (Was an intern, maybe we takeover the PR), TBD Forkless improvement.
 2. Related to https://github.com/valkey-io/valkey/pull/2470 - probably need information about base.rdb load improvements, BGREWRITEAOF, server start/stop with AOF.
+   - Related? [\[Feat\] add replid for base aof file with preamble #2366](https://github.com/valkey-io/valkey/pull/2366)
 
 ## Past meetings
 
