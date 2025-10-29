@@ -1,1 +1,0 @@
-Moved to https://github.com/hpatro/valkey-durability-spec/blob/main/README.md
