@@ -22,9 +22,14 @@ If you are an active contributor and on the invite, you can add items here to be
 ### Core team sync 2025-11-03 (16:00 UTC)
 
 1. Discuss the various open-replication improvements - https://github.com/valkey-io/valkey/issues/2767, https://github.com/valkey-io/valkey/pull/2470 (Was an intern, maybe we takeover the PR), TBD Forkless improvement.
+   - https://github.com/valkey-io/valkey/issues/2767#issuecomment-3481411381 - Got consensus about the benefit of the feature, still need to implement it.
 2. Related to https://github.com/valkey-io/valkey/pull/2470 - probably need information about base.rdb load improvements, BGREWRITEAOF, server start/stop with AOF.
    - Related? [\[Feat\] add replid for base aof file with preamble #2366](https://github.com/valkey-io/valkey/pull/2366)
+   - We need to start reviewing the multi-threaded BGSave PR, we are starting to review it. We will tell @Nicky-2000 that we will commit to reviewing it.
 3. Valkey UI official support - https://github.com/valkey-io/valkey-rfc/pull/31
+   - Looks OK. We will cleanup and merge the RFC and then once the code is in "mini-GA" state we will merge it.
+4. Valkey 9.0.1
+   - Release in next weeks.
 
 ## Past meetings
 
