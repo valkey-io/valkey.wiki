@@ -19,6 +19,12 @@ Meeting notes are sometimes posted as bullets under each discussion point, but t
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
+### Core team sync 2025-11-10 (16:00 UTC)
+
+1. Topics?
+
+## Past meetings
+
 ### Core team sync 2025-11-03 (16:00 UTC)
 
 1. Discuss the various open-replication improvements - https://github.com/valkey-io/valkey/issues/2767, https://github.com/valkey-io/valkey/pull/2470 (Was an intern, maybe we takeover the PR), TBD Forkless improvement.
@@ -30,8 +36,6 @@ If you are an active contributor and on the invite, you can add items here to be
    - Looks OK. We will cleanup and merge the RFC and then once the code is in "mini-GA" state we will merge it.
 4. Valkey 9.0.1
    - Release in next weeks.
-
-## Past meetings
 
 ### Core team sync 2025-10-27 (14:00 UTC)
 
