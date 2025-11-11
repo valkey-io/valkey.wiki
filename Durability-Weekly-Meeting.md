@@ -20,6 +20,7 @@ If you are an active contributor and on the invite, you can add items here to be
 ### Sync 2025-11-04 (16:00 UTC)
 
 * Jules (AWS) will share insights into Amazon’s challenges with WAL implementation.
+* Finalized to progress with WBL and tracking dirty keys.
 * Looking for early feedback on https://github.com/valkey-io/valkey-rfc/pull/33/
 
 ### Sync 2025-10-30 (15:00 UTC)
