@@ -17,6 +17,11 @@ Meeting notes are sometimes posted as bullets under each discussion point, but t
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
+### Sync 2025-11-11 (16:00 UTC)
+
+* Provide prototype/API for others to provide feedback and integrate into other system.
+* Sketch out cluster-enabled and 2 node in a shard setup (witness) approach for durability.
+
 ### Sync 2025-11-04 (16:00 UTC)
 
 * Jules (AWS) will share insights into Amazon’s challenges with WAL implementation.
