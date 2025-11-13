@@ -19,11 +19,18 @@ Meeting notes are sometimes posted as bullets under each discussion point, but t
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
+### Core team sync 2025-11-17 (16:00 UTC)
+
+1. Implement bigkey real time scan feature - https://github.com/valkey-io/valkey/pull/2819
+    1. Built-in function in Valkey core OR
+    2. Implement is as a seperated module?
+   Extend: same design as calculation memory per key?  
+
+## Past meetings
+
 ### Core team sync 2025-11-10 (16:00 UTC)
 
 1. Topics?
-
-## Past meetings
 
 ### Core team sync 2025-11-03 (16:00 UTC)
 
