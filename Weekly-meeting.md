@@ -23,7 +23,7 @@ If you are an active contributor and on the invite, you can add items here to be
 
 1. Implement bigkey real time scan feature - https://github.com/valkey-io/valkey/pull/2819
     1. Built-in function in Valkey core OR
-    2. Implement is as a seperated module?
+    2. Implement it as a seperated module?
    Extend: same design as calculation memory per key?  
 
 ## Past meetings
