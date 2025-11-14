@@ -27,6 +27,7 @@ If you are an active contributor and on the invite, you can add items here to be
    Extend: same design as calculation memory per key? 
 2. Save cluster file in bio to avoid the stuck io latency  https://github.com/valkey-io/valkey/pull/2555
     -- any concern for this?  
+3. To demo the initial GLIDE documentation site, discuss its structure, and gather feedback before the public preview.
 
 ## Past meetings
 
