@@ -24,7 +24,9 @@ If you are an active contributor and on the invite, you can add items here to be
 1. Implement bigkey real time scan feature - https://github.com/valkey-io/valkey/pull/2819
     1. Built-in function in Valkey core OR
     2. Implement it as a seperated module?
-   Extend: same design as calculation memory per key?  
+   Extend: same design as calculation memory per key? 
+2. Save cluster file in bio to avoid the stuck io latency  https://github.com/valkey-io/valkey/pull/2555
+    -- any concern for this?  
 
 ## Past meetings
 
