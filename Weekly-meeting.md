@@ -19,18 +19,22 @@ Meeting notes are sometimes posted as bullets under each discussion point, but t
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
-### Core team sync 2025-11-17 (16:00 UTC)
+### Core team sync 2025-11-24 (16:00 UTC)
 
-1. Database level access control https://github.com/valkey-io/valkey/pull/2309
 1. Implement bigkey real time scan feature - https://github.com/valkey-io/valkey/pull/2819
     1. Built-in function in Valkey core OR
     2. Implement it as a seperated module?
-   Extend: same design as calculation memory per key? 
+   Extend: same design as calculation memory per key? https://github.com/valkey-io/valkey/issues/2850
+1. Adds HGETDEL Support to Valkey  https://github.com/valkey-io/valkey/pull/2851 
 1. Save cluster file in bio to avoid the stuck io latency  https://github.com/valkey-io/valkey/pull/2555
     -- any concern for this?  
 1. To demo the initial GLIDE documentation site, discuss its structure, and gather feedback before the public preview.
 
 ## Past meetings
+
+### Core team sync 2025-11-17 (16:00 UTC)
+
+1. Database level access control https://github.com/valkey-io/valkey/pull/2309
 
 ### Core team sync 2025-11-10 (16:00 UTC)
 
