@@ -31,10 +31,12 @@ If you are an active contributor and on the invite, you can add items here to be
     1. Built-in function in Valkey core OR
     2. Implement it as a seperated module?
    Extend: same design as calculation memory per key? https://github.com/valkey-io/valkey/issues/2850
-1. Adds HGETDEL Support to Valkey  https://github.com/valkey-io/valkey/pull/2851 
-1. Save cluster file in bio to avoid the stuck io latency  https://github.com/valkey-io/valkey/pull/2555
-    -- any concern for this?  
-1. To demo the initial GLIDE documentation site, discuss its structure, and gather feedback before the public preview.
+    - Discussion: https://github.com/valkey-io/valkey/pull/2819#issuecomment-3571702092
+2. Adds HGETDEL Support to Valkey  https://github.com/valkey-io/valkey/pull/2851
+    - https://github.com/valkey-io/valkey/pull/2851#issuecomment-3571784289
+3. Save cluster file in bio to avoid the stuck io latency  https://github.com/valkey-io/valkey/pull/2555
+    - https://github.com/valkey-io/valkey/pull/2555#issuecomment-3571806729  
+4. To demo the initial GLIDE documentation site, discuss its structure, and gather feedback before the public preview.
 
 
 ### Core team sync 2025-11-17 (16:00 UTC)
