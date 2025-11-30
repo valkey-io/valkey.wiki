@@ -17,7 +17,13 @@ Meeting notes are sometimes posted as bullets under each discussion point, but t
 
 ## Next agenda
 
-If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
+If you are an active contributor and on the invite, you can add items here to be discussed in the next invite.
+
+### Core team sync 2025-12-01 (16:00 UTC)
+
+1. More ACL changes in 9.1? https://github.com/valkey-io/valkey/issues/370
+
+## Past meetings
 
 ### Core team sync 2025-11-24 (16:00 UTC)
 
@@ -30,7 +36,6 @@ If you are an active contributor and on the invite, you can add items here to be
     -- any concern for this?  
 1. To demo the initial GLIDE documentation site, discuss its structure, and gather feedback before the public preview.
 
-## Past meetings
 
 ### Core team sync 2025-11-17 (16:00 UTC)
 
