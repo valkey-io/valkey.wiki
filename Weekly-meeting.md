@@ -19,11 +19,15 @@ Meeting notes are sometimes posted as bullets under each discussion point, but t
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite.
 
+### Core team sync 2025-12-08 (16:00 UTC)
+...
+
+## Past meetings
+
 ### Core team sync 2025-12-01 (16:00 UTC)
 
 1. More ACL changes in 9.1? https://github.com/valkey-io/valkey/issues/370
-
-## Past meetings
+    - https://github.com/valkey-io/valkey/issues/370#issuecomment-3597690480
 
 ### Core team sync 2025-11-24 (16:00 UTC)
 
