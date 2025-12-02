@@ -17,6 +17,10 @@ Meeting notes are sometimes posted as bullets under each discussion point, but t
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite. 
 
+### Sync 2025-12-02 (16:00 UTC)
+
+* Batching and rudimentary RAFT logic - https://github.com/hpatro/valkey/commits/durability/
+
 ### Sync 2025-11-25 (16:00 UTC)
 
 * Jules presented the key blocking PR - https://github.com/valkey-io/valkey/pull/2865 (Looking for feedback)
