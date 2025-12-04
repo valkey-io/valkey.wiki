@@ -25,7 +25,7 @@ Start by coping this checklist into a new issue with the title of the release yo
    * Tag the version on the main branch. Example:
      ```
      git tag -m "Documentation for Valkey 8.0.2" 8.0.2
-     git push --tags
+     git push origin 8.0.2
      ```
    * Note: Our docs are not versioned, but we tag it anyway whenever we release a new version to get reproducible builds. This was requested by the Fedora packagers.
 9. [ ] **Major/Minor Only** Additional doc repo updates:
