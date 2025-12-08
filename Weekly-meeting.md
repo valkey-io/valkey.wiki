@@ -21,12 +21,7 @@ If you are an active contributor and on the invite, you can add items here to be
 
 ### Core team sync 2025-12-08 (16:00 UTC)
 
-1. Partial resync after loading AOF
-   * Original implementation in PR [#2366](https://github.com/valkey-io/valkey/pull/2366) (in unstable but not yet released) calculates replication offset by counting bytes in the AOF file, but it's wrong because some commands are not included in AOF (e.g. REPLCONF)
-   * How to fix it? Can we require all replicated commands to also be added to the AOF file to make sure the preamble offset + AOF offset can be used to compute the correct replication offset?
-   * In the module API, modules can propagate commands to replication stream and AOF independently. Do we need to keep supporting this?
-   * Draft PR to fix it: [#2905](https://github.com/valkey-io/valkey/pull/2905)
-   * Alternative: just revert #2366(?)
+1. Partial resync after loading AOF, offset not correct [#2904](https://github.com/valkey-io/valkey/issues/2904#issuecomment-3625862535)
 
 ## Past meetings
 
