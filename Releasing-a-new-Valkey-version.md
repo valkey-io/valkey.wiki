@@ -14,8 +14,13 @@ Start by coping this checklist into a new issue with the title of the release yo
 - [ ] 5. Once the new version is released, this should trigger the automation workflow on the [valkey-release-automation](https://github.com/valkey-io/valkey-release-automation) repository. The automation workflow will update the [valkey-hashes](https://github.com/valkey-io/valkey-hashes) with the new release. It will also open the PRs for the [valkey-container](https://github.com/valkey-io/valkey-container) repository and also on [valkey-io.github.io](https://github.com/valkey-io/valkey-io.github.io) 
 - [ ] 6. Review and merge the PR created by the automation on [valkey-container](https://github.com/valkey-io/valkey-container) to update with the new version docker images.
 - [ ] 7. Review and merge the PR created by the automation on [valkey-io.github.io](https://github.com/valkey-io/valkey-io.github.io) to update website with the new version downloads page.
-- [ ] 8. The valkey-doc repository:
-   * **Major/Minor Only** Update the version info in the top of the Makefile. Example:
+- [ ] 8. **Major/Minor Only** Additional doc repo updates:
+   1. Run the ruby script to extract module API docs (extracted from comments in src/module.c)
+   ```   
+   ./utils/generate-module-api-doc.rb > $DOC_REPO/topics/modules-api-ref.md
+   ```
+   2. Update the *List of supported versions* in the doc repo on [topics/releases.md](https://github.com/valkey-io/valkey-- [ ] 8. The valkey-doc repository:
+   3. Update the version info in the top of the Makefile. Example:
      ```
      # Version info
      VERSION ?= 9.1.0
@@ -26,20 +31,15 @@ Start by coping this checklist into a new issue with the title of the release yo
      git tag -m "Documentation for Valkey 9.1.0" 9.1.0
      git push origin 9.1.0
      ```
-   * **Patch Only**: Patch versions normally don't include any doc changes. Just add a tag pointing to the same commit as the previous tag, e.g.
+- [ ] 9. **Patch Only** Doc repo tag:
+     Patch versions normally don't include any doc changes. Just add a tag pointing to the same commit as the previous tag, e.g.
      ```
      git tag 8.1.5 8.1.4
      git push origin 8.1.5
      ```
      Note: Our docs are not versioned, but we tag it anyway whenever we release a new version to get reproducible builds. This was requested by the Fedora packagers.
-
-9. [ ] **Major/Minor Only** Additional doc repo updates:
-   1. Run the ruby script to extract module API docs (extracted from comments in src/module.c)
-   ```   
-   ./utils/generate-module-api-doc.rb > $DOC_REPO/topics/modules-api-ref.md
-   ```
-   2. Update the *List of supported versions* in the doc repo on [topics/releases.md](https://github.com/valkey-io/valkey-doc/blob/main/topics/releases.md#list-of-supported-versions)
-10. [ ] **Patch only** Move the released PRs from *To be backported* to *Done* in the project board.
-11. [ ] **RC2 only** Adjust project board workflow. If there is a rule to automatically move merged PRs to *Done*, change it so a merged PR is moved to *To be backported* instead. Create the *To be backported* column if needed.
+doc/blob/main/topics/releases.md#list-of-supported-versions)
+- [ ] 10. **Patch only** Move the released PRs from *To be backported* to *Done* in the project board.
+- [ ] 11. **RC2 only** Adjust project board workflow. If there is a rule to automatically move merged PRs to *Done*, change it so a merged PR is moved to *To be backported* instead. Create the *To be backported* column if needed.
 
 (This checklist was sourced from the Valkey Wiki: https://github.com/valkey-io/valkey/wiki/Releasing-a-new-Valkey-version)
