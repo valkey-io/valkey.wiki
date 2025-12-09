@@ -15,19 +15,24 @@ Start by coping this checklist into a new issue with the title of the release yo
 - [ ] 6. Review and merge the PR created by the automation on [valkey-container](https://github.com/valkey-io/valkey-container) to update with the new version docker images.
 - [ ] 7. Review and merge the PR created by the automation on [valkey-io.github.io](https://github.com/valkey-io/valkey-io.github.io) to update website with the new version downloads page.
 - [ ] 8. The valkey-doc repository:
-   * If the version we're releasing is the latest version (i.e. not a patch release of an older version nor a release candidate), update the version info in the top of the Makefile. Example:
+   * **Major/Minor Only** Update the version info in the top of the Makefile. Example:
      ```
      # Version info
-     VERSION ?= 8.0.2
-     DATE ?= 2025-01-08
+     VERSION ?= 9.1.0
+     DATE ?= 2026-03-27
      ```
-     This version info is used in the headers and footers of man pages by default, but can be overridden. Make the change as a PR to the doc repo and merge it.
-   * Tag the version on the main branch. Example:
+     This version info is used in the headers and footers of man pages by default, but can be overridden. Make the change as a PR to the doc repo and merge it. Then, tag the version on the main branch. Example:
      ```
-     git tag -m "Documentation for Valkey 8.0.2" 8.0.2
-     git push origin 8.0.2
+     git tag -m "Documentation for Valkey 9.1.0" 9.1.0
+     git push origin 9.1.0
      ```
-   * Note: Our docs are not versioned, but we tag it anyway whenever we release a new version to get reproducible builds. This was requested by the Fedora packagers.
+   * **Patch Only**: Patch versions normally don't include any doc changes. Just add a tag pointing to the same commit as the previous tag, e.g.
+     ```
+     git tag 8.1.5 8.1.4
+     git push origin 8.1.5
+     ```
+     Note: Our docs are not versioned, but we tag it anyway whenever we release a new version to get reproducible builds. This was requested by the Fedora packagers.
+
 9. [ ] **Major/Minor Only** Additional doc repo updates:
    1. Run the ruby script to extract module API docs (extracted from comments in src/module.c)
    ```   
