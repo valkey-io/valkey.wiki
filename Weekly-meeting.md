@@ -23,7 +23,7 @@ If you are an active contributor and on the invite, you can add items here to be
 
 1. Discuss names for INFO fields that track Main/IO Threads CPU utilization metrics
     1. io-threads: https://github.com/valkey-io/valkey/pull/2463
-    2. main thread: WIP
+    2. main thread: (WIP) https://github.com/valkey-io/valkey/pull/2931
 2. Database level access control open questions
     1. https://github.com/valkey-io/valkey/pull/2309#issuecomment-3649287683
 
