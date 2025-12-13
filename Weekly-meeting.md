@@ -19,11 +19,19 @@ Meeting notes are sometimes posted as bullets under each discussion point, but t
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite.
 
+### Core team sync 2025-12-15 (16:00 UTC)
+
+1. Discuss names for INFO fields that track Main/IO Threads CPU utilization metrics
+    - io-threads: https://github.com/valkey-io/valkey/pull/2463
+    - main thread: WIP
+2. ...
+
+## Past meetings
+
 ### Core team sync 2025-12-08 (16:00 UTC)
 
 1. Partial resync after loading AOF, offset not correct [#2904](https://github.com/valkey-io/valkey/issues/2904#issuecomment-3625862535)
-
-## Past meetings
+    - Reverted for now: https://github.com/valkey-io/valkey/pull/2925
 
 ### Core team sync 2025-12-01 (16:00 UTC)
 
