@@ -22,9 +22,10 @@ If you are an active contributor and on the invite, you can add items here to be
 ### Core team sync 2025-12-15 (16:00 UTC)
 
 1. Discuss names for INFO fields that track Main/IO Threads CPU utilization metrics
-    - io-threads: https://github.com/valkey-io/valkey/pull/2463
-    - main thread: WIP
-2. ...
+    1. io-threads: https://github.com/valkey-io/valkey/pull/2463
+    2. main thread: WIP
+2. Database level access control open questions
+    1. https://github.com/valkey-io/valkey/pull/2309#issuecomment-3649287683
 
 ## Past meetings
 
