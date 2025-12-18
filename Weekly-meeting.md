@@ -26,8 +26,6 @@ If you are an active contributor and on the invite, you can add items here to be
     2. PR for io-threads: https://github.com/valkey-io/valkey/pull/2463
     3. PR for main thread: (WIP) https://github.com/valkey-io/valkey/pull/2931
 1. General INFO discussion - how/if should we commit to INFO latency in minor/major versions? Should we revert (https://github.com/valkey-io/valkey/pull/2876)? Should we route different way to provide Valkey observability? 
-2. Database level access control open questions
-    1. https://github.com/valkey-io/valkey/pull/2309#issuecomment-3649287683
 
 ## Past meetings
 
