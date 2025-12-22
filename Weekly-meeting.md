@@ -19,6 +19,8 @@ Meeting notes are sometimes posted as bullets under each discussion point, but t
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite.
 
+### Core team sync 2025-12-22 (16:00 UTC)
+
 ### Core team sync 2025-12-15 (16:00 UTC)
 
 1. Discuss names for INFO fields that track Main/IO Threads CPU utilization metrics
