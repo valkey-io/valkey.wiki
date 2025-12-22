@@ -31,6 +31,24 @@ If you are an active contributor and on the invite, you can add items here to be
 
 ## Past meetings
 
+### Core team sync 2025-12-15 (16:00 UTC)
+
+We only had [@Viktor Söderqvist (Ericsson)](https://valkey-oss-developer.slack.com/team/U01LDPTRHRB) joining as a TSC representative, but we decided to join still in order to avoid embarrassment (some community folks already started to join)
+1. We discussed the need to discuss INFO new statistics (engine and io-threads CPU%, module ability to define info sections, cluster statistics - should we revert?).
+2. We also re-surface the need to have a clear strategy about having our INFO command serving as the main observability tool instead of a debugging tool.
+3. @ranshid provided a heads-up that I am working to introduce a better health dashboard for the project that will help us:
+        
+a. have better understanding on how we manage the work load
+
+b. prioritize reviews and issues
+
+c. prioritize allocating more committers/reviewers to the project
+
+d. have something nice to look at and talk about :slightly_smiling_face:
+
+I did a small [PoC](https://ranshid.github.io/valkey-dashboard/) but I am also evaluating other alternatives like: [org-metrics](https://github.com/github-community-projects/org-metrics-dashboard) and [analytics](https://github.com/marketplace/actions/pull-request-analytics)
+4. Jim (AWS) shared a "battle-story" regarding a late bug in LFU/LRU caused by the fact that include order led to different size of off_t (edited)
+
 ### Core team sync 2025-12-08 (16:00 UTC)
 
 1. Partial resync after loading AOF, offset not correct [#2904](https://github.com/valkey-io/valkey/issues/2904#issuecomment-3625862535)
