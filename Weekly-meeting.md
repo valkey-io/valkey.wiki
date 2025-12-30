@@ -24,19 +24,15 @@ https://github.com/valkey-io/valkey/issues/68
 
 https://github.com/valkey-io/valkey/pull/2972
 
-https://github.com/valkey-io/valkey/issues/2977
+https://github.com/valkey-io/valkey/issues/2977 
+
+## Past meetings
 
 ### Core team sync 2025-12-22 (16:00 UTC)
 
-### Core team sync 2025-12-15 (16:00 UTC)
-
-1. Discuss names for INFO fields that track Main/IO Threads CPU utilization metrics
-    1. Issue: https://github.com/valkey-io/valkey/issues/2065
-    2. PR for io-threads: https://github.com/valkey-io/valkey/pull/2463
-    3. PR for main thread: (WIP) https://github.com/valkey-io/valkey/pull/2931
-1. General INFO discussion - how/if should we commit to INFO latency in minor/major versions? Should we revert (https://github.com/valkey-io/valkey/pull/2876)? Should we route different way to provide Valkey observability? 
-
-## Past meetings
+1. Observability, INFO
+   - The need to add more observability was discussed, for example through Prometheus, OpenTelemetry
+   - INFO performance needs to be benchmarked https://github.com/valkey-io/valkey/issues/2967
 
 ### Core team sync 2025-12-15 (16:00 UTC)
 
@@ -44,16 +40,17 @@ We only had [@Viktor Söderqvist (Ericsson)](https://valkey-oss-developer.slack.
 1. We discussed the need to discuss INFO new statistics (engine and io-threads CPU%, module ability to define info sections, cluster statistics - should we revert?).
 2. We also re-surface the need to have a clear strategy about having our INFO command serving as the main observability tool instead of a debugging tool.
 3. @ranshid provided a heads-up that I am working to introduce a better health dashboard for the project that will help us:
-        
-a. have better understanding on how we manage the work load
 
-b. prioritize reviews and issues
+   a. have better understanding on how we manage the work load
 
-c. prioritize allocating more committers/reviewers to the project
+   b. prioritize reviews and issues
 
-d. have something nice to look at and talk about :slightly_smiling_face:
+   c. prioritize allocating more committers/reviewers to the project
+
+   d. have something nice to look at and talk about :slightly_smiling_face:
 
 I did a small [PoC](https://ranshid.github.io/valkey-dashboard/) but I am also evaluating other alternatives like: [org-metrics](https://github.com/github-community-projects/org-metrics-dashboard) and [analytics](https://github.com/marketplace/actions/pull-request-analytics)
+
 4. Jim (AWS) shared a "battle-story" regarding a late bug in LFU/LRU caused by the fact that include order led to different size of off_t (edited)
 
 ### Core team sync 2025-12-08 (16:00 UTC)
