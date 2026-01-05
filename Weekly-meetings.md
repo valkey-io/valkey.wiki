@@ -18,13 +18,16 @@ Meeting notes are sometimes posted as bullets under each discussion point, but t
 ## Next agenda
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite.
+
 ### Core team sync 2025-01-05 (16:00 UTC)
 1. Lets re-discuss strategy regarding empty sets
     1. https://github.com/valkey-io/valkey/issues/68
     2. https://github.com/valkey-io/valkey/pull/2972
     3. https://github.com/valkey-io/valkey/issues/2977
+    4. (I assume this was not discussed because no relevant comments in issues/PRs, if not - please delete it)
+1. @JimB123 wants to discuss using gtest again https://github.com/valkey-io/valkey/pull/2956
 
-(I assume this was not discussed because no relevant comments in issues/PRs, if not - please delete it)
+
 
 ## Past meetings
 
