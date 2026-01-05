@@ -28,6 +28,7 @@ If you are an active contributor and on the invite, you can add items here to be
 1. @JimB123 wants to discuss using gtest again https://github.com/valkey-io/valkey/pull/2956
 1. Discussing READONLY keyless commands on non-readonly replicas
     1. https://github.com/valkey-io/valkey/issues/2991
+1. Review https://github.com/valkey-io/valkey/pull/2943 explicit includes of fmacros.h
 
 
 
