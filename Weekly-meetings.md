@@ -26,6 +26,9 @@ If you are an active contributor and on the invite, you can add items here to be
     3. https://github.com/valkey-io/valkey/issues/2977
     4. (I assume this was not discussed because no relevant comments in issues/PRs, if not - please delete it)
 1. @JimB123 wants to discuss using gtest again https://github.com/valkey-io/valkey/pull/2956
+1. Discussing READONLY keyless commands on non-readonly replicas
+    1. https://github.com/valkey-io/valkey/issues/2991
+
 
 
 
