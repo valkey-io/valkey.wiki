@@ -3,8 +3,9 @@ Upcoming major and minor releases are typically spaced 6 months apart. Dates are
 
 | Version Release | New Feature cut-off (initial RC) | Target GA
 | -- | -- | --
-| Valkey 9.0 | 2025-07-29 | 2025-09-29 
-| Valkey 9.1 | 2026-01-15 | 2026-03-29
+| Valkey 9.1 | 2026-02-14 | 2026-04-15
+| Valkey 9.1 | 2026-08-14 | 2026-10-15
+
 
 ## Upcoming patches
 Valkey patches are released as needed. Typically expect about one patch a quarter as long as there are pending bug to backport.
