@@ -19,20 +19,24 @@ Meeting notes are sometimes posted as bullets under each discussion point, but t
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite.
 
+### Core team sync 2026-01-12 (16:00 UTC)
+1. There's at least 3 PRs for TLS cert reload, which one to support or none at all?
+    1. Issue https://github.com/valkey-io/valkey/issues/2649
+    2. https://github.com/valkey-io/valkey/pull/1870
+    3. https://github.com/valkey-io/valkey/pull/2650
+    4. https://github.com/valkey-io/valkey/pull/3020
+2. Review https://github.com/valkey-io/valkey/pull/2943 explicit includes of fmacros.h
+
+## Past meetings
+
 ### Core team sync 2026-01-05 (16:00 UTC)
 1. Lets re-discuss strategy regarding empty sets
     1. https://github.com/valkey-io/valkey/issues/68
     2. https://github.com/valkey-io/valkey/pull/2972
     3. https://github.com/valkey-io/valkey/issues/2977
-    4. (I assume this was not discussed because no relevant comments in issues/PRs, if not - please delete it)
+    - https://github.com/valkey-io/valkey/issues/68#issuecomment-3711245758
 1. @JimB123 wants to discuss using gtest again https://github.com/valkey-io/valkey/pull/2956
+    - Major decision approved
 1. Discussing READONLY keyless commands on non-readonly replicas
     1. https://github.com/valkey-io/valkey/issues/2991
-1. Review https://github.com/valkey-io/valkey/pull/2943 explicit includes of fmacros.h
-
-
-
-
-## Past meetings
-
-...
+    - https://github.com/valkey-io/valkey/issues/2991#issuecomment-3711431045
