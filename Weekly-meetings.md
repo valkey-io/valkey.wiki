@@ -26,6 +26,9 @@ If you are an active contributor and on the invite, you can add items here to be
     2. https://github.com/valkey-io/valkey/pull/1870
     3. https://github.com/valkey-io/valkey/pull/2650
     4. https://github.com/valkey-io/valkey/pull/3020
+3. Try again to make a decision about thread utilization metric when CPU time sits at 100% due to non-blocking epoll when I/O threads are used:
+  * PR: [Cumulative metric for active main thread usage #2931](https://github.com/valkey-io/valkey/pull/2931)
+  * Issue: [[New] IO threads utilization INFO field #2065](https://github.com/valkey-io/valkey/issues/2065)
 
 ## Past meetings
 
