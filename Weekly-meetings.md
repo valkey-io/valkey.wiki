@@ -19,6 +19,13 @@ Meeting notes are sometimes posted as bullets under each discussion point, but t
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite.
 
+### Core team sync 2026-01-19 (16:00 UTC)
+
+1. Discuss RESPB https://github.com/valkey-io/valkey/issues/2992
+2. Decision about TLS module and Lua and Module. We should decide to deprecate TLS. Static building all of the modules.
+
+## Past meetings
+
 ### Core team sync 2026-01-12 (16:00 UTC)
 1. Review https://github.com/valkey-io/valkey/pull/2943 explicit includes of fmacros.h
     - JimB123: Can open a PR with a different approach.
@@ -39,10 +46,7 @@ If you are an active contributor and on the invite, you can add items here to be
    * Complete perf fix needs large redesign. What to do?
      - Skip command log for copy-avoidance replies is a breaking change? Discussion here: https://github.com/valkey-io/valkey/pull/3035#issuecomment-3728581558
 5. [Makes CLUSTER KEYSLOT available in standalone mode](https://github.com/valkey-io/valkey/pull/3040)
-6. Discuss RESPB https://github.com/valkey-io/valkey/issues/2992
-7. Decision about TLS module and Lua and Module. We should decide to deprecate TLS.
-
-## Past meetings
+   - Done!
 
 ### Core team sync 2026-01-05 (16:00 UTC)
 1. Lets re-discuss strategy regarding empty sets
