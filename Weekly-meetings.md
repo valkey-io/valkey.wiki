@@ -35,6 +35,7 @@ If you are an active contributor and on the invite, you can add items here to be
    * Incomplete perf fix (closed): [Fix perf regression from #2652 #3035](https://github.com/valkey-io/valkey/pull/3035)
    * Complete perf fix needs large redesign. What to do?
      - Skip command log for copy-avoidance replies is a breaking change? Discussion here: https://github.com/valkey-io/valkey/pull/3035#issuecomment-3728581558
+5. [Makes CLUSTER KEYSLOT available in standalone mode](https://github.com/valkey-io/valkey/pull/3040)
 
 ## Past meetings
 
