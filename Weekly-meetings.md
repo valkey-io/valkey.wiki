@@ -49,4 +49,5 @@ If you are an active contributor and on the invite, you can add items here to be
     - Major decision approved
 1. Discussing READONLY keyless commands on non-readonly replicas
     1. https://github.com/valkey-io/valkey/issues/2991
-    - https://github.com/valkey-io/valkey/issues/2991#issuecomment-3711431045
+    1. https://github.com/valkey-io/valkey/issues/2991#issuecomment-3711431045
+    - Decision was that Yana was going to come up with a more concrete proposal.
