@@ -25,10 +25,16 @@ If you are an active contributor and on the invite, you can add items here to be
     1. Issue https://github.com/valkey-io/valkey/issues/2649
     2. https://github.com/valkey-io/valkey/pull/1870
     3. https://github.com/valkey-io/valkey/pull/2650
-    4. https://github.com/valkey-io/valkey/pull/3020
+    4. https://github.com/valkey-io/valkey/pull/3020 👈 (This one looks ready to merge)
 3. Try again to make a decision about thread utilization metric when CPU time sits at 100% due to non-blocking epoll when I/O threads are used:
    * PR: [Cumulative metric for active main thread usage #2931](https://github.com/valkey-io/valkey/pull/2931)
    * Issue: [[New] IO threads utilization INFO field #2065](https://github.com/valkey-io/valkey/issues/2065)
+4. Copy-avoidance bugs and performance issue
+   * Original bug: [Fix commandlog large-reply when using reply copy avoidance #2652](https://github.com/valkey-io/valkey/pull/2652) released in 9.0.1 introduced perf regression and another bug
+   * New bug: [[BUG] Slot stats is recorded twice with copy-avoidance #3043](https://github.com/valkey-io/valkey/issues/3043)
+   * Incomplete perf fix, closed: [Fix perf regression from #2652 #3035](https://github.com/valkey-io/valkey/pull/3035)
+   * Complete perf fix needs large redesign. What to do?
+     - Skip command log for copy-avoidance replies is a breaking change? Discussion here: https://github.com/valkey-io/valkey/pull/3035#issuecomment-3728581558
 
 ## Past meetings
 
