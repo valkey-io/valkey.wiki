@@ -27,9 +27,11 @@ If you are an active contributor and on the invite, you can add items here to be
     2. https://github.com/valkey-io/valkey/pull/1870
     3. https://github.com/valkey-io/valkey/pull/2650
     4. https://github.com/valkey-io/valkey/pull/3020 👈 (This one looks close)
+    - Major decision approved, need to finalize the PR and merge it.
 3. Try again to make a decision about CPU utilization metric when I/O threads are used and threads to busy-looping:
    * PR: [Cumulative metric for active main thread usage #2931](https://github.com/valkey-io/valkey/pull/2931)
    * Issue: [[New] IO threads utilization INFO field #2065](https://github.com/valkey-io/valkey/issues/2065)
+   - Major decision approved with some requests.
 4. Copy-avoidance bugs and performance issue
    * Original bug: [Fix commandlog large-reply when using reply copy avoidance #2652](https://github.com/valkey-io/valkey/pull/2652) released in 9.0.1 introduced perf regression and another bug
    * New bug: [[BUG] Slot stats is recorded twice with copy-avoidance #3043](https://github.com/valkey-io/valkey/issues/3043)
@@ -38,6 +40,7 @@ If you are an active contributor and on the invite, you can add items here to be
      - Skip command log for copy-avoidance replies is a breaking change? Discussion here: https://github.com/valkey-io/valkey/pull/3035#issuecomment-3728581558
 5. [Makes CLUSTER KEYSLOT available in standalone mode](https://github.com/valkey-io/valkey/pull/3040)
 6. Discuss RESPB https://github.com/valkey-io/valkey/issues/2992
+7. Decision about TLS module and Lua and Module. We should decide to deprecate TLS.
 
 ## Past meetings
 
