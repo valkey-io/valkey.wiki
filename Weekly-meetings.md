@@ -32,7 +32,7 @@ If you are an active contributor and on the invite, you can add items here to be
 4. Copy-avoidance bugs and performance issue
    * Original bug: [Fix commandlog large-reply when using reply copy avoidance #2652](https://github.com/valkey-io/valkey/pull/2652) released in 9.0.1 introduced perf regression and another bug
    * New bug: [[BUG] Slot stats is recorded twice with copy-avoidance #3043](https://github.com/valkey-io/valkey/issues/3043)
-   * Incomplete perf fix, closed: [Fix perf regression from #2652 #3035](https://github.com/valkey-io/valkey/pull/3035)
+   * Incomplete perf fix (closed): [Fix perf regression from #2652 #3035](https://github.com/valkey-io/valkey/pull/3035)
    * Complete perf fix needs large redesign. What to do?
      - Skip command log for copy-avoidance replies is a breaking change? Discussion here: https://github.com/valkey-io/valkey/pull/3035#issuecomment-3728581558
 
