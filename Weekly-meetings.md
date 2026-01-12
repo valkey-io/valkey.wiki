@@ -36,6 +36,7 @@ If you are an active contributor and on the invite, you can add items here to be
    * Complete perf fix needs large redesign. What to do?
      - Skip command log for copy-avoidance replies is a breaking change? Discussion here: https://github.com/valkey-io/valkey/pull/3035#issuecomment-3728581558
 5. [Makes CLUSTER KEYSLOT available in standalone mode](https://github.com/valkey-io/valkey/pull/3040)
+6. Discuss RESPB https://github.com/valkey-io/valkey/issues/2992
 
 ## Past meetings
 
