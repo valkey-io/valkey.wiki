@@ -21,6 +21,7 @@ If you are an active contributor and on the invite, you can add items here to be
 
 ### Core team sync 2026-01-12 (16:00 UTC)
 1. Review https://github.com/valkey-io/valkey/pull/2943 explicit includes of fmacros.h
+    - JimB123: Can open a PR with a different approach.
 2. There's at least 3 PRs for TLS cert reload, which one to support or none at all?
     1. Issue https://github.com/valkey-io/valkey/issues/2649
     2. https://github.com/valkey-io/valkey/pull/1870
