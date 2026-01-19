@@ -24,6 +24,9 @@ If you are an active contributor and on the invite, you can add items here to be
 1. Discuss RESPB https://github.com/valkey-io/valkey/issues/2992
 2. Decision about TLS module and Lua and Module. We should decide to deprecate TLS. Static building all of the modules. Also the performance degradation from https://github.com/valkey-io/valkey/issues/3031#issuecomment-3730677903.
 3. Add used_memory_overhead_human and used_memory_dataset_human info fields https://github.com/valkey-io/valkey/pull/2971
+4. Backport HFE bug fixes: 
+   https://github.com/valkey-io/valkey/pull/3060
+   https://github.com/valkey-io/valkey/pull/3001
 
 ## Past meetings
 
