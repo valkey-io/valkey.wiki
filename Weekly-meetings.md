@@ -19,6 +19,12 @@ Meeting notes are sometimes posted as bullets under each discussion point, but t
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite.
 
+### Core team sync 2026-01-26 (16:00 UTC)
+
+1. Module API: command result callback (AKA monitor API): https://github.com/valkey-io/valkey/pull/2936
+
+## Past meetings
+
 ### Core team sync 2026-01-19 (16:00 UTC)
 
 1. Discuss RESPB https://github.com/valkey-io/valkey/issues/2992
@@ -27,8 +33,6 @@ If you are an active contributor and on the invite, you can add items here to be
 4. Backport HFE bug fixes: 
    https://github.com/valkey-io/valkey/pull/3060
    https://github.com/valkey-io/valkey/pull/3001
-
-## Past meetings
 
 ### Core team sync 2026-01-12 (16:00 UTC)
 1. Review https://github.com/valkey-io/valkey/pull/2943 explicit includes of fmacros.h
