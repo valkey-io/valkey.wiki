@@ -23,6 +23,7 @@ If you are an active contributor and on the invite, you can add items here to be
 
 1. Module API: command result callback (AKA monitor API): https://github.com/valkey-io/valkey/pull/2936
 2. Track request payload distribution in INFO stats: https://github.com/valkey-io/valkey/pull/3106
+3. Add support for CONFIG HELP <config> to display config type and valid values https://github.com/valkey-io/valkey/pull/3050
 
 ## Past meetings
 
