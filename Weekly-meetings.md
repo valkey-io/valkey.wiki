@@ -21,11 +21,11 @@ If you are an active contributor and on the invite, you can add items here to be
 
 ### Core team sync 2026-01-26 (16:00 UTC)
 
-1. Module API: command result callback (AKA monitor API): https://github.com/valkey-io/valkey/pull/2936
-2. Track request payload distribution in INFO stats: https://github.com/valkey-io/valkey/pull/3106
-3. Add support for CONFIG HELP <config> to display config type and valid values https://github.com/valkey-io/valkey/pull/3050
-
 ## Past meetings
+
+### Core team sync 2026-02-02 (16:00 UTC)
+
+1. 
 
 ### Core team sync 2026-01-19 (16:00 UTC)
 
