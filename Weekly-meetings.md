@@ -32,7 +32,9 @@ If you are an active contributor and on the invite, you can add items here to be
     1. Approved.
     1. Also approved related PR: https://github.com/valkey-io/valkey/pull/2924
 5. Redesign IO threading communication PR: https://github.com/valkey-io/valkey/pull/2909
+    1. Came up with some guidance on the major decision parts. Will ping the core team as well since they weren't @'d
 6. Add server side TLS certificate expiry tracking and INFO telemetry #2913
+    1. Moved to approve since we have more of a quorum now.
 
 ## Past meetings
 
