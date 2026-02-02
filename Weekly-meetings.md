@@ -26,6 +26,7 @@ If you are an active contributor and on the invite, you can add items here to be
 3. Adds new ValkeyModule_CallArgv API function   https://github.com/valkey-io/valkey/pull/3122
 4. Add remaining_repl_size field in CLUSTER MIGRATESLOTS output: https://github.com/valkey-io/valkey/pull/3135
 5. Redesign IO threading communication PR: https://github.com/valkey-io/valkey/pull/2909
+6. Add server side TLS certificate expiry tracking and INFO telemetry #2913
 
 ## Past meetings
 
