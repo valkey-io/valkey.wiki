@@ -24,7 +24,8 @@ If you are an active contributor and on the invite, you can add items here to be
 1. Patch releases. What's the plan?
 2. New MSETEX command allows to set an expiration time with MSET   https://github.com/valkey-io/valkey/pull/3121
 3. Adds new ValkeyModule_CallArgv API function   https://github.com/valkey-io/valkey/pull/3122
-4. Add remaining_repl_size field in CLUSTER MIGRATESLOTS output  https://github.com/valkey-io/valkey/pull/3135
+4. Add remaining_repl_size field in CLUSTER MIGRATESLOTS output: https://github.com/valkey-io/valkey/pull/3135
+5. Redesign IO threading communication PR: https://github.com/valkey-io/valkey/pull/2909
 
 ## Past meetings
 
