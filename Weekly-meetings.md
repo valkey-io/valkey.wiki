@@ -22,11 +22,15 @@ If you are an active contributor and on the invite, you can add items here to be
 ### Core team sync 2026-02-02 (16:00 UTC)
 
 1. Patch releases. What's the plan?
-  1. Ran will open an issue for automatically doing performance.
-  2. Viktor will do the the patch release 9.0 tomorrow. Anything else will go with the security release happening later. 
+    1. Ran will open an issue for automatically doing performance.
+    2. Viktor will do the the patch release 9.0 tomorrow. Anything else will go with the security release happening later. 
 2. New MSETEX command allows to set an expiration time with MSET   https://github.com/valkey-io/valkey/pull/3121
+    1. Approved, we will continue to support APIs as they are requested.
 3. Adds new ValkeyModule_CallArgv API function   https://github.com/valkey-io/valkey/pull/3122
+    1. Pushing discussion to next week, as we are missing Ricardo.
 4. Add remaining_repl_size field in CLUSTER MIGRATESLOTS output: https://github.com/valkey-io/valkey/pull/3135
+    1. Approved.
+    1. Also approved related PR: https://github.com/valkey-io/valkey/pull/2924
 5. Redesign IO threading communication PR: https://github.com/valkey-io/valkey/pull/2909
 6. Add server side TLS certificate expiry tracking and INFO telemetry #2913
 
