@@ -19,6 +19,11 @@ Meeting notes are sometimes posted as bullets under each discussion point, but t
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite.
 
+### Core team sync 2026-02-09 (16:00 UTC)
+
+## Past meetings
+
+
 ### Core team sync 2026-02-02 (16:00 UTC)
 
 1. Patch releases. What's the plan?
@@ -35,8 +40,6 @@ If you are an active contributor and on the invite, you can add items here to be
     1. Came up with some guidance on the major decision parts. Will ping the core team as well since they weren't @'d
 6. Add server side TLS certificate expiry tracking and INFO telemetry #2913
     1. Moved to approve since we have more of a quorum now.
-
-## Past meetings
 
 ### Core team sync 2026-01-26 (16:00 UTC)
 
