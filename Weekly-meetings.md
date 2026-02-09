@@ -20,12 +20,13 @@ Meeting notes are sometimes posted as bullets under each discussion point, but t
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite.
 
 ### Core team sync 2026-02-09 (16:00 UTC)
-1. Discuss refactor of RFC process https://github.com/valkey-io/valkey/issues/3172
-2. https://github.com/valkey-io/valkey/pull/3091 - We suggest to add an info field to cound hashes removed during load 
+1. Discuss major decision around cluster scan - https://github.com/valkey-io/valkey/pull/2934
+2. Discuss refactor of RFC process https://github.com/valkey-io/valkey/issues/3172
+3. https://github.com/valkey-io/valkey/pull/3091 - We suggest to add an info field to count hashes removed during load 
 when all their fields expired. 
-3. https://github.com/valkey-io/valkey-rfc/pull/34 - kickstart on top key analysis high level specifications
-## Past meetings
+4. https://github.com/valkey-io/valkey-rfc/pull/34 - kickstart on top key analysis high level specifications
 
+## Past meetings
 
 ### Core team sync 2026-02-02 (16:00 UTC)
 
