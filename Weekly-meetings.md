@@ -26,7 +26,7 @@ If you are an active contributor and on the invite, you can add items here to be
 when all their fields expired. 
     - Only a log is sufficient. No info field.
 3. Discuss major decision around cluster scan - https://github.com/valkey-io/valkey/pull/2934
-    - Approval needed.
+    - Approval given but with some refactoring suggested in the versioning scheme.
 4. https://github.com/valkey-io/valkey-rfc/pull/34 - kickstart on top key analysis high level specifications
     - Monitor performance results in Valkey admin (If needed)
 5. Discuss refactor of RFC process https://github.com/valkey-io/valkey/issues/3172
