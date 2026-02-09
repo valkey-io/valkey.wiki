@@ -24,7 +24,7 @@ If you are an active contributor and on the invite, you can add items here to be
     - The new API seems good. We will continue to watch the performance numbers and make a later decision.
 2. https://github.com/valkey-io/valkey/pull/3091 - We suggest to add an info field to count hashes removed during load 
 when all their fields expired. 
-    - No.
+    - Only a log is sufficient. No info field.
 3. Discuss major decision around cluster scan - https://github.com/valkey-io/valkey/pull/2934
 4. https://github.com/valkey-io/valkey-rfc/pull/34 - kickstart on top key analysis high level specifications
     - Monitor performance results in Valkey admin (If needed)
