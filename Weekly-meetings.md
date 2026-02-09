@@ -21,6 +21,7 @@ If you are an active contributor and on the invite, you can add items here to be
 
 ### Core team sync 2026-02-09 (16:00 UTC)
 1. Adds new ValkeyModule_CallArgv API function   https://github.com/valkey-io/valkey/pull/3122
+    - The new API seems good. We will continue to watch the performance numbers and make a later decision.
 2. Discuss major decision around cluster scan - https://github.com/valkey-io/valkey/pull/2934
 3. Discuss refactor of RFC process https://github.com/valkey-io/valkey/issues/3172
 4. https://github.com/valkey-io/valkey/pull/3091 - We suggest to add an info field to count hashes removed during load 
