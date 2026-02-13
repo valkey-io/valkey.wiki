@@ -19,6 +19,12 @@ Meeting notes are sometimes posted as bullets under each discussion point, but t
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite.
 
+### Core team sync 2026-02-16 (16:00 UTC)
+
+1. Re-evaluate (abort) the migration C++ unit tests.
+
+## Past meetings
+
 ### Core team sync 2026-02-09 (16:00 UTC)
 1. Adds new ValkeyModule_CallArgv API function   https://github.com/valkey-io/valkey/pull/3122
     - The new API seems good. We will continue to watch the performance numbers and make a later decision.
@@ -30,9 +36,6 @@ when all their fields expired.
 4. https://github.com/valkey-io/valkey-rfc/pull/34 - kickstart on top key analysis high level specifications
     - Monitor performance results in Valkey admin (If needed)
 5. Discuss refactor of RFC process https://github.com/valkey-io/valkey/issues/3172
-
-
-## Past meetings
 
 ### Core team sync 2026-02-02 (16:00 UTC)
 
