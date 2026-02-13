@@ -21,7 +21,7 @@ If you are an active contributor and on the invite, you can add items here to be
 
 ### Core team sync 2026-02-16 (16:00 UTC)
 
-1. Re-evaluate (abort) the migration C++ unit tests.
+1. Re-evaluate the migration C++ unit tests.
 
 ## Past meetings
 
