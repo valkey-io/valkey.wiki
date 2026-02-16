@@ -19,10 +19,17 @@ Meeting notes are sometimes posted as bullets under each discussion point, but t
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite.
 
+### Core team sync 2026-03-01 (16:00 UTC)
+
+1. Remind people that the meeting will shift by an hour if you aren't in the US/Canada.
+
+### Core team sync 2026-02-23 (16:00 UTC)
+
 ### Core team sync 2026-02-16 (16:00 UTC)
 
-1. Re-evaluate the migration C++ unit tests.
-2. Fast approval cycle on: https://github.com/valkey-io/valkey/pull/3217
+1. Fast approval cycle on: https://github.com/valkey-io/valkey/pull/3217
+    1. We were in fact not fast. But have consensus.
+2. Re-evaluate the migration C++ unit tests.
 
 ## Past meetings
 
