@@ -24,6 +24,7 @@ If you are an active contributor and on the invite, you can add items here to be
 1. Remind people that the meeting will shift by an hour if you aren't in the US/Canada.
 
 ### Core team sync 2026-02-23 (16:00 UTC)
+1. Discuss Replication compression: https://github.com/valkey-io/valkey/issues/3195
 
 ### Core team sync 2026-02-16 (16:00 UTC)
 
