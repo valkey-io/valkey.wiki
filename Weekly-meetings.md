@@ -30,6 +30,7 @@ If you are an active contributor and on the invite, you can add items here to be
 1. Fast approval cycle on: https://github.com/valkey-io/valkey/pull/3217
     1. We were in fact not fast. But have consensus.
 2. Re-evaluate the migration C++ unit tests.
+3. Discuss refactor of RFC process https://github.com/valkey-io/valkey/issues/3172
 
 ## Past meetings
 
@@ -43,7 +44,6 @@ when all their fields expired.
     - Approval given but with some refactoring suggested in the versioning scheme.
 4. https://github.com/valkey-io/valkey-rfc/pull/34 - kickstart on top key analysis high level specifications
     - Monitor performance results in Valkey admin (If needed)
-5. Discuss refactor of RFC process https://github.com/valkey-io/valkey/issues/3172
 
 ### Core team sync 2026-02-02 (16:00 UTC)
 
