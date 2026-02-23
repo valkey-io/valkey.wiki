@@ -25,6 +25,7 @@ If you are an active contributor and on the invite, you can add items here to be
 
 ### Core team sync 2026-02-23 (16:00 UTC)
 1. Discuss Replication compression: https://github.com/valkey-io/valkey/issues/3195
+1. Discuss this PR which seems to be dangling: https://github.com/valkey-io/valkey/pull/2846
 
 ### Core team sync 2026-02-16 (16:00 UTC)
 
