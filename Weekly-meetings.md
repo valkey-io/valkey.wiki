@@ -24,8 +24,10 @@ If you are an active contributor and on the invite, you can add items here to be
 1. Remind people that the meeting will shift by an hour if you aren't in the US/Canada.
 
 ### Core team sync 2026-02-23 (16:00 UTC)
-1. Discuss Replication compression: https://github.com/valkey-io/valkey/issues/3195
 1. Discuss this PR which seems to be dangling: https://github.com/valkey-io/valkey/pull/2846
+    1. We will merge it for 9.0
+1. Discuss Replication compression: https://github.com/valkey-io/valkey/issues/3195
+    1. We are good to move forward. Sarthak will open a PR.
 
 ### Core team sync 2026-02-16 (16:00 UTC)
 
