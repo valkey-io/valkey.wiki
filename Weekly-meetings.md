@@ -22,6 +22,7 @@ If you are an active contributor and on the invite, you can add items here to be
 ### Core team sync 2026-03-01 (16:00 UTC)
 
 1. Remind people that the meeting will shift by an hour if you aren't in the US/Canada.
+1. Discuss ZSET refactor (skiplist replacement): https://github.com/valkey-io/valkey/issues/3166
 
 ### Core team sync 2026-02-23 (16:00 UTC)
 1. Discuss this PR which seems to be dangling: https://github.com/valkey-io/valkey/pull/2846
