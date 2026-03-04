@@ -19,7 +19,7 @@ Meeting notes are sometimes posted as bullets under each discussion point, but t
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite.
 
-### Core team sync 2026-03-02 (15:00 UTC)
+### Core team sync 2026-03-09 (15:00 UTC)
 
 1. ...
 
