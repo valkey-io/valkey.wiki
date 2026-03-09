@@ -28,6 +28,7 @@ If you are an active contributor and on the invite, you can add items here to be
 ### Core team sync 2026-03-09 (15:00 UTC)
 
 1. Closing Valkey 9.1 discussions
+    1. Valkey 9.1-rc1 should go out this week!
     1. https://github.com/valkey-io/valkey/pull/866
 
 ## Past meetings
