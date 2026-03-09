@@ -21,9 +21,11 @@ If you are an active contributor and on the invite, you can add items here to be
 
 ### Core team sync 2026-03-16 (15:00 UTC)
 
+1. Closing Valkey 9.1 discussions
+    1. https://github.com/valkey-io/valkey/pull/866
 1. Discuss proposals for Data Tiering
     1. https://github.com/valkey-io/valkey/pull/3296 (RFC [#26](https://github.com/valkey-io/valkey-rfc/pull/26))
-    2. https://github.com/valkey-io/valkey/issues/3326
+    1. https://github.com/valkey-io/valkey/issues/3326
 
 ### Core team sync 2026-03-09 (15:00 UTC)
 
