@@ -30,6 +30,8 @@ If you are an active contributor and on the invite, you can add items here to be
 1. Closing Valkey 9.1 discussions
     1. Valkey 9.1-rc1 should go out this week!
     1. https://github.com/valkey-io/valkey/pull/866
+1. Replace fast_float with ffc.h (plain C, PR by Daniel Lemire): https://github.com/valkey-io/valkey/pull/3329
+
 
 ## Past meetings
 
