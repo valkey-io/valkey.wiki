@@ -15,7 +15,7 @@ Notes will take the form of:
 
 Meeting notes are sometimes posted as bullets under each discussion point, but they're often posted only as comments on the linked issues and pull requests.
 
-## Next agenda
+## Next agendas
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite.
 
@@ -28,10 +28,11 @@ If you are an active contributor and on the invite, you can add items here to be
 ### Core team sync 2026-03-09 (15:00 UTC)
 
 1. Closing Valkey 9.1 discussions
-    1. Valkey 9.1-rc1 should go out this week!
-    1. https://github.com/valkey-io/valkey/pull/866
+    1. Valkey 9.1-rc1 should go out this week! Kyle will write an RC blog.
+1. https://github.com/valkey-io/valkey/pull/866
+    1. Let's try to get this merge
 1. Replace fast_float with ffc.h (plain C, PR by Daniel Lemire): https://github.com/valkey-io/valkey/pull/3329
-
+    1. Yes, let's bring it in for 9.1
 
 ## Past meetings
 
