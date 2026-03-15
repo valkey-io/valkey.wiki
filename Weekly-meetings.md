@@ -21,6 +21,8 @@ If you are an active contributor and on the invite, you can add items here to be
 
 ### Core team sync 2026-03-16 (15:00 UTC)
 
+1. (Highest priority) Valkey 9.1 RC floating items
+    1. Do we wait on https://github.com/valkey-io/valkey/pull/3324 or just do it? (Madelyn thinks we should do iot)
 1. Discuss proposals for Data Tiering
     1. https://github.com/valkey-io/valkey/pull/3296 (RFC [#26](https://github.com/valkey-io/valkey-rfc/pull/26))
     1. https://github.com/valkey-io/valkey/issues/3326
