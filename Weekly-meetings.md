@@ -19,6 +19,12 @@ Meeting notes are sometimes posted as bullets under each discussion point, but t
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite.
 
+### Core team sync 2026-03-23 (15:00 UTC)
+
+1. Discuss analysis of perf regression introduced by #2516 (removes pointer overhead, saves 20–30% memory for embstr): https://github.com/Nikhil-Manglore/valkey/blob/analysis/PR2516_Analysis.md Questions: Do we keep the tradeoff? Do we want to raise embstr threshold, take tradeoff for larger size range?
+
+## Past meetings
+
 ### Core team sync 2026-03-16 (15:00 UTC)
 
 1. (Highest priority) Valkey 9.1 RC floating items
@@ -37,8 +43,6 @@ If you are an active contributor and on the invite, you can add items here to be
     1. Let's try to get this merged in for 9.1 as well. Will close on it offline.
 1. Replace fast_float with ffc.h (plain C, PR by Daniel Lemire): https://github.com/valkey-io/valkey/pull/3329
     1. Yes, let's bring it in for 9.1 if we can merge it in the next few days.
-
-## Past meetings
 
 ### Core team sync 2026-03-02 (16:00 UTC)
 
