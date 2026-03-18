@@ -22,7 +22,10 @@ If you are an active contributor and on the invite, you can add items here to be
 ### Core team sync 2026-03-23 (15:00 UTC)
 
 1. Discuss analysis of perf regression introduced by #2516 (removes pointer overhead, saves 20–30% memory for embstr): https://github.com/Nikhil-Manglore/valkey/blob/analysis/PR2516_Analysis.md Questions: Do we keep the tradeoff? Do we want to raise embstr threshold, take tradeoff for larger size range?
-2. Cluster bus I/O offload: https://github.com/valkey-io/valkey/issues/3361
+1. Cluster bus I/O offload: https://github.com/valkey-io/valkey/issues/3361
+1. Discuss LuaJIT module (up to 80% faster than default Lua module, 0 patches to LuaJIT):
+   1. https://github.com/valkey-io/valkey/issues/1229#issuecomment-4067466902
+   1. https://github.com/secwall/valkey-luajit
 
 ## Past meetings
 
