@@ -25,6 +25,7 @@ If you are an active contributor and on the invite, you can add items here to be
 1. Discuss LuaJIT module (up to 80% faster than default Lua module, 0 patches to LuaJIT):
    1. https://github.com/valkey-io/valkey/issues/1229#issuecomment-4067466902
    1. https://github.com/secwall/valkey-luajit
+1. Discuss static linking of default LUA module (https://github.com/valkey-io/valkey/pull/3392)
 
 ## Past meetings
 
