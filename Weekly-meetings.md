@@ -26,7 +26,7 @@ If you are an active contributor and on the invite, you can add items here to be
    1. https://github.com/valkey-io/valkey/issues/1229#issuecomment-4067466902
    1. https://github.com/secwall/valkey-luajit
 1. Discuss static linking of default LUA module (https://github.com/valkey-io/valkey/pull/3392)
-1. Any issues with https://github.com/valkey-io/valkey/pull/2823 for benchmark.
+1. Any issues with https://github.com/valkey-io/valkey/pull/2823 for benchmark?
 
 ## Past meetings
 
