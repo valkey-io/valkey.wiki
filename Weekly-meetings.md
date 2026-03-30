@@ -18,6 +18,11 @@ Meeting notes are sometimes posted as bullets under each discussion point, but t
 ## Next agendas
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite.
+### Core team sync 2026-03-30 (16:00 UTC)
+1. 9.1/unstable status (TL;DR many failed tests - https://github.com/valkey-io/valkey/actions/runs/23722657826)
+1. Discuss Valkey-Skills repo: https://github.com/avifenesh/valkey-skills/
+
+## Past meetings
 
 ### Core team sync 2026-03-23 (15:00 UTC)
 
@@ -29,8 +34,6 @@ If you are an active contributor and on the invite, you can add items here to be
    1. https://github.com/secwall/valkey-luajit
 1. Discuss static linking of default LUA module (https://github.com/valkey-io/valkey/pull/3392)
 1. Any issues with https://github.com/valkey-io/valkey/pull/2823 for benchmark?
-
-## Past meetings
 
 ### Core team sync 2026-03-16 (15:00 UTC)
 
