@@ -18,13 +18,18 @@ Meeting notes are sometimes posted as bullets under each discussion point, but t
 ## Next agendas
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite.
-### Core team sync 2026-03-30 (16:00 UTC)
+
+### Core team sync 2026-04-02 (15:00 UTC)
+
+1. New revision of module command result callback API: https://github.com/valkey-io/valkey/pull/2936
+
+## Past meetings
+
+### Core team sync 2026-03-30 (15:00 UTC)
 1. 9.1/unstable status (TL;DR many failed tests - https://github.com/valkey-io/valkey/actions/runs/23722657826)
     1. 
 1. Discuss Valkey-Skills repo: https://github.com/avifenesh/valkey-skills/
     1. Follow up with Avi about: 1) What is the governance structure. 2) What are the specific end users that we are targeting 3) What specific initial recommendations should we be doing.
-
-## Past meetings
 
 ### Core team sync 2026-03-23 (15:00 UTC)
 
