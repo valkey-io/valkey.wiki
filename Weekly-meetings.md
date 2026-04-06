@@ -19,6 +19,9 @@ Meeting notes are sometimes posted as bullets under each discussion point, but t
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite.
 
+### Core team sync 2026-04-13 (15:00 UTC)
+1. Persist cluster config in BIO - https://github.com/valkey-io/valkey/pull/2555
+
 ### Core team sync 2026-04-06 (15:00 UTC)
 
 1. New revision of module command result callback API: https://github.com/valkey-io/valkey/pull/2936
