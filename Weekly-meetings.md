@@ -22,6 +22,7 @@ If you are an active contributor and on the invite, you can add items here to be
 ### Core team sync 2026-04-06 (15:00 UTC)
 
 1. New revision of module command result callback API: https://github.com/valkey-io/valkey/pull/2936
+    1. The API still seems reasonable at a high level, but still questions about the specifics.
 
 ## Past meetings
 
