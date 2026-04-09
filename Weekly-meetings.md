@@ -22,6 +22,7 @@ If you are an active contributor and on the invite, you can add items here to be
 ### Core team sync 2026-04-13 (15:00 UTC)
 1. Persist cluster config in BIO - https://github.com/valkey-io/valkey/pull/2555
 2. Add support for CONFIG INFO <config> to display config type and valid values - https://github.com/valkey-io/valkey/pull/3050
+3. New revision of module command result callback API: https://github.com/valkey-io/valkey/pull/2936 (review)
 
 ## Past meetings
 
