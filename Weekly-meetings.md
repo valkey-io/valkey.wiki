@@ -24,7 +24,7 @@ If you are an active contributor and on the invite, you can add items here to be
 2. Add support for CONFIG INFO <config> to display config type and valid values - https://github.com/valkey-io/valkey/pull/3050
 3. New revision of module command result callback API: https://github.com/valkey-io/valkey/pull/2936 (review)
 4. Automatically detect test failures from daily CI runs: https://github.com/valkey-io/valkey/pull/3358
-5. Optimize multi key commands using sliding window prefetching https://github.com/valkey-io/valkey/pull/3389
+5. Optimize multi key commands using sliding window prefetching https://github.com/valkey-io/valkey/pull/3389 (review)
 
 ## Past meetings
 
