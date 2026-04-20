@@ -22,6 +22,7 @@ If you are an active contributor and on the invite, you can add items here to be
 ### Core Team Sync 2026-04-20 (15:00 UTC)
 1. Configuration to retain encodings during RDB reload - https://github.com/valkey-io/valkey/issues/3479
 2. Modernizing Valkey AOF - https://github.com/valkey-io/valkey/issues/3515
+3. Patch fixes for well long existing syntax bugs - https://github.com/valkey-io/valkey/issues/3483, should we break it or define it?
 
 ## Past meetings
 
