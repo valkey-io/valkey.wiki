@@ -19,19 +19,28 @@ Meeting notes are sometimes posted as bullets under each discussion point, but t
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite.
 
-### Core Team Sync 2026-04-20 (15:00 UTC)
-1. Configuration to retain encodings during RDB reload - https://github.com/valkey-io/valkey/issues/3479
-2. Modernizing Valkey AOF - https://github.com/valkey-io/valkey/issues/3515
-3. Patch fixes for well long existing syntax bugs - https://github.com/valkey-io/valkey/issues/3483, should we break it or define it?
 
 ## Past meetings
 
+### Core Team Sync 2026-04-20 (15:00 UTC)
+1. Configuration to retain encodings during RDB reload - https://github.com/valkey-io/valkey/issues/3479
+    1. We'll add the config. 
+2. Modernizing Valkey AOF - https://github.com/valkey-io/valkey/issues/3515
+    1. High level alignment, next step will be followup items.
+3. Patch fixes for well long existing syntax bugs - https://github.com/valkey-io/valkey/issues/3483, should we break it or define it?
+    1. Unclear what the specific steps are here, we didn't really get much broad alignment on the issue.
+
 ### Core team sync 2026-04-13 (15:00 UTC)
 1. Persist cluster config in BIO - https://github.com/valkey-io/valkey/pull/2555
+    1. Madelyn and Jacob are supposed to review this, and then follow up.
 2. Add support for CONFIG INFO <config> to display config type and valid values - https://github.com/valkey-io/valkey/pull/3050
-3. New revision of module command result callback API: https://github.com/valkey-io/valkey/pull/2936 (review)
+    1. Major decision deferred because of lack of quorum, but will be auto approved.
+3. New revision of module command result callback API: https://github.com/valkey-io/valkey/pull/2936
+    1. Made decisions to try to get this in to rc2.
 4. Automatically detect test failures from daily CI runs: https://github.com/valkey-io/valkey/pull/3358
-5. Optimize multi key commands using sliding window prefetching https://github.com/valkey-io/valkey/pull/3389 (review)
+    1. Decision was to go for it. Not technically a major decision, so we'll merge it.
+5. Optimize multi key commands using sliding window prefetching https://github.com/valkey-io/valkey/pull/3389
+    1. Generally looks good, just need to refine and merge.
 
 ### Core team sync 2026-04-06 (15:00 UTC)
 
@@ -40,7 +49,7 @@ If you are an active contributor and on the invite, you can add items here to be
 
 ### Core team sync 2026-03-30 (15:00 UTC)
 1. 9.1/unstable status (TL;DR many failed tests - https://github.com/valkey-io/valkey/actions/runs/23722657826)
-    1. 
+    1. Reviewed the status. Key PRs to merge are the queue improvements.
 1. Discuss Valkey-Skills repo: https://github.com/avifenesh/valkey-skills/
     1. Follow up with Avi about: 1) What is the governance structure. 2) What are the specific end users that we are targeting 3) What specific initial recommendations should we be doing.
 
