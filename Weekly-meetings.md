@@ -21,6 +21,7 @@ If you are an active contributor and on the invite, you can add items here to be
 
 ### Core Team Sync 2026-04-27 (15:00 UTC)
 1. https://github.com/valkey-io/valkey/issues/2991 - Can we major-decision approve the opt-in solution to MOVE keyless readonly commands? 
+2. https://github.com/valkey-io/valkey/pull/3522 - major decision pending
 
 ## Past meetings
 
