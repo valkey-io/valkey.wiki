@@ -19,6 +19,8 @@ Meeting notes are sometimes posted as bullets under each discussion point, but t
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite.
 
+### Core Team Sync 2026-04-27 (15:00 UTC)
+1. https://github.com/valkey-io/valkey/issues/2991 - Can we major-decision approve the opt-in solution to MOVE keyless readonly commands? 
 
 ## Past meetings
 
