@@ -21,6 +21,7 @@ If you are an active contributor and on the invite, you can add items here to be
 
 ### Core Team Sync 2026-05-11 (15:00 UTC)
 1. https://github.com/valkey-io/valkey/issues/3403 - Support dual certificates (PQC and RSA)
+1. https://github.com/valkey-io/valkey/pull/3646 - major decision, change default config value for commandlog to gain performance back.
 
 ## Past meetings
 
