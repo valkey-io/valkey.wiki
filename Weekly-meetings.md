@@ -19,12 +19,15 @@ Meeting notes are sometimes posted as bullets under each discussion point, but t
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite.
 
+### Core Team Sync 2026-05-18 (15:00 UTC)
+1. https://github.com/valkey-io/valkey/pull/3676. Trigger cluster state update immediately when cluster-require-full-coverage changes
+
+## Past meetings
+
 ### Core Team Sync 2026-05-11 (15:00 UTC)
 1. https://github.com/valkey-io/valkey/issues/3403 - Support dual certificates (PQC and RSA)
 2. https://github.com/valkey-io/valkey/pull/3646 - major decision, change default config value for commandlog to gain performance back.
 3. https://github.com/valkey-io/valkey/issues/3429. [BUG] Stream commands missing signalModifiedKey calls
-
-## Past meetings
 
 ### Core Team Sync 2026-05-04 (15:00 UTC)
 1. https://github.com/valkey-io/valkey/pull/3565 - major decision pending
