@@ -21,7 +21,6 @@ If you are an active contributor and on the invite, you can add items here to be
 
 ### Core Team Sync 2026-05-18 (15:00 UTC)
 1. Valkey 9.1 go/no-go: https://github.com/orgs/valkey-io/projects/41/views/1
-1. https://github.com/valkey-io/valkey/pull/3676. Trigger cluster state update immediately when cluster-require-full-coverage changes
 
 ## Past meetings
 
