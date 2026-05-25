@@ -18,6 +18,7 @@ Meeting notes are sometimes posted as bullets under each discussion point, but t
 ## Next agendas
 
 If you are an active contributor and on the invite, you can add items here to be discussed in the next invite.
+1. Introducing inline compression - https://github.com/valkey-io/valkey/issues/3423
 
 ### Core Team Sync 2026-05-25 (15:00 UTC)
 1. Allow to restrict user authentication to external authentication module   https://github.com/valkey-io/valkey/issues/2203 
