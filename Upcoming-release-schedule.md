@@ -3,7 +3,6 @@ Upcoming major and minor releases are typically spaced 6 months apart. Dates are
 
 | Version Release | New Feature cut-off (initial RC) | Target GA
 | -- | -- | --
-| Valkey 9.1 | 2026-03-11 | 2026-05-12
 | Valkey 10.0 | 2026-08-12 (tentative) | 2026-10-15 (tentative)
 
 
