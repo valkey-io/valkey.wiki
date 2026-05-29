@@ -24,11 +24,14 @@ If you are an active contributor and on the invite, you can add items here to be
 1. @stolkhulmx Will propose a strategy for ownership areas to help encourage new folks.
 2. @madolson Will propose a strategy for "Doing less with Less" and saying no more. Also will propose assigning a TSC for major decision shepherd.
 
-### Core Team Sync 2026-05-25 (15:00 UTC)
-1. Allow to restrict user authentication to external authentication module   https://github.com/valkey-io/valkey/issues/2203
-    1. https://github.com/valkey-io/valkey/issues/2203#issuecomment-4535460112
+### Core Team Sync 2026-06-01 (15:00 UTC)
+1. ACL Group. https://github.com/valkey-io/valkey/issues/3726 
 
 ## Past meetings
+
+### Core Team Sync 2026-05-25 (15:00 UTC)
+1. Allow to restrict user authentication to external authentication module   https://github.com/valkey-io/valkey/issues/2203
+1. https://github.com/valkey-io/valkey/issues/2203#issuecomment-4535460112
 
 ### Core Team Sync 2026-05-18 (15:00 UTC)
 1. Valkey 9.1 go/no-go: https://github.com/orgs/valkey-io/projects/41/views/1
