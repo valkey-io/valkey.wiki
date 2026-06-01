@@ -24,8 +24,8 @@ If you are an active contributor you can add items here to be discussed in the n
 2. @madolson Will propose a strategy for "Doing less with Less" and saying no more. Also will propose assigning a TSC for major decision shepherd.
 
 ### Core Team Sync 2026-06-01 (15:00 UTC)
-1. ACL Group. https://github.com/valkey-io/valkey/issues/3726 
 1. Inline compression - https://github.com/valkey-io/valkey/issues/3423
+1. ACL Group. https://github.com/valkey-io/valkey/issues/3726 
 1. Hot key observability HLD review - Lets agree on the interface, commands highlevel algorithem and limitaitons.
 
 ## Past meetings
