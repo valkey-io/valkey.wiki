@@ -27,6 +27,7 @@ If you are an active contributor you can add items here to be discussed in the n
 1. Inline compression - https://github.com/valkey-io/valkey/issues/3423
 1. ACL Group. https://github.com/valkey-io/valkey/issues/3726 
 1. Hot key observability HLD review - Lets agree on the interface, commands highlevel algorithem and limitaitons.
+1. Fix cluster AUX-field control-character and delimiter injection [#3848](https://github.com/valkey-io/valkey/pull/3848) - backport or not?
 
 ## Past meetings
 
