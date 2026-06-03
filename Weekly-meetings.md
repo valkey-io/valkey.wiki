@@ -23,6 +23,9 @@ If you are an active contributor you can add items here to be discussed in the n
 1. @stolkhulmx Will propose a strategy for ownership areas to help encourage new folks.
 2. @madolson Will propose a strategy for "Doing less with Less" and saying no more. Also will propose assigning a TSC for major decision shepherd.
 
+## Core Team Sync 2026-06-08 (15:00 UTC)
+1. CLUSTER SHARDS compatibility issue - https://github.com/valkey-io/valkey/issues/3909
+
 ### Core Team Sync 2026-06-01 (15:00 UTC)
 1. Inline compression - https://github.com/valkey-io/valkey/issues/3423
 1. ACL Group. https://github.com/valkey-io/valkey/issues/3726 
