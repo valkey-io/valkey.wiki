@@ -27,6 +27,7 @@ If you are an active contributor you can add items here to be discussed in the n
 1. CLUSTER SHARDS compatibility issue - https://github.com/valkey-io/valkey/issues/3909
 1. DB-level ACL breaking ACL LIST compatibility - https://github.com/valkey-io/valkey/issues/3915
 1. A/A design discussion - https://github.com/valkey-io/valkey/issues/512
+1. QoS based on Trusted Sources - https://github.com/valkey-io/valkey/issues/3927
 
 ### Core Team Sync 2026-06-01 (15:00 UTC)
 1. Inline compression - https://github.com/valkey-io/valkey/issues/3423
