@@ -30,12 +30,12 @@ If you are an active contributor you can add items here to be discussed in the n
 1. A/A design discussion - https://github.com/valkey-io/valkey/issues/512
 1. QoS based on Trusted Sources - https://github.com/valkey-io/valkey/issues/3927
 
+## Past meetings
+
 ### Core Team Sync 2026-06-01 (15:00 UTC)
 1. Inline compression - https://github.com/valkey-io/valkey/issues/3423
 1. ACL Group. https://github.com/valkey-io/valkey/issues/3726 
 1. Fix cluster AUX-field control-character and delimiter injection [#3848](https://github.com/valkey-io/valkey/pull/3848) - backport or not?
-
-## Past meetings
 
 ### Core Team Sync 2026-05-25 (15:00 UTC)
 1. Allow to restrict user authentication to external authentication module   https://github.com/valkey-io/valkey/issues/2203
