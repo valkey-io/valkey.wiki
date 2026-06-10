@@ -25,6 +25,7 @@ If you are an active contributor you can add items here to be discussed in the n
 
 ### Core Team Sync 2026-06-15 (15:00 UTC)
 1. QoS based on Trusted Sources - https://github.com/valkey-io/valkey/issues/3927
+2. Steady-state replication throttle - https://github.com/valkey-io/valkey/issues/3963
 
 ### Core Team Sync 2026-06-08 (15:00 UTC)
 1. Hot key observability HLD review - Lets agree on the interface, commands highlevel algorithem and limitaitons. - https://github.com/valkey-io/valkey/pull/3708
