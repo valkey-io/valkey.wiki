@@ -2,7 +2,7 @@
 
 The Valkey community hosts a weekly meeting to discuss any topic that requires an online discussion. The meeting is every Monday at 8:00 Pacific time. (16:00 or 15:00 UTC). You can find the link and the exact details of the upcoming meetings here: https://zoom-lfx.platform.linuxfoundation.org/meetings/valkey?view=week.
 
-Anyone is welcome to come and participate in the meeting. If you have a topic you would like to discuss, please add it under the [Next Agenda](https://github.com/valkey-io/valkey/wiki/Weekly-meeting#next-agenda) section in the following format. The discussion must include a link to the relevant pull request or issue to be discussed, we will not review topics that have not been previously discussed in the community.
+Anyone is welcome to come and participate in the meeting. If you have a topic you would like to discuss, please add it under the [Next Agenda](https://github.com/valkey-io/valkey/wiki/Weekly-meetings#next-agendas) section in the following format. The discussion must include a link to the relevant pull request or issue to be discussed, we will not review topics that have not been previously discussed in the community.
 
 ## Format and introduction
 
@@ -23,12 +23,11 @@ If you are an active contributor you can add items here to be discussed in the n
 1. @stolkhulmx Will propose a strategy for ownership areas to help encourage new folks.
 2. @madolson Will propose a strategy for "Doing less with Less" and saying no more. Also will propose assigning a TSC for major decision shepherd.
 
+## Past meetings
+
 ### Core Team Sync 2026-06-15 (15:00 UTC)
 1. QoS based on Trusted Sources - https://github.com/valkey-io/valkey/issues/3927
 2. Steady-state replication throttle - https://github.com/valkey-io/valkey/issues/3963
-
-## Past meetings
-
 
 ### Core Team Sync 2026-06-08 (15:00 UTC)
 1. Hot key observability HLD review - Lets agree on the interface, commands highlevel algorithem and limitaitons. - https://github.com/valkey-io/valkey/pull/3708
