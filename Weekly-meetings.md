@@ -22,6 +22,7 @@ If you are an active contributor you can add items here to be discussed in the n
 ### Core Team Sync 2026-06-22 (15:00 UTC)
 1. @stolkhulmx Will propose a strategy for ownership areas to help encourage new folks.
 2. @madolson Will propose a strategy for "Doing less with Less" and saying no more. Also will propose assigning a TSC for major decision shepherd.
+3. https://github.com/valkey-io/valkey/pull/3880 - per slot memory stats by @eifrah-aws
 
 ## Past meetings
 
