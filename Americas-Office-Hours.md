@@ -1,6 +1,4 @@
-This page is for tracking requests for reviews to be done during the North and South Americas (NAMER) office hours. The meeting is hosted on Thursday at 3pm Pacific Time. You can use this time to ask low or high level questions about Valkey, how to get involved, or really anything. You don't need to come prepared, but priority is given to those who add their topic ahead of time.
-
-Anyone is welcome to come and participate in the meeting. If you have a topic you would like to discuss, please add it under the [Next Agenda](https://github.com/valkey-io/valkey/wiki/Weekly-meetings#next-agendas) section in the following format. The discussion must include a link to the relevant pull request or issue to be discussed, we will not review topics that have not been previously discussed in the community.
+This page is for tracking requests for reviews to be done during the North and South Americas (NAMER) office hours. The meeting is hosted on Thursday at 3pm Pacific Time. You can use this time to ask low or high level questions about Valkey, how to get involved, or really anything. You don't need to come prepared, but priority is given to those who add their topic ahead of time. You can find the meeting link here: https://zoom-lfx.platform.linuxfoundation.org/meetings/valkey?view=week
 
 ## Format and introduction
 
