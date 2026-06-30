@@ -19,6 +19,8 @@ Meeting notes are sometimes posted as bullets under each discussion point, but t
 
 If you are an active contributor you can add items here to be discussed in the next invite. If you are a new contributor, please make sure you have opened an issue or pull request. A member of the community will talk you through the expectations for the meeting.
 
+1. https://github.com/valkey-io/valkey/pull/3986 - Do not count key misses for EXISTS command
+
 ### Core Team Sync 2026-06-29 (15:00 UTC)
 1. https://github.com/valkey-io/valkey/issues/4062 - Will propose a strategy for "Doing less with Less" and saying no more. Also will propose assigning a TSC for major decision shepherd.
 
