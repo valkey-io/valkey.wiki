@@ -23,7 +23,7 @@ If you are an active contributor you can add items here to be discussed in the n
 
 1. https://github.com/valkey-io/valkey/pull/3986 - Do not count key misses for EXISTS command
 2. https://github.com/valkey-io/valkey/pull/3708 - lets close on top-keys analysis. the author addressed the PR comments and provided updated benchmark results
-3. https://github.com/valkey-io/valkey/pull/3911 - Can we get major decision on making lightweight VM_CallArgv API?
+3. https://github.com/valkey-io/valkey/pull/3911 - Can we get major decision on making lightweight VM_CallArgv API public?
 
 ## Past meetings
 
