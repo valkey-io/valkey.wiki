@@ -24,8 +24,6 @@ If you are an active contributor you can add items here to be discussed in the n
 
 1. https://github.com/valkey-io/valkey-doc/pull/454 - Forkless operations: documentation page for review. Forkless save is already in progress on the forkless branch; this doc introduces the full picture including forkless full sync (which is next in turn) with inline replication (`RDB_OPCODE_UPDATE`), and includes performance comparisons with fork-based operations. Looking for feedback on the approach before sync PRs land.
 
-1. 
-
 ## Past meetings
 
 ### Core Team Sync 2026-07-05 (15:00 UTC)
