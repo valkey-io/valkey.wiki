@@ -19,13 +19,20 @@ Meeting notes are sometimes posted as bullets under each discussion point, but t
 
 If you are an active contributor you can add items here to be discussed in the next invite. If you are a new contributor, please make sure you have opened an issue or pull request. A member of the community will talk you through the expectations for the meeting.
 
+
+### Core Team Sync 2026-07-12 (15:00 UTC)
+
+1. https://github.com/valkey-io/valkey-doc/pull/454 - Forkless operations: documentation page for review. Forkless save is already in progress on the forkless branch; this doc introduces the full picture including forkless full sync (which is next in turn) with inline replication (`RDB_OPCODE_UPDATE`), and includes performance comparisons with fork-based operations. Looking for feedback on the approach before sync PRs land.
+
+1. 
+
+## Past meetings
+
 ### Core Team Sync 2026-07-05 (15:00 UTC)
 
 1. https://github.com/valkey-io/valkey/pull/3986 - Do not count key misses for EXISTS command
 2. https://github.com/valkey-io/valkey/pull/3708 - lets close on top-keys analysis. the author addressed the PR comments and provided updated benchmark results
 3. https://github.com/valkey-io/valkey/pull/3911 - Can we get major decision on making lightweight VM_CallArgv API public?
-
-## Past meetings
 
 ### Core Team Sync 2026-06-29 (15:00 UTC)
 1. https://github.com/valkey-io/valkey/issues/4062 - Will propose a strategy for "Doing less with Less" and saying no more. Also will propose assigning a TSC for major decision shepherd.
