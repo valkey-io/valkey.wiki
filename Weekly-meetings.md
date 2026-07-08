@@ -22,7 +22,8 @@ If you are an active contributor you can add items here to be discussed in the n
 
 ### Core Team Sync 2026-07-12 (15:00 UTC)
 
-1. https://github.com/valkey-io/valkey-doc/pull/454 - Forkless operations: documentation page for review. Forkless save is already in progress on the forkless branch; this doc introduces the full picture including forkless full sync (which is next in turn) with inline replication (`RDB_OPCODE_UPDATE`), and includes performance comparisons with fork-based operations. Looking for feedback on the approach before sync PRs land.
+   
+1. https://github.com/valkey-io/valkey-doc/pull/454 - Forkless: created a centralized documentation page for forkless operations, covering all aspects delivered and in progress. Wanted to confirm this is the format and place we want for documenting the project.
 2. https://github.com/valkey-io/valkey/issues/3983 - Disabling default user results in silent data loss with AOF
 
 ## Past meetings
