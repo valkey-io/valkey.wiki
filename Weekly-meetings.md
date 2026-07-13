@@ -20,12 +20,13 @@ Meeting notes are sometimes posted as bullets under each discussion point, but t
 If you are an active contributor you can add items here to be discussed in the next invite. If you are a new contributor, please make sure you have opened an issue or pull request. A member of the community will talk you through the expectations for the meeting.
 
 
-### Core Team Sync 2026-07-12 (15:00 UTC)
+### Core Team Sync 2026-07-13 (15:00 UTC)
 
    
 1. https://github.com/valkey-io/valkey-doc/pull/454 - Forkless: created a centralized documentation page for forkless operations, covering all aspects delivered and in progress. Wanted to confirm this is the format and place we want for documenting the project.
 2. https://github.com/valkey-io/valkey/issues/3983 - Disabling default user results in silent data loss with AOF
 3. https://github.com/valkey-io/valkey/pull/3565 - AOF data integrity check followup
+4. https://github.com/valkey-io/valkey/pull/3212 - efficiency improvements for HFE of small hashes - discuss rdb version bump
 
 ## Past meetings
 
