@@ -25,6 +25,7 @@ If you are an active contributor you can add items here to be discussed in the n
    
 1. https://github.com/valkey-io/valkey-doc/pull/454 - Forkless: created a centralized documentation page for forkless operations, covering all aspects delivered and in progress. Wanted to confirm this is the format and place we want for documenting the project.
 2. https://github.com/valkey-io/valkey/issues/3983 - Disabling default user results in silent data loss with AOF
+3. https://github.com/valkey-io/valkey/pull/3565 - AOF data integrity check followup
 
 ## Past meetings
 
