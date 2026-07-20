@@ -19,6 +19,8 @@ Meeting notes are sometimes posted as bullets under each discussion point, but t
 
 If you are an active contributor you can add items here to be discussed in the next invite. If you are a new contributor, please make sure you have opened an issue or pull request. A member of the community will talk you through the expectations for the meeting.
 
+### Core Team Sync 2026-07-13 (15:00 UTC)
+1. Go over the plan for 9.2/10.0 https://github.com/valkey-io/valkey/issues/4218
 
 ### Core Team Sync 2026-07-13 (15:00 UTC)
 
