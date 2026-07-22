@@ -23,6 +23,7 @@ If you are an active contributor you can add items here to be discussed in the n
 1. Discuss data tiering
 2. https://github.com/valkey-io/valkey/pull/4197 - A new metric `primary_last_full_sync_duration_ms` to track the most recent full sync duration
 3. https://github.com/valkey-io/valkey/issues/2392 - Discuss Atomic Slot Migration AUTH
+4. https://github.com/valkey-io/valkey/issues/3062 - Major decision on new repo for Lua 5.5 module
 
 ### Core Team Sync 2026-07-20 (15:00 UTC)
 1. Go over the plan for 9.2/10.0 https://github.com/valkey-io/valkey/issues/4218
