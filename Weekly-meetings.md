@@ -26,6 +26,10 @@ If you are an active contributor you can add items here to be discussed in the n
 4. https://github.com/valkey-io/valkey/issues/3062 - Major decision on new repo for Lua 5.5 module
 5. https://github.com/valkey-io/valkey/pull/3940 - Nested prefetching for hash and zset inner hashtables and https://github.com/valkey-io/valkey/pull/3389 - Optimize multi key commands prefetching
 
+4. https://github.com/valkey-io/valkey/pull/3212 - efficiency improvements for HFE of small hashes - discuss rdb version bump
+
+## Past meetings
+
 ### Core Team Sync 2026-07-20 (15:00 UTC)
 1. Go over the plan for 9.2/10.0 https://github.com/valkey-io/valkey/issues/4218
 
@@ -34,9 +38,6 @@ If you are an active contributor you can add items here to be discussed in the n
 1. https://github.com/valkey-io/valkey-doc/pull/454 - Forkless: created a centralized documentation page for forkless operations, covering all aspects delivered and in progress. Wanted to confirm this is the format and place we want for documenting the project.
 2. https://github.com/valkey-io/valkey/issues/3983 - Disabling default user results in silent data loss with AOF
 3. https://github.com/valkey-io/valkey/pull/3565 - AOF data integrity check followup
-4. https://github.com/valkey-io/valkey/pull/3212 - efficiency improvements for HFE of small hashes - discuss rdb version bump
-
-## Past meetings
 
 ### Core Team Sync 2026-07-05 (15:00 UTC)
 
