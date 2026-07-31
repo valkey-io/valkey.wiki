@@ -19,6 +19,9 @@ Meeting notes are sometimes posted as bullets under each discussion point, but t
 
 If you are an active contributor you can add items here to be discussed in the next invite. If you are a new contributor, please make sure you have opened an issue or pull request. A member of the community will talk you through the expectations for the meeting.
 
+### Core Team Sync 2026-08-03 (15:00 UTC)
+1. Discuss WBL durability PR details and get final sign-off (for 9.2? or no): https://github.com/valkey-io/valkey/pull/3381
+
 ### Core Team Sync 2026-07-27 (15:00 UTC)
 1. Discuss data tiering - https://github.com/dubey02/valkey-data-tiering/blob/unstable/design-docs/data-tiering/valkey-data-tiering-tsc-alignment.md
 2. https://github.com/valkey-io/valkey/issues/2392 - Discuss Atomic Slot Migration AUTH
