@@ -21,14 +21,15 @@ If you are an active contributor you can add items here to be discussed in the n
 
 ### Core Team Sync 2026-08-03 (15:00 UTC)
 1. Discuss WBL durability PR details and get final sign-off (for 9.2? or no): https://github.com/valkey-io/valkey/pull/3381
+2. https://github.com/valkey-io/valkey/pull/3212 - efficiency improvements for HFE of small hashes - discuss rdb version bump
+3. https://github.com/valkey-io/valkey/pull/4197 - A new metric `primary_last_full_sync_duration_ms` to track the most recent full sync duration
 
 ### Core Team Sync 2026-07-27 (15:00 UTC)
 1. Discuss data tiering - https://github.com/dubey02/valkey-data-tiering/blob/unstable/design-docs/data-tiering/valkey-data-tiering-tsc-alignment.md
 2. https://github.com/valkey-io/valkey/issues/2392 - Discuss Atomic Slot Migration AUTH
 3. https://github.com/valkey-io/valkey/issues/3062 - Major decision on new repo for Lua 5.5 module
 4. https://github.com/valkey-io/valkey/pull/3940 - Nested prefetching for hash and zset inner hashtables and https://github.com/valkey-io/valkey/pull/3389 - Optimize multi key commands prefetching
-5. https://github.com/valkey-io/valkey/pull/3212 - efficiency improvements for HFE of small hashes - discuss rdb version bump
-6. https://github.com/valkey-io/valkey/pull/4197 - A new metric `primary_last_full_sync_duration_ms` to track the most recent full sync duration
+
 
 ## Past meetings
 
