@@ -19,11 +19,18 @@ Meeting notes are sometimes posted as bullets under each discussion point, but t
 
 If you are an active contributor you can add items here to be discussed in the next invite. If you are a new contributor, please make sure you have opened an issue or pull request. A member of the community will talk you through the expectations for the meeting.
 
+### Core Team Sync 2026-08-10 (15:00 UTC)
+1. https://github.com/valkey-io/valkey/pull/3708/changes - Let's a final review of this. We talked about it last week.
+
 ### Core Team Sync 2026-08-03 (15:00 UTC)
 1. Discuss WBL durability PR details and get final sign-off (for 9.2? or no): https://github.com/valkey-io/valkey/pull/3381
   1. We will not hold the release for it, but if it get's reviewed and is safe in unstable as experimental we can merge it.
 2. https://github.com/valkey-io/valkey/pull/3212 - efficiency improvements for HFE of small hashes - discuss rdb version bump
+  1. Still trending for 9.2. Prefer to avoid bumping the RDB version, but needs help reviewing.
 3. https://github.com/valkey-io/valkey/pull/4197 - A new metric `primary_last_full_sync_duration_ms` to track the most recent full sync duration
+  1. Satheesha will follow up on providing more concrete use cases.
+4. https://github.com/valkey-io/valkey/pull/3721 - Should we backport on this.
+  1. Yes, we should.
 
 ### Core Team Sync 2026-07-27 (15:00 UTC)
 1. Discuss data tiering - https://github.com/dubey02/valkey-data-tiering/blob/unstable/design-docs/data-tiering/valkey-data-tiering-tsc-alignment.md
