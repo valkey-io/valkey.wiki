@@ -21,6 +21,7 @@ If you are an active contributor you can add items here to be discussed in the n
 
 ### Core Team Sync 2026-08-03 (15:00 UTC)
 1. Discuss WBL durability PR details and get final sign-off (for 9.2? or no): https://github.com/valkey-io/valkey/pull/3381
+  1. We will not hold the release for it, but if it get's reviewed and is safe in unstable as experimental we can merge it.
 2. https://github.com/valkey-io/valkey/pull/3212 - efficiency improvements for HFE of small hashes - discuss rdb version bump
 3. https://github.com/valkey-io/valkey/pull/4197 - A new metric `primary_last_full_sync_duration_ms` to track the most recent full sync duration
 
