@@ -24,6 +24,10 @@ If you are an active contributor you can add items here to be discussed in the n
 2. https://github.com/valkey-io/valkey/issues/4261 - minor change to add EXEC to commandlog.  Do we want this?
 3. https://github.com/valkey-io/valkey/issues/4276 - RFC to create Valkey-Samples project
 4. https://github.com/valkey-io/valkey/issues/4203 - Inconsistent behaviour for encodings
+5. https://github.com/valkey-io/valkey/issues/4373 - [NEW] Feature Request: Repo Taxonomy
+6. https://github.com/valkey-io/valkey/issues/4374 - [NEW] Feature Request: Probabilistic Modules
+
+
 
 ### Core Team Sync 2026-08-03 (15:00 UTC)
 1. Discuss WBL durability PR details and get final sign-off (for 9.2? or no): https://github.com/valkey-io/valkey/pull/3381
