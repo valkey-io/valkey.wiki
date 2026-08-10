@@ -19,6 +19,10 @@ Meeting notes are sometimes posted as bullets under each discussion point, but t
 
 If you are an active contributor you can add items here to be discussed in the next invite. If you are a new contributor, please make sure you have opened an issue or pull request. A member of the community will talk you through the expectations for the meeting.
 
+### Core Team Sync 2027-02-XX (15:00 UTC)
+1. https://github.com/valkey-io/valkey/issues/4276 - RFC to create Valkey-Samples project
+
+
 ### Core Team Sync 2026-08-10 (15:00 UTC)
 1. https://github.com/valkey-io/valkey/pull/3708/changes - Let's a final review of this. We talked about it last week.
 2. https://github.com/valkey-io/valkey/issues/4261 - minor change to add EXEC to commandlog.  Do we want this?
