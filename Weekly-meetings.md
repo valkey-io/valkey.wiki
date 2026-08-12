@@ -24,6 +24,8 @@ If you are an active contributor you can add items here to be discussed in the n
 
 ### Core Team Sync 2026-08-17 (15:00 UTC)
 1. Discuss WBL durability PR details and get final sign-off (for 9.2? or no): https://github.com/valkey-io/valkey/pull/3381
+1. Steady-State Replication Throttling, decision signoff for 9.2: https://github.com/valkey-io/valkey/pull/4356
+1. Forkless Save, Merge of `forkless` branch to unstable is pending:  (PR TBD)
 
 ### Core Team Sync 2026-08-10 (15:00 UTC)
 1. https://github.com/valkey-io/valkey/pull/3708/changes - Let's a final review of this. We talked about it last week.
