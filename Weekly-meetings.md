@@ -22,6 +22,9 @@ If you are an active contributor you can add items here to be discussed in the n
 ### Core Team Sync 2027-02-XX (15:00 UTC)
 1. https://github.com/valkey-io/valkey/issues/4276 - RFC to create Valkey-Samples project
 
+### Core Team Sync 2026-08-24 (15:00 UTC)
+1. Forkless Save, Merge of `forkless` branch to unstable is pending: https://github.com/valkey-io/valkey/pull/4460.  An extensive list of surface impact has been raised by Jacob on the PR.  This will take some time to discuss.
+
 ### Core Team Sync 2026-08-17 (15:00 UTC)
 1. Discuss WBL durability PR details and get final sign-off (for 9.2? or no): https://github.com/valkey-io/valkey/pull/3381
 1. Steady-State Replication Throttling, decision signoff for 9.2: https://github.com/valkey-io/valkey/pull/4356
