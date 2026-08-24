@@ -22,6 +22,10 @@ If you are an active contributor you can add items here to be discussed in the n
 ### Core Team Sync 2027-02-XX (15:00 UTC)
 1. https://github.com/valkey-io/valkey/issues/4276 - RFC to create Valkey-Samples project
 
+### Core Team Sync 2026-08-31 (15:00 UTC)
+1. https://github.com/valkey-io/valkey/issues/4508 - Create langchainjs-valkey project
+2. https://github.com/valkey-io/valkey/issues/4508 - Create n8n-nodes-valkey project
+
 ### Core Team Sync 2026-08-24 (15:00 UTC)
 1. Forkless Save, Merge of `forkless` branch to unstable is pending: https://github.com/valkey-io/valkey/pull/4460.  An extensive list of surface impact has been raised by Jacob on the PR.  This will take some time to discuss.
 2. New Radix Tree data type for KV Cache placement index (major decision): https://github.com/valkey-io/valkey/pull/4506. @yangbodong22011 is actively working on the implementation and coordinating with the SGLang community on design alignment.
