@@ -22,6 +22,12 @@ If you are an active contributor you can add items here to be discussed in the n
 ### Core Team Sync 2027-02-XX (15:00 UTC)
 1. https://github.com/valkey-io/valkey/issues/4276 - RFC to create Valkey-Samples project
 
+### Core Team Sync 2026-09-07 (15:00 UTC)
+
+1. https://github.com/valkey-io/valkey/pull/4076/ – Prioritized connections (cluster, replication): Finalize user-facing changes (config, INFO fields)
+
+## Past meetings
+
 ### Core Team Sync 2026-08-31 (15:00 UTC)
 1. Discuss WBL durability PR details and get final sign-off (for 9.2? or no): https://github.com/valkey-io/valkey/pull/3381
 2. https://github.com/valkey-io/valkey/issues/4508 - Create langchainjs-valkey project
@@ -58,9 +64,6 @@ If you are an active contributor you can add items here to be discussed in the n
 2. https://github.com/valkey-io/valkey/issues/2392 - Discuss Atomic Slot Migration AUTH
 3. https://github.com/valkey-io/valkey/issues/3062 - Major decision on new repo for Lua 5.5 module
 4. https://github.com/valkey-io/valkey/pull/3940 - Nested prefetching for hash and zset inner hashtables and https://github.com/valkey-io/valkey/pull/3389 - Optimize multi key commands prefetching
-
-
-## Past meetings
 
 ### Core Team Sync 2026-07-20 (15:00 UTC)
 1. Go over the plan for 9.2/10.0 https://github.com/valkey-io/valkey/issues/4218
