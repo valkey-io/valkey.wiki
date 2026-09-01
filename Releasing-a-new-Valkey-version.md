@@ -31,15 +31,7 @@ Start by coping this checklist into a new issue with the title of the release yo
      git tag -m "Documentation for Valkey 9.1.0" 9.1.0
      git push origin 9.1.0
      ```
-- [ ] 9. **Patch Only** Doc repo tag:
-     Patch versions normally don't include any doc changes. Just add a tag pointing to the same commit as the previous tag, e.g.
-     ```
-     git tag 8.1.5 8.1.4
-     git push origin 8.1.5
-     ```
-     Note: Our docs are not versioned, but we tag it anyway whenever we release a new version to get reproducible builds. This was requested by the Fedora packagers.
-doc/blob/main/topics/releases.md#list-of-supported-versions)
-- [ ] 10. **Patch only** Move the released PRs from *To be backported* to *Done* in the project board.
-- [ ] 11. **RC2 only** Adjust project board workflow. If there is a rule to automatically move merged PRs to *Done*, change it so a merged PR is moved to *To be backported* instead. Create the *To be backported* column if needed.
+- [ ] 9. **Patch only** Move the released PRs from *To be backported* to *Done* in the project board.
+- [ ] 10. **RC2 only** Adjust project board workflow. If there is a rule to automatically move merged PRs to *Done*, change it so a merged PR is moved to *To be backported* instead. Create the *To be backported* column if needed.
 
 (This checklist was sourced from the Valkey Wiki: https://github.com/valkey-io/valkey/wiki/Releasing-a-new-Valkey-version)
