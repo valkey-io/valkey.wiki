@@ -24,7 +24,8 @@ If you are an active contributor you can add items here to be discussed in the n
 
 ### Core Team Sync 2026-09-07 (15:00 UTC)
 
-1. https://github.com/valkey-io/valkey/pull/4076/ – Prioritized connections (cluster, replication): Finalize user-facing changes (config, INFO fields)
+1. https://github.com/valkey-io/valkey/pull/4076 – QoS / Prioritized connections (cluster, replication): Finalize user-facing changes (config, INFO fields)
+2. https://github.com/valkey-io/valkey/pull/4128 – `VM_IncrExternalMemory` and `VM_DecrExternalMemory`
 
 ## Past meetings
 
