@@ -31,8 +31,10 @@ If you are an active contributor you can add items here to be discussed in the n
 
 ### Core Team Sync 2026-08-31 (15:00 UTC)
 1. Discuss WBL durability PR details and get final sign-off (for 9.2? or no): https://github.com/valkey-io/valkey/pull/3381
+    1. Not for 9.2. Merge after the rc1 cutoff, targeting 10.0. We want the complete feature with the followups done, not just a debug flag.
 2. https://github.com/valkey-io/valkey/issues/4508 - Create langchainjs-valkey project
-3. https://github.com/valkey-io/valkey/issues/4508 - Create n8n-nodes-valkey project
+    1. Approved, go ahead and create the repo.
+3. https://github.com/valkey-io/valkey/issues/4509 - Create n8n-nodes-valkey project
 
 ### Core Team Sync 2026-08-24 (15:00 UTC)
 1. Forkless Save, Merge of `forkless` branch to unstable is pending: https://github.com/valkey-io/valkey/pull/4460.  An extensive list of surface impact has been raised by Jacob on the PR.  This will take some time to discuss.
