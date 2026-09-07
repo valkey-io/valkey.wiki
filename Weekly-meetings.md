@@ -31,6 +31,7 @@ If you are an active contributor you can add items here to be discussed in the n
 5. https://github.com/valkey-io/valkey/issues/3423 – Inline in-memory value compression. 9.2 flagship in #4218. Does the compression interface land for 9.2, or wait to be unified with the SSD tiering interface?
 6. https://github.com/valkey-io/valkey/pull/4230 – `DENYOOM` on SUBSCRIBE/PSUBSCRIBE/SSUBSCRIBE/WATCH. Affects Sentinel's internal `__sentinel__:hello` subscription. Exempt internal channels or accept the break?
 7. https://github.com/valkey-io/valkey/pull/2275 – `keyspace-hits` / `keyspace-misses` per-slot fields in CLUSTER SLOT-STATS. No votes recorded.
+8. https://github.com/valkey-io/valkey/pull/3967 - ACL Role 
 
 ## Past meetings
 
