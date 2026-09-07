@@ -24,8 +24,13 @@ If you are an active contributor you can add items here to be discussed in the n
 
 ### Core Team Sync 2026-09-07 (15:00 UTC)
 
-1. https://github.com/valkey-io/valkey/pull/4076 – QoS / Prioritized connections (cluster, replication): Finalize user-facing changes (config, INFO fields)
-2. https://github.com/valkey-io/valkey/pull/4128 – `VM_IncrExternalMemory` and `VM_DecrExternalMemory`
+1. https://github.com/valkey-io/valkey/pull/4076 – QoS / Prioritized connections (cluster, replication): finalize user-facing changes (config name, `CLIENT` flag, `CLUSTER LINKS` field, `INFO` field prefix)
+2. https://github.com/valkey-io/valkey/pull/4128 – `VM_IncrExternalMemory` and `VM_DecrExternalMemory`. Naming is resolved, 3 votes recorded, no dissent. Vote to close it out.
+3. https://github.com/valkey-io/valkey/pull/3438 – Cluster bus I/O offload. 9.2 flagship in #4218, still `major-decision-pending` with no recorded votes. Open question is whether outbound connect offload lands here or as a follow-up.
+4. https://github.com/valkey-io/valkey/issues/3423 – Inline in-memory value compression. 9.2 flagship in #4218. Does the compression interface land for 9.2, or wait to be unified with the SSD tiering interface?
+5. https://github.com/valkey-io/valkey/pull/4506 – Radix tree data type, carried from 2026-08-24. `RAX*` prefix looks settled; open are the emptiness/NULL semantics (ties back to #68) and the `RAXMSET`/`RAXMGET` grammar.
+6. https://github.com/valkey-io/valkey/pull/4230 – `DENYOOM` on SUBSCRIBE/PSUBSCRIBE/SSUBSCRIBE/WATCH. Affects Sentinel's internal `__sentinel__:hello` subscription. Exempt internal channels or accept the break?
+7. https://github.com/valkey-io/valkey/pull/2275 – `keyspace-hits` / `keyspace-misses` per-slot fields in CLUSTER SLOT-STATS. No votes recorded.
 
 ## Past meetings
 
