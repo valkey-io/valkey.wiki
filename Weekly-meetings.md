@@ -22,6 +22,9 @@ If you are an active contributor you can add items here to be discussed in the n
 ### Core Team Sync 2027-02-XX (15:00 UTC)
 1. https://github.com/valkey-io/valkey/issues/4276 - RFC to create Valkey-Samples project
 
+### Core Team Sync 2026-09-21 (15:00 UTC)
+1. @kevinmcgehee and @KarthikSubbarao: Proposal for a large object module, supporting both RDMA transfer and NVMe tiering
+
 ### Core Team Sync 2026-09-07 (15:00 UTC)
 
 1. https://github.com/valkey-io/valkey/pull/4076  and https://github.com/valkey-io/valkey/pull/4005 – QoS / Prioritized connections (cluster, replication): finalize user-facing changes (config name, `CLIENT` flag, `CLUSTER LINKS` field, `INFO` field prefix)
