@@ -24,7 +24,9 @@ If you are an active contributor you can add items here to be discussed in the n
 
 ### Core Team Sync 2026-09-21 (15:00 UTC)
 1. @kevinmcgehee and @KarthikSubbarao: Proposal for a large object module, supporting both RDMA transfer and NVMe tiering
-2. @roshkhatri: https://github.com/valkey-io/valkey/pull/3853 - Streaming Compression support for Replication - Decide on info field additions, configs naming.
+
+### Core Team Sync 2026-09-14 (15:00 UTC)
+1. @roshkhatri: https://github.com/valkey-io/valkey/pull/3853 - Streaming Compression support for Replication - Decide on info field additions, configs naming.
 
 ### Core Team Sync 2026-09-07 (15:00 UTC)
 
