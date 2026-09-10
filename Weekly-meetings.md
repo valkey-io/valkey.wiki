@@ -27,7 +27,7 @@ If you are an active contributor you can add items here to be discussed in the n
 
 ### Core Team Sync 2026-09-14 (15:00 UTC)
 1. @roshkhatri: https://github.com/valkey-io/valkey/pull/3853 - Streaming Compression support for Replication - Decide on info field additions, configs naming.
-2. Discuss upcoming 9.2 RC1 cutoff.  Outstanding issues?  Directives for RC1?
+2. Discuss upcoming 9.2 RC1 cutoff.  Outstanding issues?  Directives for RC1?  https://github.com/valkey-io/valkey/issues/4218
 
 ### Core Team Sync 2026-09-07 (15:00 UTC)
 
