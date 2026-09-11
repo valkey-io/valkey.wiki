@@ -31,6 +31,8 @@ If you are an active contributor you can add items here to be discussed in the n
 3. `DELEX key <IFEQ | IFNE> value` https://github.com/valkey-io/valkey/issues/4596
 4. Decide about the RAX type for 9.2. https://github.com/valkey-io/valkey/issues/4498
 
+## Past meetings
+
 ### Core Team Sync 2026-09-07 (15:00 UTC)
 
 1. https://github.com/valkey-io/valkey/pull/4076  and https://github.com/valkey-io/valkey/pull/4005 – QoS / Prioritized connections (cluster, replication): finalize user-facing changes (config name, `CLIENT` flag, `CLUSTER LINKS` field, `INFO` field prefix)
@@ -41,8 +43,6 @@ If you are an active contributor you can add items here to be discussed in the n
 6. https://github.com/valkey-io/valkey/pull/4230 – `DENYOOM` on SUBSCRIBE/PSUBSCRIBE/SSUBSCRIBE/WATCH. Affects Sentinel's internal `__sentinel__:hello` subscription. Exempt internal channels or accept the break?
 7. https://github.com/valkey-io/valkey/pull/2275 – `keyspace-hits` / `keyspace-misses` per-slot fields in CLUSTER SLOT-STATS. No votes recorded.
 8. https://github.com/valkey-io/valkey/pull/3967 - ACL Role 
-
-## Past meetings
 
 ### Core Team Sync 2026-08-31 (15:00 UTC)
 1. Discuss WBL durability PR details and get final sign-off (for 9.2? or no): https://github.com/valkey-io/valkey/pull/3381
