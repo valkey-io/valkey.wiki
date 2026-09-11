@@ -29,7 +29,7 @@ If you are an active contributor you can add items here to be discussed in the n
 1. @roshkhatri: https://github.com/valkey-io/valkey/pull/3853 - Streaming Compression support for Replication - Decide on info field additions, configs naming.
 2. Discuss upcoming 9.2 RC1 cutoff.  Outstanding issues?  Directives for RC1?  https://github.com/valkey-io/valkey/issues/4218
 3. `DELEX key <IFEQ | IFNE> value` https://github.com/valkey-io/valkey/issues/4596
-4. Decide about the RAX type for 9.2. https://github.com/valkey-io/valkey/issues/4498
+4. Decision about the RAX type for 9.2. [PR #4506](https://github.com/valkey-io/valkey/pull/4506) / [issue #4498](https://github.com/valkey-io/valkey/issues/4498)
 
 ## Past meetings
 
