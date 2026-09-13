@@ -30,6 +30,7 @@ If you are an active contributor you can add items here to be discussed in the n
 2. Discuss upcoming 9.2 RC1 cutoff.  Outstanding issues?  Directives for RC1?  https://github.com/valkey-io/valkey/issues/4218
 3. `DELEX key <IFEQ | IFNE> value` https://github.com/valkey-io/valkey/issues/4596
 4. Decision about the RAX type for 9.2. [PR #4506](https://github.com/valkey-io/valkey/pull/4506) / [issue #4498](https://github.com/valkey-io/valkey/issues/4498)
+5. Merge QoS [PR #4076](https://github.com/valkey-io/valkey/pull/4076) & Connection Reservation [PR #4005](https://github.com/valkey-io/valkey/pull/4005)
 
 ## Past meetings
 
