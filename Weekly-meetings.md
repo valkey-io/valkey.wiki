@@ -23,7 +23,13 @@ If you are an active contributor you can add items here to be discussed in the n
 1. https://github.com/valkey-io/valkey/issues/4276 - RFC to create Valkey-Samples project
 
 ### Core Team Sync 2026-09-21 (15:00 UTC)
+
+(Likely no TSC quorum present, so we'll probably not be able to take major decisions.)
+
 1. @kevinmcgehee and @KarthikSubbarao: Proposal for a large object module, supporting both RDMA transfer and NVMe tiering
+
+## Past meetings
+
 
 ### Core Team Sync 2026-09-14 (15:00 UTC)
 1. @roshkhatri: https://github.com/valkey-io/valkey/pull/3853 - Streaming Compression support for Replication - Decide on info field additions, configs naming.
@@ -35,8 +41,6 @@ If you are an active contributor you can add items here to be discussed in the n
    * `INCREX UBOUND/LBOUND/SATURATE` additional arguments missing in our INCREX command: https://github.com/valkey-io/valkey/pull/3253
 4. Decision about the RAX type for 9.2. [PR #4506](https://github.com/valkey-io/valkey/pull/4506) / [issue #4498](https://github.com/valkey-io/valkey/issues/4498)
 5. Merge QoS [PR #4076](https://github.com/valkey-io/valkey/pull/4076) & Connection Reservation [PR #4005](https://github.com/valkey-io/valkey/pull/4005)
-
-## Past meetings
 
 ### Core Team Sync 2026-09-07 (15:00 UTC)
 
