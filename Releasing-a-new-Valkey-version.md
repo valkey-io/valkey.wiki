@@ -6,7 +6,9 @@ Start by coping this checklist into a new issue with the title of the release yo
 
 - [ ] 1. Make sure all pull requests from the corresponding project are merged. 
     1. Example [9.0](https://github.com/orgs/valkey-io/projects/18/views/1). Use the filters to determine if everything is merged for the versions and release stage. For example, if you're launching `rc1` then you'll need to confirm that there are no remaining `Todo` or `In Progress` statues remaining on the board with the "Need by" set to `rc1`. Using the filter text would look like: `status:"In Progress",Todo need-by:rc1`
-- [ ] 2. **First release candidate of a version** Create a new release branch. We create branches for each major/minor, for example `7.2.0-rc1` will the branch create the branch name `7.2`, but `7.2.4` will use `7.2`
+- [ ] 2. **First release candidate of a version**:
+   - Create a new release branch. We create branches for each major/minor, for example `7.2.0-rc1` will the branch create the branch name `7.2`, but `7.2.4` will use `7.2`
+   - In the project board, change the automation so that merged PRs are moved to "To be backported" instead of to "Done". From now on, PRs merged to unstable will need to be backported to the release branch to be included in the release.
 - [ ] 3. Submit a new PR to the correct release branch that updates the [version.h](https://github.com/valkey-io/valkey/blob/unstable/src/version.h) file along with updating the [release notes](https://github.com/valkey-io/valkey/blob/7.2/00-RELEASENOTES).
     1. For generating release notes, one way to get all of the commits is to use the release tool (see the next step). You can specify two separate tags, and it will automatically print the name of the commits for each of the PRs that had a "release-notes" tag.
     2. Tag all TSC members for review.
