@@ -22,13 +22,17 @@ If you are an active contributor you can add items here to be discussed in the n
 ### Core Team Sync 2027-02-XX (15:00 UTC)
 1. https://github.com/valkey-io/valkey/issues/4276 - RFC to create Valkey-Samples project
 
+### Core Team Sync 2026-09-28 (15:00 UTC)
+
+1. Valkey-Proxy proposal (Lucas). 
+
+## Past meetings
+
 ### Core Team Sync 2026-09-21 (15:00 UTC)
 
 (Likely no TSC quorum present, so we'll probably not be able to take major decisions.)
 
 1. @kevinmcgehee and @KarthikSubbarao: https://github.com/valkey-io/valkey/issues/4743 - Proposal for a large object module, supporting both RDMA transfer and NVMe tiering
-
-## Past meetings
 
 
 ### Core Team Sync 2026-09-14 (15:00 UTC)
