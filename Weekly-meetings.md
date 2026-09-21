@@ -26,7 +26,7 @@ If you are an active contributor you can add items here to be discussed in the n
 
 (Likely no TSC quorum present, so we'll probably not be able to take major decisions.)
 
-1. @kevinmcgehee and @KarthikSubbarao: Proposal for a large object module, supporting both RDMA transfer and NVMe tiering
+1. @kevinmcgehee and @KarthikSubbarao: https://github.com/valkey-io/valkey/issues/4743 - Proposal for a large object module, supporting both RDMA transfer and NVMe tiering
 
 ## Past meetings
 
