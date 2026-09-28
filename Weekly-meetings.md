@@ -24,7 +24,8 @@ If you are an active contributor you can add items here to be discussed in the n
 
 ### Core Team Sync 2026-09-28 (15:00 UTC)
 
-1. Valkey-proxy: A Lightweight, High-Performance Proxy for Valkey/Redis Cluster https://github.com/valkey-io/valkey/issues/4761 
+1. Valkey-proxy: A Lightweight, High-Performance Proxy for Valkey/Redis Cluster https://github.com/valkey-io/valkey/issues/4761
+1. Add per command histograms to track the end to end latency - https://github.com/valkey-io/valkey/pull/4631 
 
 ## Past meetings
 
