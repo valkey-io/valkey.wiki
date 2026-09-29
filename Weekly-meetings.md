@@ -22,20 +22,29 @@ If you are an active contributor you can add items here to be discussed in the n
 ### Core Team Sync 2027-02-XX (15:00 UTC)
 1. https://github.com/valkey-io/valkey/issues/4276 - RFC to create Valkey-Samples project
 
+
+### Core Team Sync 2026-10-12 (15:00 UTC)
+
+1. PQC. https://github.com/valkey-io/valkey/pull/3717 (9.2-rc1) added below text in valkey.conf, which is wrong. Do we need another config for choosing the PQC algorithms?
+   ```
+   # The ordering of the primary and secondary certificate does not matter as
+   # the most secure one will be chosen automatically if supported on both the
+   # client and server.
+   ```
+
+### Core Team Sync 2026-10-05 (**CANCELLED**)
+
+## Past meetings
+
 ### Core Team Sync 2026-09-28 (15:00 UTC)
 
 1. House keeping: ValkeyConf and Valkey contributor summit.
 1. Valkey-proxy: A Lightweight, High-Performance Proxy for Valkey/Redis Cluster https://github.com/valkey-io/valkey/issues/4761
 1. Add per command histograms to track the end to end latency - https://github.com/valkey-io/valkey/pull/4631 
 
-## Past meetings
-
 ### Core Team Sync 2026-09-21 (15:00 UTC)
 
-(Likely no TSC quorum present, so we'll probably not be able to take major decisions.)
-
 1. @kevinmcgehee and @KarthikSubbarao: https://github.com/valkey-io/valkey/issues/4743 - Proposal for a large object module, supporting both RDMA transfer and NVMe tiering
-
 
 ### Core Team Sync 2026-09-14 (15:00 UTC)
 1. @roshkhatri: https://github.com/valkey-io/valkey/pull/3853 - Streaming Compression support for Replication - Decide on info field additions, configs naming.
