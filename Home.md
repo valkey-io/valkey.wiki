@@ -1,1 +1,1 @@
-Welcome to the valkey wiki!
+Welcome to the Valkey Wiki!
