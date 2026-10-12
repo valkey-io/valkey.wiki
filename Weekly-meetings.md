@@ -32,7 +32,10 @@ If you are an active contributor you can add items here to be discussed in the n
    ```
 
 ### Core Team Sync 2026-10-12 (15:00 UTC)
-2. Forkless save/sync: fallback to fork or not, change/rename some config?
+1. Forkless save/sync: fallback to fork or not, change/rename some config?
+  1. General alignment to make this a policy decision. (prefer-forkless, prefer-fork, require-fork, require-forkless). Name of the config (forkless-policy was the winner over having more). 
+    - The config is for on disk snapshots, sending the full snapshot for replication, or sending the slot migration.
+  2. For modules that don't support it, should we fail to load the module earlier? We'll define the exact behavior in the PR. This will get merged in or modified on the forkless PR (https://github.com/valkey-io/valkey/pull/4797) 
 
 ### Core Team Sync 2026-10-05 (**CANCELLED**)
 
