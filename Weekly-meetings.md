@@ -23,14 +23,15 @@ If you are an active contributor you can add items here to be discussed in the n
 1. https://github.com/valkey-io/valkey/issues/4276 - RFC to create Valkey-Samples project
 2. Forkless save/sync: fallback to fork or not, change/rename some config?
 
-### Core Team Sync 2026-10-12 (15:00 UTC)
-
+### Core Team Sync 2026-10-19 (15:00 UTC)
 1. PQC. https://github.com/valkey-io/valkey/pull/3717 (9.2-rc1) added below text in valkey.conf, which is wrong. Do we need another config for choosing the PQC algorithms?
    ```
    # The ordering of the primary and secondary certificate does not matter as
    # the most secure one will be chosen automatically if supported on both the
    # client and server.
    ```
+
+### Core Team Sync 2026-10-12 (15:00 UTC)
 2. Forkless save/sync: fallback to fork or not, change/rename some config?
 
 ### Core Team Sync 2026-10-05 (**CANCELLED**)
