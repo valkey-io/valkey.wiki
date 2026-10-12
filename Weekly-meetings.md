@@ -31,6 +31,7 @@ If you are an active contributor you can add items here to be discussed in the n
    # the most secure one will be chosen automatically if supported on both the
    # client and server.
    ```
+2. Forkless save/sync: fallback to fork or not, change/rename some config?
 
 ### Core Team Sync 2026-10-05 (**CANCELLED**)
 
