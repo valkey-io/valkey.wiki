@@ -21,7 +21,7 @@ If you are an active contributor you can add items here to be discussed in the n
 
 ### Core Team Sync 2027-02-XX (15:00 UTC)
 1. https://github.com/valkey-io/valkey/issues/4276 - RFC to create Valkey-Samples project
-
+2. Forkless save/sync: fallback to fork or not, change/rename some config?
 
 ### Core Team Sync 2026-10-12 (15:00 UTC)
 
