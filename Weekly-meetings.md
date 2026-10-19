@@ -33,7 +33,7 @@ If you are an active contributor you can add items here to be discussed in the n
    # the most secure one will be chosen automatically if supported on both the
    # client and server.
    ```
-2. PR 4054 / issue 3483: TSC left 'break it or define it' open in April, but the fix is ready so let's decide. The broader policy decision is "should we fix obvious bugs or keep legacy Redis behavior for compatibility?"  
+2. https://github.com/valkey-io/valkey/pull/4054 / issue 3483: TSC left 'break it or define it' open in April, but the fix is ready so let's decide. The broader policy decision is "should we fix obvious bugs or keep legacy Redis behavior for compatibility?"  
 3. Add CLUSTER MYSHARD to return the current shard’s ID, slot ranges, and nodes https://github.com/valkey-io/valkey/pull/4835.  
 
 ### Core Team Sync 2026-10-12 (15:00 UTC)
