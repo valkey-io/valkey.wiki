@@ -35,6 +35,7 @@ If you are an active contributor you can add items here to be discussed in the n
    ```
 2. https://github.com/valkey-io/valkey/pull/4054 / issue 3483: TSC left 'break it or define it' open in April, but the fix is ready so let's decide. The broader policy decision is "should we fix obvious bugs or keep legacy Redis behavior for compatibility?"  
 3. Add CLUSTER MYSHARD to return the current shard’s ID, slot ranges, and nodes https://github.com/valkey-io/valkey/pull/4835.  
+4. Review status for Forkless Sync (https://github.com/valkey-io/valkey/pull/4797)
 
 ### Core Team Sync 2026-10-12 (15:00 UTC)
 1. Forkless save/sync: fallback to fork or not, change/rename some config?
