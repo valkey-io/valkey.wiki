@@ -31,6 +31,7 @@ If you are an active contributor you can add items here to be discussed in the n
    - `prefer-fork`: Do we ever fallback to forkless? Skip this option?
    - `require-forkless`: Implies valkey never forks? Practically not possible until forkless ASM and AOF-rewrite are also supported. Defer introducing `require-forkless` until we support all of them?
    - Major decisions about forkless with/without RBB inline commands (forkless sync): https://github.com/valkey-io/valkey/issues/4220#issuecomment-6412079047
+4. Adopt modern Lua in 10.0 - https://github.com/valkey-io/valkey/issues/5028
 
 ### Core Team Sync 2026-10-19 (15:00 UTC)
 1. PQC. https://github.com/valkey-io/valkey/pull/3717 (9.2-rc1) added below text in valkey.conf, which is wrong. Do we need another config for choosing the PQC algorithms?
