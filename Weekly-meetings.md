@@ -20,11 +20,17 @@ Meeting notes are sometimes posted as bullets under each discussion point, but t
 If you are an active contributor you can add items here to be discussed in the next invite. If you are a new contributor, please make sure you have opened an issue or pull request. A member of the community will talk you through the expectations for the meeting.
 
 ### Core Team Sync 2027-02-XX (15:00 UTC)
+0. NOTICE: This is far in the future. The next meeting is below.
 1. https://github.com/valkey-io/valkey/issues/4276 - RFC to create Valkey-Samples project
-2. We really need to make a decision on https://github.com/valkey-io/valkey/pull/3911.
 
 ### Core Team Sync 2026-10-26 (15:00 UTC)
 1. Followup on the Pre-GA items for PathHash - https://github.com/valkey-io/valkey/issues/4706
+2. We really need to make a decision on https://github.com/valkey-io/valkey/pull/3911.
+3. Forkless:
+   - Punt forkless sync? If yes, we still change the config to `forkless-policy` in 9.2-rc2? (Need separate PR.)
+   - `prefer-fork`: Do we ever fallback to forkless? Skip this option?
+   - `require-forkless`: Implies valkey never forks? Practically not possible until forkless ASM and AOF-rewrite are also supported. Defer introducing `require-forkless` until we support all of them?
+   - Major decisions about forkless with/without RBB inline commands (forkless sync): https://github.com/valkey-io/valkey/issues/4220#issuecomment-6412079047
 
 ### Core Team Sync 2026-10-19 (15:00 UTC)
 1. PQC. https://github.com/valkey-io/valkey/pull/3717 (9.2-rc1) added below text in valkey.conf, which is wrong. Do we need another config for choosing the PQC algorithms?
