@@ -35,13 +35,11 @@ If you are an active contributor you can add items here to be discussed in the n
      - https://github.com/valkey-io/valkey/pull/5069 PHPATHEXISTS
      - https://github.com/valkey-io/valkey/pull/5070 PHPREFIXES EXCLUDESELF (drops PHLONGEST)
      - https://github.com/valkey-io/valkey/pull/5071 PHPATHCOUNT
-   - Backport all six to 9.2 as a hard break from rc1, no aliases? rc1 AOFs containing PHDELPREFIX will not load.
+   - Backport all six to 9.2 as a hard break from rc1.
    - PHDEL: keep the whole-path form `PHDEL key path` now that PHPATHDEL exists?
-   - PHMSET / PHMGET: keep as shipped in rc1, or drop?
-   - PHPATHCOUNT is SLOW, PHCARD was FAST. Acceptable?
+   - PHMSET / PHMGET: Keep?
+   - PHPATHCOUNT is SLOW, PHCARD was FAST.
 2. Forkless Full-Sync: https://github.com/valkey-io/valkey/pull/4797 / https://github.com/valkey-io/valkey/issues/4220
-   - 9.2-rc2 or 10.0? No approvals, conflicts with unstable, 25 open threads from the 10-31 review, past the feature cut-off.
-   - If 10.0: who renames `bgsave-default-method fork|forkless` to `forkless-policy require-fork|prefer-forkless` on unstable and 9.2 before GA?
    - Gate inline commands on a new `REPLCONF capa` (10-26 record) or on RDB 81 via `REPLCONF VERSION`?
    - Replicas without inline support: fall back to fork (10-26 record), or require a forkless fallback without inline commands before merge?
 
