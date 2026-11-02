@@ -25,13 +25,18 @@ If you are an active contributor you can add items here to be discussed in the n
 
 ### Core Team Sync 2026-10-26 (15:00 UTC)
 1. Followup on the Pre-GA items for PathHash - https://github.com/valkey-io/valkey/issues/4706
+    1. Recommendations are recorded at https://github.com/valkey-io/valkey/issues/4706#issuecomment-6420638850. Follow-up PRs are #5066 to #5071.
 2. We really need to make a decision on https://github.com/valkey-io/valkey/pull/3911.
+    1. Approved. Labeled `major-decision-approved` on 2026-10-26, merged 2026-10-29.
 3. Forkless:
    - Punt forkless sync? If yes, we still change the config to `forkless-policy` in 9.2-rc2? (Need separate PR.)
    - `prefer-fork`: Do we ever fallback to forkless? Skip this option?
    - `require-forkless`: Implies valkey never forks? Practically not possible until forkless ASM and AOF-rewrite are also supported. Defer introducing `require-forkless` until we support all of them?
+     - Not in 9.2, so falling back to fork is OK. When we add it in 10.0, we also support forkless full sync without inline commands, and fall back to that instead of refusing the sync. https://github.com/valkey-io/valkey/issues/4220#issuecomment-6427248712
    - Major decisions about forkless with/without RBB inline commands (forkless sync): https://github.com/valkey-io/valkey/issues/4220#issuecomment-6412079047
+     - Only send inline commands in the RDB if the replica announces a REPLCONF CAPA for them. Allow them in RDB files on disk, for disk-based load on replicas. https://github.com/valkey-io/valkey/issues/4220#issuecomment-6427248712
 4. Adopt modern Lua in 10.0 - https://github.com/valkey-io/valkey/issues/5028
+    1. Preference is valkey-luau for 10.0. @dvkashapov to follow up on compatibility, and on whether it is the default or an option in the container and released distribution. https://github.com/valkey-io/valkey/issues/5028#issuecomment-6421504961
 
 ### Core Team Sync 2026-10-19 (15:00 UTC)
 1. PQC. https://github.com/valkey-io/valkey/pull/3717 (9.2-rc1) added below text in valkey.conf, which is wrong. Do we need another config for choosing the PQC algorithms?
@@ -42,7 +47,9 @@ If you are an active contributor you can add items here to be discussed in the n
    ```
 2. https://github.com/valkey-io/valkey/pull/4054 / issue 3483: TSC left 'break it or define it' open in April, but the fix is ready so let's decide. The broader policy decision is "should we fix obvious bugs or keep legacy Redis behavior for compatibility?"
     1. Internal decision is that for now we will record all the odd internal behavior, and write tests to codify the undocumented behavior, so that if we don't accidentally change it. We will not change documentation. 
+    2. For #3483, changes that make previously undefined behavior conform with the stated API spec are bugs. Merged #4054. https://github.com/valkey-io/valkey/issues/3483#issuecomment-6270573747
 3. Add CLUSTER MYSHARD to return the current shard’s ID, slot ranges, and nodes https://github.com/valkey-io/valkey/pull/4835.  
+    1. Wait for 10.0, and make sure it's the right decision for cross-cluster replication. https://github.com/valkey-io/valkey/pull/4835#issuecomment-6271169717
 4. Review status for Forkless Sync (https://github.com/valkey-io/valkey/pull/4797)
 
 ### Core Team Sync 2026-10-12 (15:00 UTC)
@@ -50,6 +57,7 @@ If you are an active contributor you can add items here to be discussed in the n
     1. General alignment to make this a policy decision. (prefer-forkless, prefer-fork, require-fork, require-forkless). Name of the config (forkless-policy was the winner over having more). 
       - The config is for on disk snapshots, sending the full snapshot for replication, or sending the slot migration.
     2. For modules that don't support it, should we fail to load the module earlier? We'll define the exact behavior in the PR. This will get merged in or modified on the forkless PR (https://github.com/valkey-io/valkey/pull/4797) 
+    3. Handed to the PR author: https://github.com/valkey-io/valkey/pull/4797#issuecomment-6143131114
 
 ### Core Team Sync 2026-10-05 (**CANCELLED**)
 
@@ -59,64 +67,87 @@ If you are an active contributor you can add items here to be discussed in the n
 
 1. House keeping: ValkeyConf and Valkey contributor summit.
 1. Valkey-proxy: A Lightweight, High-Performance Proxy for Valkey/Redis Cluster https://github.com/valkey-io/valkey/issues/4761
+    1. We support adding a proxy to the project. lucasyonge will create the repo and put the code there. https://github.com/valkey-io/valkey/issues/4761#issuecomment-5873806252
 1. Add per command histograms to track the end to end latency - https://github.com/valkey-io/valkey/pull/4631 
 
 ### Core Team Sync 2026-09-21 (15:00 UTC)
 
 1. @kevinmcgehee and @KarthikSubbarao: https://github.com/valkey-io/valkey/issues/4743 - Proposal for a large object module, supporting both RDMA transfer and NVMe tiering
+    1. Accepted as a repo under valkey-io, with commands named `BLOB.GET`, `BLOB.SET`, etc. The API stays experimental until the module releases 1.0. https://github.com/valkey-io/valkey/issues/4743#issuecomment-5766728140
 
 ### Core Team Sync 2026-09-14 (15:00 UTC)
 1. @roshkhatri: https://github.com/valkey-io/valkey/pull/3853 - Streaming Compression support for Replication - Decide on info field additions, configs naming.
+    1. Add the `repl_` prefix to the info fields. We finalize the remaining behavior with ZSTD after rc1. https://github.com/valkey-io/valkey/pull/3853#issuecomment-5667113856
 2. Discuss upcoming 9.2 RC1 cutoff.  Outstanding issues?  Directives for RC1?  https://github.com/valkey-io/valkey/issues/4218
    * `maxmemory-scripts` https://github.com/valkey-io/valkey/pull/866
+     * Aligned on OOM for SCRIPT LOAD. Approved. https://github.com/valkey-io/valkey/pull/866#pullrequestreview-5207765287
 3. More Redis-compat commands:
    * `DELEX key <IFEQ | IFNE> value` https://github.com/valkey-io/valkey/issues/4596
+     * Positive on adding it. If it's ready within a few weeks, it can probably go in 9.2. https://github.com/valkey-io/valkey/pull/4607#issuecomment-5670292551
    * `XNACK` https://github.com/valkey-io/valkey/issues/4561
+     * Positive. If it's implemented and reviewed within a few weeks, it can probably go in 9.2. https://github.com/valkey-io/valkey/issues/4561#issuecomment-5670251380
    * `INCREX UBOUND/LBOUND/SATURATE` additional arguments missing in our INCREX command: https://github.com/valkey-io/valkey/pull/3253
 4. Decision about the RAX type for 9.2. [PR #4506](https://github.com/valkey-io/valkey/pull/4506) / [issue #4498](https://github.com/valkey-io/valkey/issues/4498)
+    1. Split 3-3. Approved for RC1 if soloestoy and enjoy-binbin (or PingXie) are aligned, with the expectation that we evolve the API before GA. https://github.com/valkey-io/valkey/pull/4506#issuecomment-5666861734
+    2. Merged for 9.2, with the commands renamed from `RAX*` to `PH*` (path hash). https://github.com/valkey-io/valkey/pull/4506#issuecomment-5674526751
 5. Merge QoS [PR #4076](https://github.com/valkey-io/valkey/pull/4076) & Connection Reservation [PR #4005](https://github.com/valkey-io/valkey/pull/4005)
+    1. Approved. Both labeled `major-decision-approved` and merged 2026-09-14.
 
 ### Core Team Sync 2026-09-07 (15:00 UTC)
 
 1. https://github.com/valkey-io/valkey/pull/4076  and https://github.com/valkey-io/valkey/pull/4005 – QoS / Prioritized connections (cluster, replication): finalize user-facing changes (config name, `CLIENT` flag, `CLUSTER LINKS` field, `INFO` field prefix)
+    1. Naming suggestions are on both PRs: https://github.com/valkey-io/valkey/pull/4076#pullrequestreview-5133466513 and https://github.com/valkey-io/valkey/pull/4005#pullrequestreview-5133561843
+    2. We merge #4005 for 9.2 unless there are concerns, and can revert it after the release candidate. https://github.com/valkey-io/valkey/pull/4005#issuecomment-5572834831
 2. https://github.com/valkey-io/valkey/pull/4128 – `VM_IncrExternalMemory` and `VM_DecrExternalMemory`. Naming is resolved, 3 votes recorded, no dissent. Vote to close it out.
+    1. Naming is OK. We merge for 9.2 unless anyone has concerns. https://github.com/valkey-io/valkey/pull/4128#issuecomment-5572893120
 3. https://github.com/valkey-io/valkey/pull/3438 – Cluster bus I/O offload. 9.2 flagship in #4218, still `major-decision-pending` with no recorded votes. Open question is whether outbound connect offload lands here or as a follow-up.
+    1. We merge for 9.2 if nobody has concerns. Offloading `connects` is a future optimization that needs no new major decision. https://github.com/valkey-io/valkey/pull/3438#issuecomment-5572973217
 4. https://github.com/valkey-io/valkey/pull/4506 – Radix tree data type, carried from 2026-08-24. `RAX*` prefix looks settled; open are the emptiness/NULL semantics (ties back to #68) and the `RAXMSET`/`RAXMGET` grammar.
 5. https://github.com/valkey-io/valkey/issues/3423 – Inline in-memory value compression. 9.2 flagship in #4218. Does the compression interface land for 9.2, or wait to be unified with the SSD tiering interface?
 6. https://github.com/valkey-io/valkey/pull/4230 – `DENYOOM` on SUBSCRIBE/PSUBSCRIBE/SSUBSCRIBE/WATCH. Affects Sentinel's internal `__sentinel__:hello` subscription. Exempt internal channels or accept the break?
 7. https://github.com/valkey-io/valkey/pull/2275 – `keyspace-hits` / `keyspace-misses` per-slot fields in CLUSTER SLOT-STATS. No votes recorded.
 8. https://github.com/valkey-io/valkey/pull/3967 - ACL Role 
+    1. Preference for the db semantics: comma separated `role=role_name,role_name_2`. https://github.com/valkey-io/valkey/pull/3967#discussion_r3951273553
 
 ### Core Team Sync 2026-08-31 (15:00 UTC)
 1. Discuss WBL durability PR details and get final sign-off (for 9.2? or no): https://github.com/valkey-io/valkey/pull/3381
-    1. Not for 9.2. Merge after the rc1 cutoff, targeting 10.0. We want the complete feature with the followups done, not just a debug flag.
+    1. Not for 9.2. Merge after the rc1 cutoff, targeting 10.0. We want the complete feature with the followups done, not just a debug flag. https://github.com/valkey-io/valkey/pull/3381#issuecomment-5480684892
 2. https://github.com/valkey-io/valkey/issues/4508 - Create langchainjs-valkey project
-    1. Approved, go ahead and create the repo.
+    1. Approved, go ahead and create the repo. https://github.com/valkey-io/valkey/issues/4508#issuecomment-5480974756
 3. https://github.com/valkey-io/valkey/issues/4509 - Create n8n-nodes-valkey project
 
 ### Core Team Sync 2026-08-24 (15:00 UTC)
 1. Forkless Save, Merge of `forkless` branch to unstable is pending: https://github.com/valkey-io/valkey/pull/4460.  An extensive list of surface impact has been raised by Jacob on the PR.  This will take some time to discuss.
+    1. Drop the new BGSAVE arguments and rely on the default method config. Rename `forkless-options-supported` to `forkless-infrastructure-enabled` and `default-bgsave-method` to `bgsave-default-method`. https://github.com/valkey-io/valkey/pull/4460#issuecomment-5397991264
+    2. Approved 2026-09-03, 5/9 votes recorded via Slack. https://github.com/valkey-io/valkey/pull/4460#issuecomment-5528176345
 2. New Radix Tree data type for KV Cache placement index (major decision): https://github.com/valkey-io/valkey/pull/4506. @yangbodong22011 is actively working on the implementation and coordinating with the SGLang community on design alignment.
 
 ### Core Team Sync 2026-08-17 (15:00 UTC)
 1. Steady-State Replication Throttling, decision signoff for 9.2: https://github.com/valkey-io/valkey/pull/4356
+    1. Only change: rename `repl-throttle-steady-state-enabled` to `repl-throttling-enabled`. We will also move some INFO fields to the debug section. https://github.com/valkey-io/valkey/pull/4356#issuecomment-5317385918
 1. Forkless Save, Merge of `forkless` branch to unstable is pending: https://github.com/valkey-io/valkey/pull/4460
 
 ### Core Team Sync 2026-08-10 (15:00 UTC)
 1. https://github.com/valkey-io/valkey/pull/3708/changes - Let's a final review of this. We talked about it last week.
 2. https://github.com/valkey-io/valkey/issues/4261 - minor change to add EXEC to commandlog.  Do we want this?
+    1. Approved. More context would be nice, but we can add it later in a backwards compatible way. https://github.com/valkey-io/valkey/pull/4267#issuecomment-5242272533
 3. https://github.com/valkey-io/valkey/issues/4276 - RFC to create Valkey-Samples project
+    1. We allow the repo for now and re-evaluate in 6 months. If it isn't working, we archive it and find another home for the samples. https://github.com/valkey-io/valkey/issues/4276#issuecomment-5242766385
 4. https://github.com/valkey-io/valkey/issues/4203 - Inconsistent behaviour for encodings
+    1. Fix alongside #3479, no backport, can go in a minor version. Create a topic page for encodings and their transitions. https://github.com/valkey-io/valkey/issues/4203#issuecomment-5242952470
 5. https://github.com/valkey-io/valkey/issues/4373 - [NEW] Feature Request: Repo Taxonomy
+    1. Moving forward only. Existing repos keep their names. https://github.com/valkey-io/valkey/issues/4373#issuecomment-5243425305
 6. https://github.com/valkey-io/valkey/issues/4374 - [NEW] Feature Request: Probabilistic Modules
+    1. Punted to the next week. https://github.com/valkey-io/valkey/issues/4374#issuecomment-5243140656
+    2. Decided 2026-08-17: adopt the more unified standard moving forward. Existing modules are up to their teams. https://github.com/valkey-io/valkey/issues/4374#issuecomment-5317697809
 
 ### Core Team Sync 2026-08-03 (15:00 UTC)
 1. Discuss WBL durability PR details and get final sign-off (for 9.2? or no): https://github.com/valkey-io/valkey/pull/3381
   1. We will not hold the release for it, but if it get's reviewed and is safe in unstable as experimental we can merge it.
 2. https://github.com/valkey-io/valkey/pull/3212 - efficiency improvements for HFE of small hashes - discuss rdb version bump
-  1. Still trending for 9.2. Prefer to avoid bumping the RDB version, but needs help reviewing.
+  1. Still trending for 9.2. Prefer to avoid bumping the RDB version, but needs help reviewing. https://github.com/valkey-io/valkey/pull/3212#discussion_r3705948984
 3. https://github.com/valkey-io/valkey/pull/4197 - A new metric `primary_last_full_sync_duration_ms` to track the most recent full sync duration
-  1. Satheesha will follow up on providing more concrete use cases.
+  1. Satheesha will follow up on providing more concrete use cases. https://github.com/valkey-io/valkey/pull/4197#issuecomment-5168643318
 4. https://github.com/valkey-io/valkey/pull/3721 - Should we backport on this.
   1. Yes, we should.
 
