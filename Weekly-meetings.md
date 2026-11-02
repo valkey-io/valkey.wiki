@@ -23,6 +23,22 @@ If you are an active contributor you can add items here to be discussed in the n
 0. NOTICE: This is far in the future. The next meeting is below.
 1. https://github.com/valkey-io/valkey/issues/4276 - RFC to create Valkey-Samples project
 
+### Core Team Sync 2026-11-09 (15:00 UTC)
+1. Roaring bitmaps: https://github.com/valkey-io/valkey/issues/1480. Core data type, or a module (valkey-roaring, redis-roaring)? lemire offered a core implementation: https://github.com/valkey-io/valkey/compare/unstable...lemire:valkey:roaring-bitmaps
+
+### Core Team Sync 2026-11-02 (15:00 UTC)
+1. Path Hash API changes for 9.2 (GA 11-15). Tracking: https://github.com/valkey-io/valkey/issues/4706
+   - Vote, need 5 of 9 TSC on each: https://github.com/valkey-io/valkey/pull/5066 PHSCAN + PHPATHSCAN, https://github.com/valkey-io/valkey/pull/5067 PHPATHDEL, https://github.com/valkey-io/valkey/pull/5068 delete empty keys, https://github.com/valkey-io/valkey/pull/5069 PHPATHEXISTS, https://github.com/valkey-io/valkey/pull/5070 PHPREFIXES EXCLUDESELF (drops PHLONGEST), https://github.com/valkey-io/valkey/pull/5071 PHPATHCOUNT.
+   - Backport all six to 9.2 as a hard break from rc1, no aliases? rc1 AOFs containing PHDELPREFIX will not load.
+   - PHDEL: keep the whole-path form `PHDEL key path` now that PHPATHDEL exists?
+   - PHMSET / PHMGET: keep as shipped in rc1, or drop?
+   - PHPATHCOUNT is SLOW, PHCARD was FAST. Acceptable?
+2. Forkless Full-Sync: https://github.com/valkey-io/valkey/pull/4797 / https://github.com/valkey-io/valkey/issues/4220
+   - 9.2-rc2 or 10.0? No approvals, conflicts with unstable, 25 open threads from the 10-31 review, past the feature cut-off.
+   - If 10.0: who renames `bgsave-default-method fork|forkless` to `forkless-policy require-fork|prefer-forkless` on unstable and 9.2 before GA?
+   - Gate inline commands on a new `REPLCONF capa` (10-26 record) or on RDB 81 via `REPLCONF VERSION`?
+   - Replicas without inline support: fall back to fork (10-26 record), or require a forkless fallback without inline commands before merge?
+
 ### Core Team Sync 2026-10-26 (15:00 UTC)
 1. Followup on the Pre-GA items for PathHash - https://github.com/valkey-io/valkey/issues/4706
     1. Recommendations are recorded at https://github.com/valkey-io/valkey/issues/4706#issuecomment-6420638850. Follow-up PRs are #5066 to #5071.
