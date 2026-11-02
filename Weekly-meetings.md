@@ -28,7 +28,13 @@ If you are an active contributor you can add items here to be discussed in the n
 
 ### Core Team Sync 2026-11-02 (15:00 UTC)
 1. Path Hash API changes for 9.2 (GA 11-15). Tracking: https://github.com/valkey-io/valkey/issues/4706
-   - Vote, need 5 of 9 TSC on each: https://github.com/valkey-io/valkey/pull/5066 PHSCAN + PHPATHSCAN, https://github.com/valkey-io/valkey/pull/5067 PHPATHDEL, https://github.com/valkey-io/valkey/pull/5068 delete empty keys, https://github.com/valkey-io/valkey/pull/5069 PHPATHEXISTS, https://github.com/valkey-io/valkey/pull/5070 PHPREFIXES EXCLUDESELF (drops PHLONGEST), https://github.com/valkey-io/valkey/pull/5071 PHPATHCOUNT.
+   - Vote, need 5 of 9 TSC on each:
+     - https://github.com/valkey-io/valkey/pull/5066 PHSCAN + PHPATHSCAN
+     - https://github.com/valkey-io/valkey/pull/5067 PHPATHDEL
+     - https://github.com/valkey-io/valkey/pull/5068 Delete empty keys
+     - https://github.com/valkey-io/valkey/pull/5069 PHPATHEXISTS
+     - https://github.com/valkey-io/valkey/pull/5070 PHPREFIXES EXCLUDESELF (drops PHLONGEST)
+     - https://github.com/valkey-io/valkey/pull/5071 PHPATHCOUNT
    - Backport all six to 9.2 as a hard break from rc1, no aliases? rc1 AOFs containing PHDELPREFIX will not load.
    - PHDEL: keep the whole-path form `PHDEL key path` now that PHPATHDEL exists?
    - PHMSET / PHMGET: keep as shipped in rc1, or drop?
