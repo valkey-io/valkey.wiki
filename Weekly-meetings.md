@@ -43,6 +43,9 @@ If you are an active contributor you can add items here to be discussed in the n
    - Gate inline commands on a new `REPLCONF capa` (10-26 record) or on RDB 81 via `REPLCONF VERSION`?
    - Replicas without inline support: fall back to fork (10-26 record), or require a forkless fallback without inline commands before merge?
 
+## Past meetings
+
+
 ### Core Team Sync 2026-10-26 (15:00 UTC)
 1. Followup on the Pre-GA items for PathHash - https://github.com/valkey-io/valkey/issues/4706
     1. Recommendations are recorded at https://github.com/valkey-io/valkey/issues/4706#issuecomment-6420638850. Follow-up PRs are #5066 to #5071.
@@ -80,8 +83,6 @@ If you are an active contributor you can add items here to be discussed in the n
     3. Handed to the PR author: https://github.com/valkey-io/valkey/pull/4797#issuecomment-6143131114
 
 ### Core Team Sync 2026-10-05 (**CANCELLED**)
-
-## Past meetings
 
 ### Core Team Sync 2026-09-28 (15:00 UTC)
 
