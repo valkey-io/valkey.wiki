@@ -25,6 +25,7 @@ If you are an active contributor you can add items here to be discussed in the n
 
 ### Core Team Sync 2026-11-09 (15:00 UTC)
 1. Roaring bitmaps: https://github.com/valkey-io/valkey/issues/1480. Core data type, or a module (valkey-roaring, redis-roaring)? lemire offered a core implementation: https://github.com/valkey-io/valkey/compare/unstable...lemire:valkey:roaring-bitmaps
+2. Allow module to invoke renamed commands https://github.com/valkey-io/valkey/pull/4987
 
 ### Core Team Sync 2026-11-02 (15:00 UTC)
 1. Path Hash API changes for 9.2 (GA 11-15). Tracking: https://github.com/valkey-io/valkey/issues/4706
