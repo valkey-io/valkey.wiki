@@ -23,12 +23,16 @@ If you are an active contributor you can add items here to be discussed in the n
 0. NOTICE: This is far in the future. The next meeting is below.
 1. https://github.com/valkey-io/valkey/issues/4276 - RFC to create Valkey-Samples project
 
+### Core Team Sync 2026-11-23 (15:00 UTC)
+1. Revisit durability design document: https://github.com/valkey-io/valkey/pull/5286/
+
 ### Core Team Sync 2026-11-09 (15:00 UTC)
 1. Roaring bitmaps: https://github.com/valkey-io/valkey/issues/1480. Core data type, or a module (valkey-roaring, redis-roaring)? lemire offered a core implementation: https://github.com/valkey-io/valkey/compare/unstable...lemire:valkey:roaring-bitmaps
 2. Allow module to invoke renamed commands https://github.com/valkey-io/valkey/pull/4987
 3. Compact sparse B+tree leaves inline on the sorted set delete path https://github.com/valkey-io/valkey/pull/4526
 4. Decouple full sync from persistence: https://github.com/valkey-io/valkey/pull/5061
    - On the primary, does the full-sync RDB get a named `repl-rdbfilename` config (soloestoy, 11-02, kept for debugging) or a temp file unlinked once the round's replicas have opened it (zuiderkwast, 10-30)?
+5. Start reviewing the durability design document: https://github.com/valkey-io/valkey/pull/5286/
 
 ### Core Team Sync 2026-11-02 (15:00 UTC)
 1. Path Hash API changes for 9.2 (GA 11-15). Tracking: https://github.com/valkey-io/valkey/issues/4706
