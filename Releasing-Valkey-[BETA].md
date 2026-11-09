@@ -145,12 +145,9 @@ Merge the PR, then freeze `M.m` until the GitHub Release is published.
 
 ### 3. Approve publication
 
-[Refresh Release Progress][refresh-release] starts
-[Publish Release][publish-release] for the merged commit. Wait for
-qualification to pass, then verify the tag, candidate SHA, release type,
-and latest-release choice.
+Approve the `release` environment. This creates the tag and GitHub Release. You can find the notification to approve the release in your github account. 
 
-Approve the `release` environment. This creates the tag and GitHub Release.
+If there is no notification present, please run the [Refresh Release Progress][refresh-release] workflow to start [Publish Release][publish-release] for the merged commit. Wait for qualification to pass, then verify the tag, candidate SHA, release type, and latest-release choice.
 
 ### 4. Approve artifact publishing
 
