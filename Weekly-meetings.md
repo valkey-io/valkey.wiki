@@ -33,6 +33,7 @@ If you are an active contributor you can add items here to be discussed in the n
 4. Decouple full sync from persistence: https://github.com/valkey-io/valkey/pull/5061
    - On the primary, does the full-sync RDB get a named `repl-rdbfilename` config (soloestoy, 11-02, kept for debugging) or a temp file unlinked once the round's replicas have opened it (zuiderkwast, 10-30)?
 5. Start reviewing the durability design document: https://github.com/valkey-io/valkey/pull/5286/
+6. Sync from replica: https://github.com/valkey-io/valkey/pull/3724, agree on the highlevel design and roadmap for next release
 
 ### Core Team Sync 2026-11-02 (15:00 UTC)
 1. Path Hash API changes for 9.2 (GA 11-15). Tracking: https://github.com/valkey-io/valkey/issues/4706
