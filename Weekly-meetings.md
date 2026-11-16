@@ -29,7 +29,10 @@ If you are an active contributor you can add items here to be discussed in the n
 ### Core Team Sync 2026-11-16 (15:00 UTC)
 1. 9.2 release status and triage
     1. Sarthak will follow up with Roshan about support for forkless and ASM for bloom and search. Search won't support forkless replication.
+    1. Kyle, Viktor, Roberto, and Madelyn will split up the pending documentation.
+    2. Dmitry will do a valkey module release on 11/17 so that bloom can release.
 1. https://github.com/valkey-io/valkey/pull/5340 Valkey metrics for hot keys
+    1. Merged
 1. Triage and close lingering PRs: https://github.com/valkey-io/valkey/issues/5012
 
 
