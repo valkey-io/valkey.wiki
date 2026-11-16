@@ -28,7 +28,9 @@ If you are an active contributor you can add items here to be discussed in the n
 
 ### Core Team Sync 2026-11-16 (15:00 UTC)
 1. 9.2 release status and triage
+1. https://github.com/valkey-io/valkey/pull/5340 Valkey metrics for hot keys
 1. Triage and close lingering PRs: https://github.com/valkey-io/valkey/issues/5012
+
 
 ### Core Team Sync 2026-11-09 (15:00 UTC)
 1. Roaring bitmaps: https://github.com/valkey-io/valkey/issues/1480. Core data type, or a module (valkey-roaring, redis-roaring)? lemire offered a core implementation: https://github.com/valkey-io/valkey/compare/unstable...lemire:valkey:roaring-bitmaps
