@@ -25,6 +25,7 @@ If you are an active contributor you can add items here to be discussed in the n
 
 ### Core Team Sync 2026-11-23 (15:00 UTC)
 1. Revisit durability design document: https://github.com/valkey-io/valkey/pull/5286/
+2. Discuss approach for https://github.com/valkey-io/valkey/issues/5506 given the comments in https://github.com/valkey-io/valkey/pull/2999
 
 ### Core Team Sync 2026-11-16 (15:00 UTC)
 1. 9.2 release status and triage
