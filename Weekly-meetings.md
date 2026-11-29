@@ -23,11 +23,11 @@ If you are an active contributor you can add items here to be discussed in the n
 0. NOTICE: This is far in the future. The next meeting is below.
 1. https://github.com/valkey-io/valkey/issues/4276 - RFC to create Valkey-Samples project
 
-### Core Team Sync 2026-12-14 (15:00 UTC), suggested topics
+### Core Team Sync 2026-12-14 (15:00 UTC)
 1. Roaring bitmaps: https://github.com/valkey-io/valkey/pull/5344 (https://github.com/valkey-io/valkey/issues/1480). A new user-visible type, or a transparent string encoding like Redis 8.12? Accept the 2^32 offset limit?
 2. End-of-EXEC signal for modules: https://github.com/valkey-io/valkey/pull/4692 vs https://github.com/valkey-io/valkey/pull/5466. Blockable notification, server event, a non-writing AddPostNotificationJob, or a change-tracking interface for indexing modules?
 
-### Core Team Sync 2026-12-07 (15:00 UTC), suggested topics
+### Core Team Sync 2026-12-07 (15:00 UTC)
 1. TLS fail-fast follow-up: https://github.com/valkey-io/valkey/issues/5506. #5550 reverted #2999 on 9.2. Keep #2999 on unstable for 10.0 or back it out? If kept, should an expired CA that isn't in the server's chain abort startup?
 2. Decouple full sync from persistence for 10.0: https://github.com/valkey-io/valkey/pull/5061. Temp file only when the format differs from dump.rdb, or always a separate `repl-rdbfilename` file? Middle ground: empty by default means a temp file.
 
