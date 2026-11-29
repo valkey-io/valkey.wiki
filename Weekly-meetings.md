@@ -24,7 +24,7 @@ If you are an active contributor you can add items here to be discussed in the n
 1. https://github.com/valkey-io/valkey/issues/4276 - RFC to create Valkey-Samples project
 
 ### Core Team Sync 2026-12-14 (15:00 UTC)
-1. Roaring bitmaps: https://github.com/valkey-io/valkey/pull/5344 (https://github.com/valkey-io/valkey/issues/1480). A new user-visible type, or a transparent string encoding like Redis 8.12? Accept the 2^32 offset limit?
+1. Roaring bitmaps: https://github.com/valkey-io/valkey/pull/5344 (https://github.com/valkey-io/valkey/issues/1480). On 11-09 we agreed it belongs in core, with a preference for keeping it transparent to users, and asked for a design doc comparing a new type with the string encoding. #5344 adds a new type. Does the design doc change that preference, and is the 2^32 offset limit acceptable?
 2. End-of-EXEC signal for modules: https://github.com/valkey-io/valkey/pull/4692 vs https://github.com/valkey-io/valkey/pull/5466. Blockable notification, server event, a non-writing AddPostNotificationJob, or a change-tracking interface for indexing modules?
 
 ### Core Team Sync 2026-12-07 (15:00 UTC)
@@ -32,8 +32,15 @@ If you are an active contributor you can add items here to be discussed in the n
 2. Decouple full sync from persistence for 10.0: https://github.com/valkey-io/valkey/pull/5061. Temp file only when the format differs from dump.rdb, or always a separate `repl-rdbfilename` file? Middle ground: empty by default means a temp file.
 
 ### Core Team Sync 2026-11-30 (15:00 UTC)
-1. Redis compatibility. Redis 8.x keeps adding things we are also building: the SEXPIRE family (https://github.com/valkey-io/valkey/pull/4959), slowlog CPU time at index 7 (https://github.com/valkey-io/valkey/pull/4518), stream RDB format (https://github.com/valkey-io/valkey/pull/5585), roaring bitmap encoding (https://github.com/valkey-io/valkey/pull/5344), `tls-groups` (https://github.com/valkey-io/valkey/issues/4501). When both exist, do we match Redis syntax, reply shape and field positions, and when is a Valkey-only superset OK?
-2. Import Redis 8.6 stream RDB format: https://github.com/valkey-io/valkey/pull/5585. How far do we take RDB compatibility with Redis 8.x, and does this PR's approach hold up against the review feedback?
+1. Redis compatibility. When Redis 8.x and Valkey both add a feature, do we match Redis syntax, reply shape and field positions, and when is a Valkey-only superset OK?
+    1. Set member expiration (SEXPIRE family, Redis 8.12): https://github.com/valkey-io/valkey/pull/4959
+    1. Slowlog CPU time at index 7 (Redis 8.12): https://github.com/valkey-io/valkey/pull/4518
+    1. Stream RDB format (Redis 8.6 type 26, 8.8+ type 27): https://github.com/valkey-io/valkey/pull/5585
+    1. Roaring bitmap encoding (Redis 8.12): https://github.com/valkey-io/valkey/pull/5344
+    1. TLS groups, `tls-groups` (Redis 8.12): https://github.com/valkey-io/valkey/issues/4501
+    1. DIGEST and SET IFDEQ/IFDNE (Redis 8.4): https://github.com/valkey-io/valkey/issues/3101
+    1. XNACK (Redis 8.8): https://github.com/valkey-io/valkey/pull/4734
+2. Import Redis 8.6 stream RDB format: https://github.com/valkey-io/valkey/pull/5585. It only covers Redis 8.6 (type 26); 8.8+ writes type 27. A one-version importer, or the Redis-namespace switch in `rdbLoadObject` that zuiderkwast suggested, covering types 26 and 27 and later the field-expiry hash types?
 
 ### Core Team Sync 2026-11-23 (15:00 UTC)
 1. Revisit durability design document: https://github.com/valkey-io/valkey/pull/5286/
