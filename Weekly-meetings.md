@@ -32,13 +32,10 @@ If you are an active contributor you can add items here to be discussed in the n
 2. Decouple full sync from persistence for 10.0: https://github.com/valkey-io/valkey/pull/5061. Temp file only when the format differs from dump.rdb, or always a separate `repl-rdbfilename` file? Middle ground: empty by default means a temp file.
 
 ### Core Team Sync 2026-11-30 (15:00 UTC)
-1. Redis compatibility. When Redis 8.x and Valkey both add a feature, do we match Redis syntax, reply shape and field positions, and when is a Valkey-only superset OK?
-    1. Set member expiration (SEXPIRE family, Redis 8.12): https://github.com/valkey-io/valkey/pull/4959
-    1. Slowlog CPU time at index 7 (Redis 8.12): https://github.com/valkey-io/valkey/pull/4518
+1. Redis compatibility. When Redis 8.x and Valkey both add a feature, do we match Redis syntax, reply shape and field positions, and when is a Valkey-only superset OK? Open PRs:
+    1. TLS groups, `tls-groups` (Redis 8.12): https://github.com/valkey-io/valkey/pull/4502 and https://github.com/valkey-io/valkey/pull/4767 (https://github.com/valkey-io/valkey/issues/4501)
+    1. Set member expiration, SEXPIRE family (Redis 8.12): https://github.com/valkey-io/valkey/pull/4959
     1. Stream RDB format (Redis 8.6 type 26, 8.8+ type 27): https://github.com/valkey-io/valkey/pull/5585
-    1. Roaring bitmap encoding (Redis 8.12): https://github.com/valkey-io/valkey/pull/5344
-    1. TLS groups, `tls-groups` (Redis 8.12): https://github.com/valkey-io/valkey/issues/4501
-    1. DIGEST and SET IFDEQ/IFDNE (Redis 8.4): https://github.com/valkey-io/valkey/issues/3101
     1. XNACK (Redis 8.8): https://github.com/valkey-io/valkey/pull/4734
 2. Import Redis 8.6 stream RDB format: https://github.com/valkey-io/valkey/pull/5585. It only covers Redis 8.6 (type 26); 8.8+ writes type 27. A one-version importer, or the Redis-namespace switch in `rdbLoadObject` that zuiderkwast suggested, covering types 26 and 27 and later the field-expiry hash types?
 
