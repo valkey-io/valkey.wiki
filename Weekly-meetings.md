@@ -33,6 +33,9 @@ If you are an active contributor you can add items here to be discussed in the n
 2. Decouple full sync from persistence for 10.0: https://github.com/valkey-io/valkey/pull/5061. Temp file only when the format differs from dump.rdb, or always a separate `repl-rdbfilename` file? Middle ground: empty by default means a temp file.
 3. Inline compression detailed design approval - https://github.com/valkey-io/valkey/pull/4965. we introduced the highlevel inline-compression idea on 2026-09-07 via https://github.com/valkey-io/valkey/issues/3423, This is a slot to review the detailed design of inline-compression.
 
+## Past meetings
+
+
 ### Core Team Sync 2026-11-30 (15:00 UTC)
 1. Redis compatibility. When Redis 8.x and Valkey both add a feature, do we match Redis syntax, reply shape and field positions, and when is a Valkey-only superset OK? Open PRs:
     1. TLS groups, `tls-groups` (Redis 8.12): https://github.com/valkey-io/valkey/pull/4502 and https://github.com/valkey-io/valkey/pull/4767 (https://github.com/valkey-io/valkey/issues/4501)
@@ -79,9 +82,6 @@ If you are an active contributor you can add items here to be discussed in the n
 2. Forkless Full-Sync: https://github.com/valkey-io/valkey/pull/4797 / https://github.com/valkey-io/valkey/issues/4220
    - Gate inline commands on a new `REPLCONF capa` (10-26 record) or on RDB 81 via `REPLCONF VERSION`?
    - Replicas without inline support: fall back to fork (10-26 record), or require a forkless fallback without inline commands before merge?
-
-## Past meetings
-
 
 ### Core Team Sync 2026-10-26 (15:00 UTC)
 1. Followup on the Pre-GA items for PathHash - https://github.com/valkey-io/valkey/issues/4706
