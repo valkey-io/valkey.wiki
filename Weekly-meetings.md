@@ -146,8 +146,6 @@ If you are an active contributor you can add items here to be discussed in the n
 3. More Redis-compat commands:
    * `DELEX key <IFEQ | IFNE> value` https://github.com/valkey-io/valkey/issues/4596
      * Positive on adding it. If it's ready within a few weeks, it can probably go in 9.2. https://github.com/valkey-io/valkey/pull/4607#issuecomment-5670292551
-   * `XNACK` https://github.com/valkey-io/valkey/issues/4561
-     * Positive. If it's implemented and reviewed within a few weeks, it can probably go in 9.2. https://github.com/valkey-io/valkey/issues/4561#issuecomment-5670251380
    * `INCREX UBOUND/LBOUND/SATURATE` additional arguments missing in our INCREX command: https://github.com/valkey-io/valkey/pull/3253
 4. Decision about the RAX type for 9.2. [PR #4506](https://github.com/valkey-io/valkey/pull/4506) / [issue #4498](https://github.com/valkey-io/valkey/issues/4498)
     1. Split 3-3. Approved for RC1 if soloestoy and enjoy-binbin (or PingXie) are aligned, with the expectation that we evolve the API before GA. https://github.com/valkey-io/valkey/pull/4506#issuecomment-5666861734
