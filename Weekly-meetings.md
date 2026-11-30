@@ -23,6 +23,10 @@ If you are an active contributor you can add items here to be discussed in the n
 0. NOTICE: This is far in the future. The next meeting is below.
 1. https://github.com/valkey-io/valkey/issues/4276 - RFC to create Valkey-Samples project
 
+
+### Core Team Sync 2026-12-21 (15:00 UTC)
+1. Inline compression detailed design approval - https://github.com/valkey-io/valkey/pull/4965. we introduced the highlevel inline-compression idea on 2026-09-07 via https://github.com/valkey-io/valkey/issues/3423, and we plan to have a major decision approval to include this in the upcoming release on 11-30-2026. this is a tentative slot reservation to review the detailed design in case the decision would be to include it.
+
 ### Core Team Sync 2026-12-14 (15:00 UTC)
 1. Roaring bitmaps: https://github.com/valkey-io/valkey/pull/5344 (https://github.com/valkey-io/valkey/issues/1480). On 11-09 we agreed it belongs in core, with a preference for keeping it transparent to users, and asked for a design doc comparing a new type with the string encoding. #5344 adds a new type. Does the design doc change that preference, and is the 2^32 offset limit acceptable?
 2. End-of-EXEC signal for modules: https://github.com/valkey-io/valkey/pull/4692 vs https://github.com/valkey-io/valkey/pull/5466. Blockable notification, server event, a non-writing AddPostNotificationJob, or a change-tracking interface for indexing modules?
@@ -38,6 +42,7 @@ If you are an active contributor you can add items here to be discussed in the n
     1. Stream RDB format (Redis 8.6 type 26, 8.8+ type 27): https://github.com/valkey-io/valkey/pull/5585
     1. XNACK (Redis 8.8): https://github.com/valkey-io/valkey/pull/4734
 2. Import Redis 8.6 stream RDB format: https://github.com/valkey-io/valkey/pull/5585. It only covers Redis 8.6 (type 26); 8.8+ writes type 27. A one-version importer, or the Redis-namespace switch in `rdbLoadObject` that zuiderkwast suggested, covering types 26 and 27 and later the field-expiry hash types?
+3. Decision to include inline-compression in the upcoming release - https://github.com/valkey-io/valkey/issues/3423. I tentatively added a detailed design review on the 12-21-2026
 
 ### Core Team Sync 2026-11-23 (15:00 UTC)
 1. Revisit durability design document: https://github.com/valkey-io/valkey/pull/5286/
