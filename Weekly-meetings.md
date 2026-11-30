@@ -40,7 +40,6 @@ If you are an active contributor you can add items here to be discussed in the n
     1. TLS groups, `tls-groups` (Redis 8.12): https://github.com/valkey-io/valkey/pull/4502 and https://github.com/valkey-io/valkey/pull/4767 (https://github.com/valkey-io/valkey/issues/4501)
     1. Set member expiration, SEXPIRE family (Redis 8.12): https://github.com/valkey-io/valkey/pull/4959
     1. Stream RDB format (Redis 8.6 type 26, 8.8+ type 27): https://github.com/valkey-io/valkey/pull/5585
-    1. XNACK (Redis 8.8): https://github.com/valkey-io/valkey/pull/4734
 2. Import Redis 8.6 stream RDB format: https://github.com/valkey-io/valkey/pull/5585. It only covers Redis 8.6 (type 26); 8.8+ writes type 27. A one-version importer, or the Redis-namespace switch in `rdbLoadObject` that zuiderkwast suggested, covering types 26 and 27 and later the field-expiry hash types?
 3. Decision to include inline-compression in the upcoming release - https://github.com/valkey-io/valkey/issues/3423. I tentatively added a detailed design review on the 12-21-2026
 
