@@ -32,7 +32,8 @@ If you are an active contributor you can add items here to be discussed in the n
 1. TLS fail-fast follow-up: https://github.com/valkey-io/valkey/issues/5506. #5550 reverted #2999 on 9.2. Keep #2999 on unstable for 10.0 or back it out? If kept, should an expired CA that isn't in the server's chain abort startup?
 2. Decouple full sync from persistence for 10.0: https://github.com/valkey-io/valkey/pull/5061. Temp file only when the format differs from dump.rdb, or always a separate `repl-rdbfilename` file? Middle ground: empty by default means a temp file.
 3. Inline compression detailed design approval - https://github.com/valkey-io/valkey/pull/4965. we introduced the highlevel inline-compression idea on 2026-09-07 via https://github.com/valkey-io/valkey/issues/3423, This is a slot to review the detailed design of inline-compression.
-4. Start reviewing the data tiering design document.
+4. Start reviewing the data tiering design document. https://github.com/valkey-io/valkey/issues/3326
+5. Backport `tls-groups` to 9.2 for post-quantum key exchange: https://github.com/valkey-io/valkey/pull/4502 (https://github.com/valkey-io/valkey/issues/4501). Approved as a major decision on 11-30 but not merged to unstable yet, and no `backport` label. Without it, 9.2 can only require or prefer `X25519MLKEM768` through an OpenSSL config file (https://github.com/valkey-io/valkey-doc/pull/577). Do we take a new config in a 9.2 patch release?
 
 ## Past meetings
 
