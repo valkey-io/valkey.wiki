@@ -26,14 +26,14 @@ If you are an active contributor you can add items here to be discussed in the n
 
 ### Core Team Sync 2026-12-14 (15:00 UTC)
 1. Roaring bitmaps: https://github.com/valkey-io/valkey/pull/5344 (https://github.com/valkey-io/valkey/issues/1480). On 11-09 we agreed it belongs in core, with a preference for keeping it transparent to users, and asked for a design doc comparing a new type with the string encoding. #5344 adds a new type. Does the design doc change that preference, and is the 2^32 offset limit acceptable?
-2. End-of-EXEC signal for modules: https://github.com/valkey-io/valkey/pull/4692 vs https://github.com/valkey-io/valkey/pull/5466. Blockable notification, server event, a non-writing AddPostNotificationJob, or a change-tracking interface for indexing modules?
+2. Decouple full sync from persistence for 10.0: https://github.com/valkey-io/valkey/pull/5061. Temp file only when the format differs from dump.rdb, or always a separate `repl-rdbfilename` file? Middle ground: empty by default means a temp file.
+
 
 ### Core Team Sync 2026-12-07 (15:00 UTC)
 1. Backport `tls-groups` to 9.2 for post-quantum key exchange: https://github.com/valkey-io/valkey/pull/4502 (https://github.com/valkey-io/valkey/issues/4501). Approved as a major decision on 11-30 but not merged to unstable yet, and no `backport` label. Without it, 9.2 can only require or prefer `X25519MLKEM768` through an OpenSSL config file (https://github.com/valkey-io/valkey-doc/pull/577). Do we take a new config in a 9.2 patch release? 
 2. Inline compression detailed design approval - https://github.com/valkey-io/valkey/pull/4965. In particular, [this document](https://github.com/eifrah-aws/valkey/blob/valkey-inline-compression-pr-1/design-docs/inline-compression.md) we introduced the highlevel inline-compression idea on 2026-09-07 via https://github.com/valkey-io/valkey/issues/3423, This is a slot to review the detailed design of inline-compression.
 3. Start reviewing the data tiering design document. https://github.com/valkey-io/valkey/pull/5760/changes
-4. TLS fail-fast follow-up: https://github.com/valkey-io/valkey/issues/5506. #5550 reverted #2999 on 9.2. Keep #2999 on unstable for 10.0 or back it out? If kept, should an expired CA that isn't in the server's chain abort startup?
-5. Decouple full sync from persistence for 10.0: https://github.com/valkey-io/valkey/pull/5061. Temp file only when the format differs from dump.rdb, or always a separate `repl-rdbfilename` file? Middle ground: empty by default means a temp file.
+4. End-of-EXEC signal for modules: https://github.com/valkey-io/valkey/pull/4692 vs https://github.com/valkey-io/valkey/pull/5466. Blockable notification, server event, a non-writing AddPostNotificationJob, or a change-tracking interface for indexing modules?
 
 ## Past meetings
 
