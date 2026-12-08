@@ -23,6 +23,7 @@ If you are an active contributor you can add items here to be discussed in the n
 0. NOTICE: This is far in the future. The next meeting is below.
 1. https://github.com/valkey-io/valkey/issues/4276 - RFC to create Valkey-Samples project
 
+### Core Team Sync 2026-12-21 (15:00 UTC)
 
 ### Core Team Sync 2026-12-14 (15:00 UTC)
 1. Roaring bitmaps: https://github.com/valkey-io/valkey/pull/5344 (https://github.com/valkey-io/valkey/issues/1480). On 11-09 we agreed it belongs in core, with a preference for keeping it transparent to users, and asked for a design doc comparing a new type with the string encoding. #5344 adds a new type. Does the design doc change that preference, and is the 2^32 offset limit acceptable?
