@@ -29,7 +29,7 @@ If you are an active contributor you can add items here to be discussed in the n
 2. Decouple full sync from persistence for 10.0: https://github.com/valkey-io/valkey/pull/5061. Temp file only when the format differs from dump.rdb, or always a separate `repl-rdbfilename` file? Middle ground: empty by default means a temp file.
 
 ### Core Team Sync 2026-12-14 (15:00 UTC)
-1. Detailed review of inline compression: https://github.com/valkey-io/valkey/pull/5871
+1. Detailed review of inline compression: https://github.com/valkey-io/valkey/pull/4965
 2. Restore the replication offset from the AOF after a restart https://github.com/valkey-io/valkey/pull/5425 and allow PSYNC to ignore trailing non-data commands via REPLCONF data-offset https://github.com/valkey-io/valkey/pull/5765
 
 
