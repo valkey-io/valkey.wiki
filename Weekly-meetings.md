@@ -19,9 +19,10 @@ Meeting notes are sometimes posted as bullets under each discussion point, but t
 
 If you are an active contributor you can add items here to be discussed in the next invite. If you are a new contributor, please make sure you have opened an issue or pull request. A member of the community will talk you through the expectations for the meeting.
 
-### Core Team Sync 2027-02-XX (15:00 UTC)
+### Core Team Sync 2027-01-XX (15:00 UTC)
 0. NOTICE: This is far in the future. The next meeting is below.
 1. https://github.com/valkey-io/valkey/issues/4276 - RFC to create Valkey-Samples project
+2. Cross Cluster Replication https://github.com/valkey-io/valkey/issues/3066
 
 ### Core Team Sync 2026-12-21 (15:00 UTC)
 1. Revisit data tiering design document: https://github.com/valkey-io/valkey/pull/5760/changes
